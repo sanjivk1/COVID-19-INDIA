@@ -1878,7 +1878,7 @@ def moving_avg(original_list, days):
 
 def compareVacRatesExtended():
 	sim_date = fitting_enddate
-	sim_folder = f'india/T10_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
+	sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
 	# Hiding_init3_range = np.arange(0, 1.01, 1)
 	Hiding_init3_range = [0, 1]
 
@@ -1888,7 +1888,8 @@ def compareVacRatesExtended():
 	#                      HIDING_FRACTION)
 	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 60, Hiding_init3_range, reopen_date3, HIDING_DELAY,
 	                     HIDING_FRACTION)
-	extend_release_allV2(sim_date,  sim_folder, size_ext, 1 / 90, Hiding_init3_range, reopen_date3, HIDING_DELAY, HIDING_FRACTION)
+	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 90, Hiding_init3_range, reopen_date3, HIDING_DELAY,
+	                     HIDING_FRACTION)
 
 	gridFiguresV2(sim_date, 30, Hiding_init3_range)
 	# gridFiguresV2(sim_date, 90, Hiding_init3_range)
@@ -2169,9 +2170,72 @@ def IndiaCumulativeByVacGroup():
 	return
 
 
+def RMSE_all():
+	sim_date = fitting_enddate
+	sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
+	reopen_day2 = 0
+	ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
+	DeathFile = 'india/indian_cases_confirmed_deaths.csv'
+	PopFile = 'india/state_population.csv'
+
+	out_table = []
+	India_confirmed = []
+	India_death = []
+	India_G = []
+	India_D = []
+
+	for state in states:
+		out_table.append([state_dict[state]])
+		df = pd.read_csv(ConfirmFile)
+		confirmed = df[df['state'] == state]
+		df2 = pd.read_csv(DeathFile)
+		death = df2[df2['state'] == state]
+		dates = list(df.columns)
+		dates = dates[dates.index(start_date): dates.index(sim_date) + 1]
+		reopen_day2 = dates.index(reopen_date2)
+		confirmed = list(confirmed.iloc[0].loc[start_date: sim_date])
+		death = list(death.iloc[0].loc[start_date: sim_date])
+		df3 = pd.read_csv(f'{sim_folder}/{state}/sim.csv')
+		G = list(df3[df3['series'] == 'G'].iloc[0, 1:])
+		D = list(df3[df3['series'] == 'D'].iloc[0, 1:])
+		size = len(confirmed)
+
+		out_table[-1].append(math.sqrt(mean_squared_error(confirmed, G)))
+		out_table[-1].append(math.sqrt(mean_squared_error(confirmed[:reopen_day2], G[:reopen_day2])))
+		out_table[-1].append(math.sqrt(mean_squared_error(confirmed[reopen_day2:], G[reopen_day2:])))
+		out_table[-1].append(math.sqrt(mean_squared_error(death, D)))
+		out_table[-1].append(math.sqrt(mean_squared_error(death[:reopen_day2], D[:reopen_day2])))
+		out_table[-1].append(math.sqrt(mean_squared_error(death[reopen_day2:], D[reopen_day2:])))
+
+		if not len(India_confirmed):
+			India_confirmed = confirmed.copy()
+			India_death = death.copy()
+			India_G = G.copy()
+			India_D = D.copy()
+		else:
+			India_confirmed = [India_confirmed[i] + confirmed[i] for i in range(size)]
+			India_death = [India_death[i] + death[i] for i in range(size)]
+			India_G = [India_G[i] + G[i] for i in range(size)]
+			India_D = [India_D[i] + D[i] for i in range(size)]
+
+	out_table.append(['India'])
+	out_table[-1].append(math.sqrt(mean_squared_error(India_confirmed, India_G)))
+	out_table[-1].append(math.sqrt(mean_squared_error(India_confirmed[:reopen_day2], India_G[:reopen_day2])))
+	out_table[-1].append(math.sqrt(mean_squared_error(India_confirmed[reopen_day2:], India_G[reopen_day2:])))
+	out_table[-1].append(math.sqrt(mean_squared_error(India_death, India_D)))
+	out_table[-1].append(math.sqrt(mean_squared_error(India_death[:reopen_day2], India_D[:reopen_day2])))
+	out_table[-1].append(math.sqrt(mean_squared_error(India_death[reopen_day2:], India_D[reopen_day2:])))
+
+	cols = ['state', 'confirmed', 'confirmed_phase1', 'confirmed_phase2', 'death', 'death_phase1', 'death_phase2']
+	out_df = pd.DataFrame(out_table, columns=cols)
+	out_df.to_csv(f'{sim_folder}/RMSE.csv', index=False)
+	return
+
+
 def main():
 	# fit_all_split(fitting_enddate)
-	compareVacRatesExtended()
+	# compareVacRatesExtended()
+	RMSE_all()
 
 	# comparisonTable(fitting_enddate, reopen_date3)
 	# IndiaCumulativeByVacGroup()
