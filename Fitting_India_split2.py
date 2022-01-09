@@ -2171,6 +2171,9 @@ def IndiaCumulativeByVacGroup():
 
 
 def RMSE_all():
+	def measure_stat(func, confirmed, G):
+		return func(confirmed, G)
+
 	sim_date = fitting_enddate
 	sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
 	reopen_day2 = 0
@@ -2200,12 +2203,19 @@ def RMSE_all():
 		D = list(df3[df3['series'] == 'D'].iloc[0, 1:])
 		size = len(confirmed)
 
-		out_table[-1].append(math.sqrt(mean_squared_error(confirmed, G)))
-		out_table[-1].append(math.sqrt(mean_squared_error(confirmed[:reopen_day2], G[:reopen_day2])))
-		out_table[-1].append(math.sqrt(mean_squared_error(confirmed[reopen_day2:], G[reopen_day2:])))
-		out_table[-1].append(math.sqrt(mean_squared_error(death, D)))
-		out_table[-1].append(math.sqrt(mean_squared_error(death[:reopen_day2], D[:reopen_day2])))
-		out_table[-1].append(math.sqrt(mean_squared_error(death[reopen_day2:], D[reopen_day2:])))
+		out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, confirmed, G)))
+		out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, confirmed[:reopen_day2], G[:reopen_day2])))
+		out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, confirmed[reopen_day2:], G[reopen_day2:])))
+		out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, death, D)))
+		out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, death[:reopen_day2], D[:reopen_day2])))
+		out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, death[reopen_day2:], D[reopen_day2:])))
+
+		out_table[-1].append(measure_stat(r2_score, confirmed, G))
+		out_table[-1].append(measure_stat(r2_score, confirmed[:reopen_day2], G[:reopen_day2]))
+		out_table[-1].append(measure_stat(r2_score, confirmed[reopen_day2:], G[reopen_day2:]))
+		out_table[-1].append(measure_stat(r2_score, death, D))
+		out_table[-1].append(measure_stat(r2_score, death[:reopen_day2], D[:reopen_day2]))
+		out_table[-1].append(measure_stat(r2_score, death[reopen_day2:], D[reopen_day2:]))
 
 		if not len(India_confirmed):
 			India_confirmed = confirmed.copy()
@@ -2219,14 +2229,25 @@ def RMSE_all():
 			India_D = [India_D[i] + D[i] for i in range(size)]
 
 	out_table.append(['India'])
-	out_table[-1].append(math.sqrt(mean_squared_error(India_confirmed, India_G)))
-	out_table[-1].append(math.sqrt(mean_squared_error(India_confirmed[:reopen_day2], India_G[:reopen_day2])))
-	out_table[-1].append(math.sqrt(mean_squared_error(India_confirmed[reopen_day2:], India_G[reopen_day2:])))
-	out_table[-1].append(math.sqrt(mean_squared_error(India_death, India_D)))
-	out_table[-1].append(math.sqrt(mean_squared_error(India_death[:reopen_day2], India_D[:reopen_day2])))
-	out_table[-1].append(math.sqrt(mean_squared_error(India_death[reopen_day2:], India_D[reopen_day2:])))
+	out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, India_confirmed, India_G)))
+	out_table[-1].append(
+		math.sqrt(measure_stat(mean_squared_error, India_confirmed[:reopen_day2], India_G[:reopen_day2])))
+	out_table[-1].append(
+		math.sqrt(measure_stat(mean_squared_error, India_confirmed[reopen_day2:], India_G[reopen_day2:])))
+	out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, India_death, India_D)))
+	out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, India_death[:reopen_day2], India_D[:reopen_day2])))
+	out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, India_death[reopen_day2:], India_D[reopen_day2:])))
 
-	cols = ['state', 'confirmed', 'confirmed_phase1', 'confirmed_phase2', 'death', 'death_phase1', 'death_phase2']
+	out_table[-1].append(measure_stat(r2_score, India_confirmed, India_G))
+	out_table[-1].append(measure_stat(r2_score, India_confirmed[:reopen_day2], India_G[:reopen_day2]))
+	out_table[-1].append(measure_stat(r2_score, India_confirmed[reopen_day2:], India_G[reopen_day2:]))
+	out_table[-1].append(measure_stat(r2_score, India_death, India_D))
+	out_table[-1].append(measure_stat(r2_score, India_death[:reopen_day2], India_D[:reopen_day2]))
+	out_table[-1].append(measure_stat(r2_score, India_death[reopen_day2:], India_D[reopen_day2:]))
+
+	cols = ['state', 'RMSE_confirmed', 'RMSE_confirmed_phase1', 'RMSE_confirmed_phase2', 'RMSE_death',
+	        'RMSE_death_phase1', 'RMSE_death_phase2', 'R2_confirmed', 'R2_confirmed_phase1', 'R2_confirmed_phase2',
+	        'R2_death', 'R2_death_phase1', 'R2_death_phase2']
 	out_df = pd.DataFrame(out_table, columns=cols)
 	out_df.to_csv(f'{sim_folder}/RMSE.csv', index=False)
 	return
