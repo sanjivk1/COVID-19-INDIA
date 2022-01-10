@@ -2250,6 +2250,46 @@ def RMSE_all():
 	        'R2_death', 'R2_death_phase1', 'R2_death_phase2']
 	out_df = pd.DataFrame(out_table, columns=cols)
 	out_df.to_csv(f'{sim_folder}/RMSE.csv', index=False)
+
+	fig = plt.figure(figsize=(12, 8))
+	fig.suptitle('Fitting for India')
+	ax1 = fig.add_subplot(221)
+	ax2 = fig.add_subplot(222)
+	ax3 = fig.add_subplot(223)
+	ax4 = fig.add_subplot(224)
+	ax1.set_title('Cumulative Cases (Thousand)')
+	ax2.set_title('Cumulative Deaths (Thousand)')
+	ax3.set_title('Daily Cases (Thousand)')
+	ax4.set_title('Daily Cases (Thousand)')
+	dates = [datetime.datetime.strptime(date, '%Y-%m-%d') for date in dates]
+
+	ax1.scatter(dates, [i / 1000 for i in India_confirmed], label='Reported', marker='.', linewidths=0)
+	ax1.plot(dates, [i / 1000 for i in India_G], label='Simulated', c='orange')
+	ax2.scatter(dates, [i / 1000 for i in India_death], label='Reported', marker='.', linewidths=0)
+	ax2.plot(dates, [i / 1000 for i in India_D], label='Simulated', c='orange')
+	# ax1.set_ylabel('Cases (Thousand)')
+	# ax2.set_ylabel('Cases (Thousand)')
+	ax1.legend()
+	ax2.legend()
+
+	India_dG = [India_G[i] - India_G[i - 1] for i in range(1, size)]
+	India_dConfirmed = [India_confirmed[i] - India_confirmed[i - 1] for i in range(1, size)]
+	India_dD = [India_D[i] - India_D[i - 1] for i in range(1, size)]
+	India_dDeath = [India_death[i] - India_death[i - 1] for i in range(1, size)]
+	ax3.scatter(dates[1:], [i / 1000 for i in India_dConfirmed], label='Reported', marker='.', linewidths=0)
+	ax3.plot(dates[1:], [i / 1000 for i in India_dG], label='Simulated', c='orange')
+	ax4.scatter(dates[1:], [i / 1000 for i in India_dDeath], label='Reported', marker='.', linewidths=0)
+	ax4.plot(dates[1:], [i / 1000 for i in India_dD], label='Simulated', c='orange')
+	ax3.set_ylim(bottom=0)
+	ax4.set_ylim(bottom=0)
+	# ax3.set_ylabel('Cases (Thousand)')
+	# ax4.set_ylabel('Cases (Thousand)')
+	ax3.legend()
+	ax4.legend()
+
+	fig.autofmt_xdate()
+	fig.savefig(f'{sim_folder}/IndiaFitting.png', bbox_inches="tight")
+	plt.close(fig)
 	return
 
 
