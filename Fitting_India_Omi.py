@@ -62,7 +62,7 @@ k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
 start_date = '2021-11-01'
-reopen_date1 = '2021-11-07'
+reopen_date1 = '2021-12-01'
 reopen_date2 = '2021-01-10'
 reopen_date3 = '2021-12-16'
 fitting_enddate = '2022-01-09'
@@ -109,7 +109,7 @@ hiding_frac = HIDING_FRACTION
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
 		  'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
 
-states = ['kl']
+states = ['dl']
 
 state_dict = {'up': 'Uttar Pradesh',
 			  'mh': 'Maharastra',
@@ -1031,8 +1031,8 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 	# 	death = [max(death[i] * scale2[i], 1) for i in range(size)]
 	c_max = 0
 	min_loss = 10000
-	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 1):  #SK-1-10--Changed from 8 to 1
-		for c1 in np.arange(c1_range[0], c1_range[1], 0.1):  # Sk-1-10 changed from .01
+	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 10):  #SK-1-10--Changed from 8 to 1
+		for c1 in np.arange(c1_range[0], c1_range[1], 0.05):  # Sk-1-10 changed from .01
 			# optimal = minimize(loss, [10, 0.05, 0.01, 0.1, 0.1, 0.1, 0.02], args=(c1, confirmed, death, n_0, SIDRG_sd),
 			optimal = minimize(loss_init_Om, [uni(beta_range[0], beta_range[1]),
 										   uni(gammaE_range[0], gammaE_range[1]),
@@ -1495,8 +1495,8 @@ def fit_state_init_Om(state, ConfirmFile, DeathFile, PopFile, end_date, path):
 				  E_Om, I_Om, A_Om, R_Om, G_Om,
 				  betas], days_full, state_path)
 
-	para[-5] = days_full[para[-5]]
-	para[-9] = days_full[para[-9]]
+	para[-2] = days_full[para[-2]]
+
 	save_para_vac([para], state_path)
 	t2 = time.perf_counter()
 	print(f'{round((t2 - t1) / 60, 1)} minutes in total for {state}\n')
