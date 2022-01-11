@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 num_para = 14
 
-num_threads = 5
+num_threads = 100
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -1021,7 +1021,7 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 	c_max = 0
 	min_loss = 10000
 	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 30):  # SK-1-10--
-		for c1 in np.arange(c1_range[0], c1_range[1], 0.05):  # Sk-1-10 changed from .01
+		for c1 in np.arange(c1_range[0], c1_range[1], 0.01):  # Sk-1-10 changed from .01
 			# optimal = minimize(loss, [10, 0.05, 0.01, 0.1, 0.1, 0.1, 0.02], args=(c1, confirmed, death, n_0, SIDRG_sd),
 			optimal = minimize(loss_init_Om, [uni(beta_range[0], beta_range[1]),
 			                                  uni(gammaE_range[0], gammaE_range[1]),
@@ -2143,8 +2143,7 @@ def moving_avg(original_list, days):
 
 def compareVacRatesExtended():
 	sim_date = fitting_enddate
-	end_date = fitting_enddate
-	sim_folder = f'india/T{num_threads}_fitting_Omi_{end_date}_{start_date}'
+	sim_folder = f'india/T{num_threads}_fitting_Omi_{sim_date}_{start_date}'
 	# Hiding_init3_range = np.arange(0, 1.01, 1)
 	Hiding_init3_range = [0, 1]
 
