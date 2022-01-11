@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 num_para = 14
 
-num_threads = 1
+num_threads = 5
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -53,7 +53,7 @@ a3_range = (0.01, 0.2)
 eta_range = (0.001, 0.95)
 c1_fixed = (0.9, 0.9)
 c1_range = (0.8, 1)
-h1_range = (1 / 30, 1 / 14)
+h1_range = (1 / 22, 1 / 10)
 Hiding_init1_range = (0, 10)
 h2_range = (1 / 30, 1 / 14)
 Hiding_init2_range = (0, 10)
@@ -62,9 +62,9 @@ k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
 start_date = '2021-11-01'
-reopen_date1 = '2021-12-01'
-reopen_date2 = '2021-01-10'
-reopen_date3 = '2021-12-16'
+reopen_date1 = '2021-11-16'
+reopen_date2 = '2022-01-09'
+reopen_date3 = '2022-01-09'
 fitting_enddate = '2022-01-09'
 
 Om_start_date = '2021-12-01'
@@ -1020,7 +1020,7 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 	# 	death = [max(death[i] * scale2[i], 1) for i in range(size)]
 	c_max = 0
 	min_loss = 10000
-	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 10):  # SK-1-10--Changed from 8 to 1
+	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 30):  # SK-1-10--
 		for c1 in np.arange(c1_range[0], c1_range[1], 0.05):  # Sk-1-10 changed from .01
 			# optimal = minimize(loss, [10, 0.05, 0.01, 0.1, 0.1, 0.1, 0.02], args=(c1, confirmed, death, n_0, SIDRG_sd),
 			optimal = minimize(loss_init_Om, [uni(beta_range[0], beta_range[1]),
@@ -1787,7 +1787,7 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_p
 	# 	os.makedirs(state_path)
 	df = pd.read_csv(ParaFile)
 	beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1, \
-	reopen_day1, antibody_ratio, h2, Hiding_init2, reopen_day2, metric1, metric2, r1, r2 = df.iloc[0]
+	reopen_day1, antibody_ratio = df.iloc[0]
 
 	df = pd.read_csv(PopFile)
 	n_0 = df[df.iloc[:, 0] == state].iloc[0]['POP']
@@ -1812,7 +1812,7 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_p
 	d_death.insert(0, 0)
 
 	reopen_day1 = dates.index(reopen_day1)
-	reopen_day2 = dates.index(reopen_day2)
+	# reopen_day2 = dates.index(reopen_day2)
 	reopen_day3 = days_full.index(datetime.datetime.strptime(reopen_date3, '%Y-%m-%d'))
 	hiding_day = reopen_day3 + hiding_delay
 	# print(reopen_day1, reopen_day2, reopen_day3)
@@ -1832,7 +1832,8 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_p
 	D = [death[0]]
 	R = [0]
 	G = [confirmed[0]]
-	H = [n_0 * eta * (Hiding_init1 + Hiding_init2 + 1 + Hiding_init1 - Hiding_init2 * Hiding_init3)]
+	# H = [n_0 * eta * (Hiding_init1 + Hiding_init2 + 1 + Hiding_init1 - Hiding_init2 * Hiding_init3)]
+	H = [n_0 * eta * Hiding_init1 ]
 
 	releases = [0] * (size + ext_days)
 	H1_left = n_0 * eta * Hiding_init1
@@ -1845,18 +1846,19 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_p
 	for i in range(len(release1)):
 		releases[reopen_day1 + i] = release1[i]
 
-	H2_left = n_0 * eta * Hiding_init2
-	r = h2 * H2_left
-	release_days2 = math.ceil(1 / h2)
-	release2 = []
-	for i in range(release_days2):
-		release2.append(min(r, H2_left))
-		H2_left -= min(r, H2_left)
-	for i in range(len(release2)):
-		if reopen_day2 + i < size + ext_days:
-			releases[reopen_day2 + i] = release2[i]
+	# H2_left = n_0 * eta * Hiding_init2
+	# r = h2 * H2_left
+	# release_days2 = math.ceil(1 / h2)
+	# release2 = []
+	# for i in range(release_days2):
+	# 	release2.append(min(r, H2_left))
+	# 	H2_left -= min(r, H2_left)
+	# for i in range(len(release2)):
+	# 	if reopen_day2 + i < size + ext_days:
+	# 		releases[reopen_day2 + i] = release2[i]
 
-	H3_left = n_0 * eta * (1 + Hiding_init1 - Hiding_init2 * Hiding_init3)
+	# H3_left = n_0 * eta * (1 + Hiding_init1 - Hiding_init2 * Hiding_init3)
+	H3_left = 0
 	r = h3 * H3_left
 	release_days3 = math.ceil(1 / h3)
 	release3 = []
@@ -2141,7 +2143,8 @@ def moving_avg(original_list, days):
 
 def compareVacRatesExtended():
 	sim_date = fitting_enddate
-	sim_folder = f'india/T10_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
+	end_date = fitting_enddate
+	sim_folder = f'india/T{num_threads}_fitting_Omi_{end_date}_{start_date}'
 	# Hiding_init3_range = np.arange(0, 1.01, 1)
 	Hiding_init3_range = [0, 1]
 
@@ -2149,20 +2152,20 @@ def compareVacRatesExtended():
 	                     HIDING_FRACTION)
 	# extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 90, Hiding_init3_range, reopen_date3, HIDING_DELAY,
 	#                      HIDING_FRACTION)
-	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 60, Hiding_init3_range, reopen_date3, HIDING_DELAY,
-	                     HIDING_FRACTION)
-	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 90, Hiding_init3_range, reopen_date3, HIDING_DELAY,
-	                     HIDING_FRACTION)
+#	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 60, Hiding_init3_range, reopen_date3, HIDING_DELAY,
+	                     # HIDING_FRACTION)
+#	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 90, Hiding_init3_range, reopen_date3, HIDING_DELAY,
+	                     # HIDING_FRACTION)
 
 	gridFiguresV2(sim_date, 30, Hiding_init3_range)
 	# gridFiguresV2(sim_date, 90, Hiding_init3_range)
-	gridFiguresV2(sim_date, 60, Hiding_init3_range)
-	gridFiguresV2(sim_date, 90, Hiding_init3_range)
+	# gridFiguresV2(sim_date, 60, Hiding_init3_range)
+	# gridFiguresV2(sim_date, 90, Hiding_init3_range)
 
 	plotExtensionComposition(sim_date, 30, reopen_date3)
 	# plotExtensionComposition(sim_date, 90, reopen_date3)
-	plotExtensionComposition(sim_date, 60, reopen_date3)
-	plotExtensionComposition(sim_date, 90, reopen_date3)
+	# plotExtensionComposition(sim_date, 60, reopen_date3)
+	# plotExtensionComposition(sim_date, 90, reopen_date3)
 	return
 
 
@@ -2436,7 +2439,7 @@ def IndiaCumulativeByVacGroup():
 def main():
 	# Provide estimate of re_opendate_1
 	fit_all_split(fitting_enddate)
-	# compareVacRatesExtended()
+	compareVacRatesExtended()
 
 	# comparisonTable(fitting_enddate, reopen_date3)
 	# IndiaCumulativeByVacGroup()
