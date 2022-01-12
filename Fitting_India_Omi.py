@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 num_para = 14
 
-num_threads = 2
+num_threads = 5
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -39,7 +39,7 @@ theta = 0.7
 theta2 = 0.8
 
 I_0 = 5
-Om_Intital = 2
+Om_Intital = 1
 beta_range = (1, 50)
 gammaE_range = (0.2, 0.3)
 alpha_range = (0.1, 0.9)
@@ -63,9 +63,9 @@ E_initial_range = (0, 1)
 I_initial_range = (0, 1)
 start_date = '2021-11-01'
 reopen_date1 = '2021-12-01'
-reopen_date2 = '2022-01-09'
-reopen_date3 = '2022-01-09'
-fitting_enddate = '2022-01-09'
+reopen_date2 = '2022-01-12'
+reopen_date3 = '2022-01-12'
+fitting_enddate = '2022-01-12'
 
 Om_start_date = '2021-12-01'
 
