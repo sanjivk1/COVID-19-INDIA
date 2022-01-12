@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 num_para = 14
 
-num_threads = 10
+num_threads = 2
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
