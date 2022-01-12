@@ -53,7 +53,7 @@ a3_range = (0.01, 0.2)
 eta_range = (0.001, 0.95)
 c1_fixed = (0.9, 0.9)
 c1_range = (0.8, 1)
-h1_range = (1 / 22, 1 / 10)
+h1_range = (1 / 18, 1 / 10)
 Hiding_init1_range = (0, 10)
 h2_range = (1 / 30, 1 / 14)
 Hiding_init2_range = (0, 10)
@@ -62,7 +62,7 @@ k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
 start_date = '2021-11-01'
-reopen_date1 = '2021-12-01'
+reopen_date1 = '2021-12-05'
 reopen_date2 = '2022-01-12'
 reopen_date3 = '2022-01-12'
 fitting_enddate = '2022-01-12'
@@ -1580,9 +1580,10 @@ def plot_full_Om(state, confirmed, death, days, n_0, para, state_path, vaccine_s
 	ax6.axvline(days[reopen_day1], linestyle='dashed', color='tab:grey')
 	ax7.axvline(days[reopen_day1], linestyle='dashed', color='tab:grey')
 
+	GT = [ G[i] + G_Om[i] for i in range(len(G))]
 	ax.plot(days, [i / 1000 for i in confirmed], linewidth=5, linestyle=':', label="Cumulative\nCases")
 	ax2.plot(days, [i / 1000 for i in death], linewidth=5, linestyle=':', label="Cumulative\nDeaths")
-	ax.plot(days, [i / 1000 for i in G], label='G')
+	ax.plot(days, [i / 1000 for i in GT], label='GT')
 	ax2.plot(days, [i / 1000 for i in D], label='D')
 
 	ax3.plot(days, [i / 1000 for i in S0], label='S0')
@@ -1600,7 +1601,7 @@ def plot_full_Om(state, confirmed, death, days, n_0, para, state_path, vaccine_s
 	ax7.plot(days, [i / 1000 for i in S], label='S')
 	ax7.plot(days, [i / 1000 for i in H], label='H')
 
-	diff_G = pd.Series(np.diff(G))
+	diff_G = pd.Series(np.diff(GT))
 	diff_confirmed = pd.Series(np.diff(confirmed))
 	ax6.plot(days[-len(diff_confirmed):], [i / 1000 for i in diff_confirmed], label='daily new cases')
 	ax6.plot(days[-len(diff_G):], [i / 1000 for i in diff_G], label='dG')
