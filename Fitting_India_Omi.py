@@ -62,7 +62,7 @@ k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
 start_date = '2021-11-01'
-reopen_date1 = '2021-11-16'
+reopen_date1 = '2021-12-01'
 reopen_date2 = '2022-01-09'
 reopen_date3 = '2022-01-09'
 fitting_enddate = '2022-01-09'
@@ -1019,7 +1019,7 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 	# 	death = [max(death[i] * scale2[i], 1) for i in range(size)]
 	c_max = 0
 	min_loss = 10000
-	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 30):  # SK-1-10--
+	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 15):  # SK-1-10--
 		for c1 in np.arange(c1_range[0], c1_range[1], 0.01):  # Sk-1-10 changed from .01
 			# optimal = minimize(loss, [10, 0.05, 0.01, 0.1, 0.1, 0.1, 0.02], args=(c1, confirmed, death, n_0, SIDRG_sd),
 			optimal = minimize(loss_init_Om, [uni(beta_range[0], beta_range[1]),
