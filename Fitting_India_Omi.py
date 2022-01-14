@@ -104,10 +104,10 @@ hiding_delay = HIDING_DELAY + 365
 hiding_day = hiding_delay
 hiding_frac = HIDING_FRACTION
 
-# states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
-#           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
+states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
+          'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
 
-states = ['dl']
+# states = ['dl']
 
 state_dict = {'up': 'Uttar Pradesh',
               'mh': 'Maharastra',
@@ -377,7 +377,7 @@ def simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamm
 
 
 # Om_factor = 4/3  #2.0
-beta_om_fac = 2.0
+beta_om_fac = 1.7
 
 
 def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3,
@@ -2439,8 +2439,7 @@ def IndiaCumulativeByVacGroup():
 def main():
 	# Provide estimate of re_opendate_1
 	fit_all_split(fitting_enddate)
-	# compareVacRatesExtended()
-
+	compareVacRatesExtended()
 	# comparisonTable(fitting_enddate, reopen_date3)
 	# IndiaCumulativeByVacGroup()
 	# checkHidingSum()
