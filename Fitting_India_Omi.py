@@ -63,9 +63,9 @@ E_initial_range = (0, 1)
 I_initial_range = (0, 1)
 start_date = '2021-11-20'
 reopen_date1 = '2021-12-05'
-reopen_date2 = '2022-01-12'
-reopen_date3 = '2022-01-12'
-fitting_enddate = '2022-01-12'
+reopen_date2 = '2022-01-13'
+reopen_date3 = '2022-01-13'
+fitting_enddate = '2022-01-13'
 
 Om_start_date = '2021-12-01'
 
