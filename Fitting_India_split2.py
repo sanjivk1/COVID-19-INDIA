@@ -96,7 +96,7 @@ fig_row = 5
 fig_col = 3
 
 ANTIBODY_RATIO = 0.40
-HIDING_DELAY = 25
+HIDING_DELAY = 120
 HIDING_FRACTION = 0.20
 
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
@@ -2295,8 +2295,8 @@ def RMSE_all():
 
 def main():
 	# fit_all_split(fitting_enddate)
-	# compareVacRatesExtended()
-	RMSE_all()
+	compareVacRatesExtended()
+	# RMSE_all()
 
 	# comparisonTable(fitting_enddate, reopen_date3)
 	# IndiaCumulativeByVacGroup()
