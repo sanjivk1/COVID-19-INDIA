@@ -377,7 +377,7 @@ def simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamm
 
 
 # Om_factor = 4/3  #2.0
-beta_om_fac = 1.7
+beta_om_fac = 1.5
 
 
 def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3,
