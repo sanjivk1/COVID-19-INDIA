@@ -377,7 +377,7 @@ def simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamm
 
 
 # Om_factor = 4/3  #2.0
-beta_om_fac = 1.5
+beta_om_fac = 2.0
 
 
 def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3,
@@ -905,7 +905,7 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	metricf1 = 0.50 * metric1 + 0.50 * metricd1
 	sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
 	metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
-	return -(0.88 * metricf0 + 0.02 * metricf1 + 0.10 * metric_antibody)
+	return -(0.95 * metricf0 + 0.05 * metricf1 + 0.0 * metric_antibody)
 
 
 # return -(0.90 * metricf0 + 0.10 * metricf1)
