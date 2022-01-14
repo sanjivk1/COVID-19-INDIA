@@ -61,7 +61,7 @@ k_range = (0.1, 2)
 k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
-start_date = '2021-11-01'
+start_date = '2021-11-25'
 reopen_date1 = '2021-12-05'
 reopen_date2 = '2022-01-13'
 reopen_date3 = '2022-01-13'
@@ -69,13 +69,13 @@ fitting_enddate = '2022-01-13'
 
 Om_start_date = '2021-12-01'
 
-vac_date1 = '2021-11-01'
+vac_date1 = '2021-11-25'
 daily_vspeed1 = 0.0015
-vac_date2 = '2021-11-02'
+vac_date2 = '2021-11-26'
 daily_vspeed2 = 0.00225
 daily_vspeed3 = 0.0036
 daily_vspeed4 = 0.004
-vac_date3 = '2021-11-03'
+vac_date3 = '2021-11-27'
 vac3_On = True
 # daily_vspeed = 0mohfwOct2.json
 v_period1 = 14
@@ -104,9 +104,10 @@ hiding_delay = HIDING_DELAY + 365
 hiding_day = hiding_delay
 hiding_frac = HIDING_FRACTION
 
-states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
-          'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
+# states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
+#           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
 
+states = ['dl']
 
 state_dict = {'up': 'Uttar Pradesh',
               'mh': 'Maharastra',
