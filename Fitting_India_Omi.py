@@ -61,7 +61,7 @@ k_range = (0.1, 2)
 k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
-start_date = '2021-11-20'
+start_date = '2021-11-01'
 reopen_date1 = '2021-12-05'
 reopen_date2 = '2022-01-13'
 reopen_date3 = '2022-01-13'
@@ -2438,7 +2438,7 @@ def IndiaCumulativeByVacGroup():
 def main():
 	# Provide estimate of re_opendate_1
 	fit_all_split(fitting_enddate)
-	compareVacRatesExtended()
+	# compareVacRatesExtended()
 
 	# comparisonTable(fitting_enddate, reopen_date3)
 	# IndiaCumulativeByVacGroup()
