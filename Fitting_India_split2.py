@@ -96,8 +96,8 @@ fig_row = 5
 fig_col = 3
 
 ANTIBODY_RATIO = 0.40
-HIDING_DELAY = 120
-HIDING_FRACTION = 0.20
+HIDING_DELAY = 23
+HIDING_FRACTION = 0.15
 
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
