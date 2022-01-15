@@ -38,7 +38,7 @@ theta = 0.7
 # weight of G in release fitting
 theta2 = 0.8
 
-I_0 = 5
+I_0 = 25
 Om_Intital = 1
 beta_range = (1, 50)
 gammaE_range = (0.2, 0.3)
@@ -53,7 +53,7 @@ a3_range = (0.01, 0.2)
 eta_range = (0.001, 0.95)
 c1_fixed = (0.9, 0.9)
 c1_range = (0.8, 1)
-h1_range = (1 / 18, 1 / 10)
+h1_range = (1 / 24, 1 / 12)
 Hiding_init1_range = (0, 10)
 h2_range = (1 / 30, 1 / 14)
 Hiding_init2_range = (0, 10)
@@ -61,21 +61,21 @@ k_range = (0.1, 2)
 k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
-start_date = '2021-11-25'
-reopen_date1 = '2021-12-05'
+start_date = '2021-11-15'
+reopen_date1 = '2021-11-25'
 reopen_date2 = '2022-01-13'
 reopen_date3 = '2022-01-13'
 fitting_enddate = '2022-01-13'
 
-Om_start_date = '2021-12-01'
+Om_start_date = '2021-12-05'
 
-vac_date1 = '2021-11-25'
+vac_date1 = '2021-11-15'
 daily_vspeed1 = 0.0015
-vac_date2 = '2021-11-26'
+vac_date2 = '2021-11-16'
 daily_vspeed2 = 0.00225
 daily_vspeed3 = 0.0036
 daily_vspeed4 = 0.004
-vac_date3 = '2021-11-27'
+vac_date3 = '2021-11-17'
 vac3_On = True
 # daily_vspeed = 0mohfwOct2.json
 v_period1 = 14
@@ -1020,7 +1020,7 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 	# 	death = [max(death[i] * scale2[i], 1) for i in range(size)]
 	c_max = 0
 	min_loss = 10000
-	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 15):  # SK-1-10--
+	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 20):  # SK-1-10--
 		for c1 in np.arange(c1_range[0], c1_range[1], 0.01):  # Sk-1-10 changed from .01
 			# optimal = minimize(loss, [10, 0.05, 0.01, 0.1, 0.1, 0.1, 0.02], args=(c1, confirmed, death, n_0, SIDRG_sd),
 			optimal = minimize(loss_init_Om, [uni(beta_range[0], beta_range[1]),
@@ -1959,7 +1959,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 		India_dG_Om = []
 		# states = ['dl', 'mh', 'kl', 'ar']
 		for state in states:
-			state_path = f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
+			state_path = f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
 			G0, G1, G2, G3, G4, D0, D1, D2, D3, D4, G, D, dG, dD, confirmed, death, d_confirmed, d_death, days, dG_Om = \
 				extend_state_split(state, 'india/indian_cases_confirmed_cases.csv',
 				                   'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
@@ -2086,12 +2086,12 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 	#	ax2.scatter(days[1:len(India_d_death)], [i / 1000 for i in India_d_death[1:]], s=1)
 	# ax.legend()
 	# ax2.legend()
-	if not os.path.exists(f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}'):
-		os.makedirs(f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}')
+	if not os.path.exists(f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}'):
+		os.makedirs(f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}')
 
 	fig_India.autofmt_xdate()
 	fig_India.savefig(
-		f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/India_{round(1 / h3)}.png',
+		f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/India_{round(1 / h3)}.png',
 		bbox_inches="tight")
 	plt.close(fig_India)
 	# print(state_results)
@@ -2101,11 +2101,11 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 	                ['G0', 'G1', 'G2', 'G3', 'G4', 'D0', 'D1', 'D2', 'D3', 'D4', 'G', 'D', 'dG', 'dD', 'dG_Om'] * len(
 		                Hiding_init3_range))
 	India_df.to_csv(
-		f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/india{round(1 / h3)}.csv',
+		f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/india{round(1 / h3)}.csv',
 		index=False)
 
 	for state in states:
-		state_path = f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
+		state_path = f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
 		if not os.path.exists(state_path):
 			os.makedirs(state_path)
 		df = pd.DataFrame(state_results[state])
@@ -2190,7 +2190,7 @@ def plotExtV2(state, sim_enddate, data_enddate, releaseDays, Hiding_init3_range)
 	d_confirmed.insert(0, 0)
 	d_death = [death[i] - death[i - 1] for i in range(1, len(death))]
 	d_death.insert(0, 0)
-	state_path = f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
+	state_path = f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
 	df = pd.read_csv(f'{state_path}/{releaseDays}.csv')
 	days = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in df.columns[1:]]
 	fig = plt.figure(figsize=(12, 4.5))
@@ -2238,10 +2238,10 @@ def plotExtensionComposition(sim_enddate, releaseDays, reopen_date3):
 def plotStateComposition(state, sim_enddate, releaseDays, reopen_date3):
 	print(f'plotting composition {state_dict[state]} {releaseDays} days')
 	if state == 'India':
-		state_path = f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}'
+		state_path = f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}'
 		df = pd.read_csv(f'{state_path}/india{releaseDays}.csv')
 	else:
-		state_path = f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
+		state_path = f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
 		df = pd.read_csv(f'{state_path}/{releaseDays}.csv')
 	dates = list(df.columns[1:])
 	# dates = dates[dates.index(reopen_date3):]
@@ -2362,11 +2362,11 @@ def comparisonTable(sim_enddate, reopen_date3):
 		India_H2 += pop * eta * Hiding_init2
 
 		Ext30DF = pd.read_csv(
-			f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}/30.csv')
+			f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}/30.csv')
 		Ext45DF = pd.read_csv(
-			f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}/45.csv')
+			f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}/45.csv')
 		Ext60DF = pd.read_csv(
-			f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}/60.csv')
+			f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}/60.csv')
 
 		G30 = Ext30DF[Ext30DF['series'] == 'G'].iloc[0, -1] - Ext30DF[Ext30DF['series'] == 'G'].iloc[0][reopen_date3]
 		G45 = Ext45DF[Ext45DF['series'] == 'G'].iloc[0, -1] - Ext45DF[Ext45DF['series'] == 'G'].iloc[0][reopen_date3]
@@ -2391,7 +2391,7 @@ def comparisonTable(sim_enddate, reopen_date3):
 		 1 - India_D60 / India_D30])
 
 	out_df = pd.DataFrame(table, columns=cols)
-	out_df.to_csv(f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/comparison.csv',
+	out_df.to_csv(f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/comparison.csv',
 	              index=False)
 
 	return
@@ -2416,7 +2416,7 @@ def IndiaCumulativeByVacGroup():
 	table = []
 	for releasing in releasingDays:
 		df = pd.read_csv(
-			f'india/extended_split2V2_{fitting_enddate}_{reopen_date1}_{reopen_date2}/india{releasing}.csv')
+			f'india/extended_SHORT_{fitting_enddate}_{reopen_date1}_{reopen_date2}/india{releasing}.csv')
 		G = df[df['series'] == 'G'].iloc[0]
 		G0 = df[df['series'] == 'G0'].iloc[0]
 		G1 = df[df['series'] == 'G1'].iloc[0]
@@ -2431,7 +2431,7 @@ def IndiaCumulativeByVacGroup():
 		# print(newG - newG0 - newG1 - newG2 - newG3)
 		table.append([releasing, newG0 / newG, (newG1 + newG2) / newG, newG3 / newG])
 	out_df = pd.DataFrame(table, columns=['Releasing Days', 'Unvaccinated', 'Partially Vaccinated', 'Fully Vaccinated'])
-	out_df.to_csv(f'india/extended_split2V2_{fitting_enddate}_{reopen_date1}_{reopen_date2}/new case comp.csv',
+	out_df.to_csv(f'india/extended_SHORT_{fitting_enddate}_{reopen_date1}_{reopen_date2}/new case comp.csv',
 	              index=False)
 	return
 
