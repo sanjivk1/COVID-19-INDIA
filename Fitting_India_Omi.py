@@ -22,10 +22,10 @@ import matplotlib.dates as mdates
 
 np.set_printoptions(threshold=sys.maxsize)
 # Geo = 0.98
-Geo = 0.98
+Geo = 0.9
 num_para = 14
 
-num_threads = 5
+num_threads = 1
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -53,7 +53,7 @@ a3_range = (0.01, 0.2)
 eta_range = (0.001, 0.95)
 c1_fixed = (0.9, 0.9)
 c1_range = (0.8, 1)
-h1_range = (1 / 24, 1 / 12)
+h1_range = (1 / 20, 1 / 10)
 Hiding_init1_range = (0, 10)
 h2_range = (1 / 30, 1 / 14)
 Hiding_init2_range = (0, 10)
@@ -61,21 +61,21 @@ k_range = (0.1, 2)
 k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
-start_date = '2021-11-15'
-reopen_date1 = '2021-11-25'
+start_date = '2021-12-01'
+reopen_date1 = '2021-12-02'
 reopen_date2 = '2022-01-13'
 reopen_date3 = '2022-01-13'
 fitting_enddate = '2022-01-13'
 
-Om_start_date = '2021-12-05'
+Om_start_date = '2021-12-02'
 
-vac_date1 = '2021-11-15'
+vac_date1 = '2021-12-01'
 daily_vspeed1 = 0.0015
-vac_date2 = '2021-11-16'
+vac_date2 = '2021-12-02'
 daily_vspeed2 = 0.00225
 daily_vspeed3 = 0.0036
 daily_vspeed4 = 0.004
-vac_date3 = '2021-11-17'
+vac_date3 = '2021-12-03'
 vac3_On = True
 # daily_vspeed = 0mohfwOct2.json
 v_period1 = 14
@@ -107,7 +107,7 @@ hiding_frac = HIDING_FRACTION
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
 
-# states = ['dl']
+states = ['dl']
 
 state_dict = {'up': 'Uttar Pradesh',
               'mh': 'Maharastra',
@@ -404,6 +404,9 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 	A0_Om = [0]
 	R0_Om = [0]
 	G0_Om = [0]
+	IH0_Om = [0]
+	IN0_Om = [0]
+	D0_Om = [0]
 
 	# 1st dose
 	S1 = [0]
@@ -422,6 +425,9 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 	R1_Om = [0]
 	G1_Om = [0]
 	A1_Om = [0]
+	IH1_Om = [0]
+	IN1_Om = [0]
+	D1_Om = [0]
 
 	# 2nd dose (or 2 weeks after 1st dose for it to take effect)
 	S2 = [0]
@@ -440,6 +446,9 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 	A2_Om = [0]
 	R2_Om = [0]
 	G2_Om = [0]
+	IH2_Om = [0]
+	IN2_Om = [0]
+	D2_Om = [0]
 
 	# fully vaccinated
 	S3 = [0]
@@ -453,11 +462,15 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 	G3 = [0]
 	H3 = [0]
 
+
 	E3_Om = [0]
 	I3_Om = [0]
 	A3_Om = [0]
 	R3_Om = [0]
 	G3_Om = [0]
+	IH3_Om = [0]
+	IN3_Om = [0]
+	D3_Om = [0]
 
 	# Vaccine compromised
 	S4 = [0]
@@ -476,6 +489,9 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 	A4_Om = [0]
 	R4_Om = [0]
 	G4_Om = [0]
+	IH4_Om = [0]
+	IN4_Om = [0]
+	D4_Om = [0]
 
 	# Distribute the S and H
 
@@ -531,9 +547,12 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		# SK
 		dE0_Om = dS0_Om - gammaE * E0_Om[-1]
 		dI0_Om = (1 - alpha) * gammaE * E0_Om[-1] - (gamma + gamma2) * I0_Om[-1]
+		dIH0_Om = gamma * I0_Om[-1] - (a1 + a2) * IH0_Om[-1]
+		dIN0_Om = gamma2 * I0_Om[-1] - a3 * IN0_Om[-1]
 		dA0_Om = alpha * gammaE * E0_Om[-1] - gamma3 * A0_Om[-1]
-		dR0_Om = (gamma + gamma2) * I0_Om[-1]
+		dR0_Om = a1 * IH0_Om[-1] + a3 * IN0_Om[-1] + gamma3 * A0_Om[-1]
 		dG0_Om = (1 - alpha) * gammaE * E0_Om[-1]
+		dD0_Om = a2 * IH0_Om[-1]
 
 		# OM
 		# SK-12/7
@@ -554,9 +573,12 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		# SK
 		dE1_Om = dS1_Om - gammaE * E1_Om[-1]
 		dI1_Om = (1 - alpha) * gammaE * E1_Om[-1] - (gamma + gamma2) * I1_Om[-1]
+		dIH1_Om = gamma * I1_Om[-1] - (a1 + a2) * IH1_Om[-1]
+		dIN1_Om = gamma2 * I1_Om[-1] - a3 * IN1_Om[-1]
 		dA1_Om = alpha * gammaE * E1_Om[-1] - gamma3 * A1_Om[-1]
-		dR1_Om = (gamma + gamma2) * I1_Om[-1]
+		dR1_Om = a1 * IH1_Om[-1] + a3 * IN1_Om[-1] + gamma3 * A1_Om[-1]
 		dG1_Om = (1 - alpha) * gammaE * E1_Om[-1]
+		dD1_Om = a2 * IH1_Om[-1]
 
 		vac_om_factor = 2
 		# SK
@@ -565,8 +587,12 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		dE2_Om = dS2_Om - gammaE * E2_Om[-1]
 		dI2_Om = (1 - alpha) * gammaE * E2_Om[-1] - (gamma + gamma2) * I2_Om[-1]
 		dA2_Om = alpha * gammaE * E2_Om[-1] - gamma3 * A2_Om[-1]
-		dR2_Om = (gamma + gamma2) * I2_Om[-1]
 		dG2_Om = (1 - alpha) * gammaE * E2_Om[-1]
+		dIH2_Om = gamma * I2_Om[-1] - (a1 + a2) * IH2_Om[-1]
+		dIN2_Om = gamma2 * I0_Om[-1] - a3 * IN0_Om[-1]
+		dR2_Om = a1 * IH2_Om[-1] + a3 * IN2_Om[-1] + gamma3 * A2_Om[-1]
+		dD2_Om = a2 * IH2_Om[-1]
+
 
 		# dS2 = -beta_t * (1 - vac_eff1) * S2[-1] * (
 		# 		I0[-1] + I1[-1] + I2[-1] + I3[-1] + A0[-1] + A1[-1] + A2[-1] + A3[-1]) / n_0 - dS2_Om
@@ -587,8 +613,11 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		dE3_Om = dS3_Om - gammaE * E3_Om[-1]
 		dI3_Om = (1 - alpha) * gammaE * E3_Om[-1] - (gamma + gamma2) * I3_Om[-1]
 		dA3_Om = alpha * gammaE * E3_Om[-1] - gamma3 * A3_Om[-1]
-		dR3_Om = (gamma + gamma2) * I3_Om[-1]
 		dG3_Om = (1 - alpha) * gammaE * E3_Om[-1]
+		dIH3_Om = gamma * I3_Om[-1] - (a1 + a2) * IH3_Om[-1]
+		dIN3_Om = gamma2 * I3_Om[-1] - a3 * IN3_Om[-1]
+		dR3_Om = a1 * IH3_Om[-1] + a3 * IN3_Om[-1] + gamma3 * A3_Om[-1]
+		dD3_Om = a2 * IH3_Om[-1]
 
 		# dS3 = -beta_t * (1 - vac_eff2) * S3[-1] * (
 		# 		I0[-1] + I1[-1] + I2[-1] + I3[-1] + A0[-1] + A1[-1] + A2[-1] + A3[-1]) / n_0 - dS3_Om
@@ -610,7 +639,10 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		dE4_Om = dS3_Om - gammaE * E4_Om[-1]
 		dI4_Om = (1 - alpha) * gammaE * E4_Om[-1] - (gamma + gamma2) * I4_Om[-1]
 		dA4_Om = alpha * gammaE * E4_Om[-1] - gamma3 * A4_Om[-1]
-		dR4_Om = (gamma + gamma2) * I4_Om[-1]
+		dIH4_Om = gamma * I4_Om[-1] - (a1 + a2) * IH4_Om[-1]
+		dIN4_Om = gamma2 * I4_Om[-1] - a3 * IN4_Om[-1]
+		dR4_Om = a1 * IH4_Om[-1] + a3 * IN4_Om[-1] + gamma3 * A4_Om[-1]
+		dD4_Om = a2 * IH4_Om[-1]
 		dG4_Om = (1 - alpha) * gammaE * E4_Om[-1]
 
 		dS4 = - beta_t * (1 - vac_eff3) * S4[-1] * (I + A) / n_0 - dS4_Om
@@ -638,6 +670,9 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		A0_Om.append(A0_Om[-1] + dA0_Om)
 		R0_Om.append(R0_Om[-1] + dR0_Om)
 		G0_Om.append(G0_Om[-1] + dG0_Om)
+		IH0_Om.append(IH0_Om[-1] + dIH0_Om)
+		IN0_Om.append(IN0_Om[-1] + dIN0_Om)
+		D0_Om.append(D0_Om[-1] + dD0_Om)
 
 		S1.append(S1[-1] + dS1)
 		E1.append(E1[-1] + dE1)
@@ -655,6 +690,10 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		A1_Om.append(A1_Om[-1] + dA1_Om)
 		R1_Om.append(R1_Om[-1] + dR1_Om)
 		G1_Om.append(G1_Om[-1] + dG1_Om)
+		IH1_Om.append(IH1_Om[-1] + dIH1_Om)
+		IN1_Om.append(IN1_Om[-1] + dIN1_Om)
+		D1_Om.append(D1_Om[-1] + dD1_Om)
+
 
 		S2.append(S2[-1] + dS2)
 		E2.append(E2[-1] + dE2)
@@ -665,6 +704,7 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		D2.append(D2[-1] + dD2)
 		R2.append(R2[-1] + dR2)
 		G2.append(G2[-1] + dG2)
+
 		# Om
 
 		E2_Om.append(E2_Om[-1] + dE2_Om)
@@ -672,6 +712,11 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		A2_Om.append(A2_Om[-1] + dA2_Om)
 		R2_Om.append(R2_Om[-1] + dR2_Om)
 		G2_Om.append(G2_Om[-1] + dG2_Om)
+		IH2_Om.append(IH2_Om[-1] + dIH2_Om)
+		IN2_Om.append(IN2_Om[-1] + dIN2_Om)
+		D2_Om.append(D2_Om[-1] + dD2_Om)
+
+
 
 		S3.append(S3[-1] + dS3)
 		E3.append(E3[-1] + dE3)
@@ -690,6 +735,9 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		A3_Om.append(A3_Om[-1] + dA3_Om)
 		R3_Om.append(R3_Om[-1] + dR3_Om)
 		G3_Om.append(G3_Om[-1] + dG3_Om)
+		IH3_Om.append(IH3_Om[-1] + dIH3_Om)
+		IN3_Om.append(IN3_Om[-1] + dIN3_Om)
+		D3_Om.append(D3_Om[-1] + dD3_Om)
 
 		S4.append(S4[-1] + dS4)
 		E4.append(E4[-1] + dE4)
@@ -708,6 +756,9 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		A4_Om.append(A4_Om[-1] + dA4_Om)
 		R4_Om.append(R4_Om[-1] + dR4_Om)
 		G4_Om.append(G4_Om[-1] + dG4_Om)
+		IH4_Om.append(IH4_Om[-1] + dIH4_Om)
+		IN4_Om.append(IN4_Om[-1] + dIN4_Om)
+		D4_Om.append(D4_Om[-1] + dD4_Om)
 
 		H0.append(H0[-1])
 		H1.append(H1[-1])
@@ -797,6 +848,9 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		E_Om = [E0_Om[i] + E1_Om[i] + E2_Om[i] + E3_Om[i] + E4_Om[i] for i in range(size)]
 		I_Om = [I0_Om[i] + I1_Om[i] + I2_Om[i] + I3_Om[i] + I4_Om[i] for i in range(size)]
 		A_Om = [A0_Om[i] + A1_Om[i] + A2_Om[i] + A3_Om[i] + A4_Om[i] for i in range(size)]
+		IH_Om = [IH0_Om[i] + IH1_Om[i] + IH2_Om[i] + IH3_Om[i] + IH4_Om[i] for i in range(size)]
+		IN_Om = [IN0_Om[i] + IN1_Om[i] + IN2_Om[i] + IN3_Om[i] + IN4_Om[i] for i in range(size)]
+		D_Om = [D0_Om[i] + D1_Om[i] + D2_Om[i] + D3_Om[i] + D4_Om[i] for i in range(size)]
 		R_Om = [R0_Om[i] + R1_Om[i] + R2_Om[i] + R3_Om[i] + R4_Om[i] for i in range(size)]
 		G_Om = [G0_Om[i] + G1_Om[i] + G2_Om[i] + G3_Om[i] + G4_Om[i] for i in range(size)]
 
@@ -806,7 +860,7 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 	                S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2,
 	                S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
 	                S4, E4, I4, A4, IH4, IN4, D4, R4, G4, H4,
-	                E_Om, I_Om, A_Om, R_Om, G_Om,
+	                E_Om, I_Om, A_Om, IH_Om, IN_Om, D_Om, R_Om, G_Om,
 	                betas]
 
 
@@ -857,7 +911,7 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	         S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0, S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
 	         S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2, S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
 	         S4, E4, I4, A4, IH4, IN4, D4, R4, G4, H4,
-	         E_Om, I_Om, A_Om, R_Om, G_Om,
+	         E_Om, I_Om, A_Om, IH_Om, IN_Om, D_Om, R_Om, G_Om,
 	         betas] = simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2,
 	                                       gamma3, a1,
 	                                       a2, a3, eta, c1, n_0, vaccine_speeds, v_period1, v_period2, v_period3,
@@ -876,9 +930,12 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	weights = weights1
 	weights.extend(weights2)
 
-	dG = [G[i] - G[i - 1] for i in range(1, len(G))]
+	GPlus = [G[i]+ G_Om[i] for i in range(0, len(G))]
+	DPlus = [D[i]+ D_Om[i] for i in range(0, len(G))]
+
+	dG = [GPlus[i] - GPlus[i - 1] for i in range(1, len(GPlus))]
 	dG.insert(0, 0)
-	dD = [D[i] - D[i - 1] for i in range(1, len(D))]
+	dD = [DPlus[i] - DPlus[i - 1] for i in range(1, len(DPlus))]
 	dD.insert(0, 0)
 	d_confirmed = [confirmed[i] - confirmed[i - 1] for i in range(1, len(confirmed))]
 	d_confirmed.insert(0, 0)
@@ -891,9 +948,9 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	weighted_d_D = [dD[i] * weights[i] for i in range(size)]
 
 	weighted_confirmed = [confirmed[i] * weights[i] for i in range(size)]
-	weighted_G = [G[i] * weights[i] for i in range(size)]
+	weighted_G = [GPlus[i] * weights[i] for i in range(size)]
 	weighted_death = [death[i] * weights[i] for i in range(size)]
-	weighted_D = [D[i] * weights[i] for i in range(size)]
+	weighted_D = [DPlus[i] * weights[i] for i in range(size)]
 
 	metric0 = r2_score(weighted_confirmed, weighted_G)
 	metric1 = r2_score(weighted_death, weighted_D)
@@ -901,10 +958,11 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	metricd0 = r2_score(weighted_d_confirmed, weighted_d_G)
 	metricd1 = r2_score(weighted_d_death, weighted_d_D)
 
-	metricf0 = 0.50 * metric0 + 0.50 * metricd0
-	metricf1 = 0.50 * metric1 + 0.50 * metricd1
+	metricf0 = 0.90 * metric0 + 0.10 * metricd0
+	metricf1 = 0.90 * metric1 + 0.10 * metricd1
 	sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
 	metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
+	# print("metricf0, metricf1", metricf0,  metricf1)
 	return -(0.95 * metricf0 + 0.05 * metricf1 + 0.0 * metric_antibody)
 
 
@@ -1019,9 +1077,9 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 	# 	scale2 = pd.Series(np.random.normal(1, metric2, size))
 	# 	death = [max(death[i] * scale2[i], 1) for i in range(size)]
 	c_max = 0
-	min_loss = 10000
+	min_loss = 100000
 	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 20):  # SK-1-10--
-		for c1 in np.arange(c1_range[0], c1_range[1], 0.01):  # Sk-1-10 changed from .01
+		for c1 in np.arange(c1_range[0], c1_range[1], 0.02):  # Sk-1-10 changed from .01
 			# optimal = minimize(loss, [10, 0.05, 0.01, 0.1, 0.1, 0.1, 0.02], args=(c1, confirmed, death, n_0, SIDRG_sd),
 			optimal = minimize(loss_init_Om, [uni(beta_range[0], beta_range[1]),
 			                                  uni(gammaE_range[0], gammaE_range[1]),
@@ -1054,8 +1112,9 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 			                           h1_range,
 			                           Hiding_init1_range])
 			current_loss = loss_init_Om(optimal.x, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, Om_start_ix)
+			# print(f'before updating loss={current_loss} with c1={c1} reopen={reopen_day1}')
 			if current_loss < min_loss:
-				# print(f'updating loss={current_loss} with c1={c1} reopen={reopen_day1}')
+				print(f'updating loss={current_loss} with c1={c1} reopen={reopen_day1}')
 				min_loss = current_loss
 				c_max = c1
 				reopen_day1_best = reopen_day1
@@ -1101,7 +1160,7 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 		         S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0, S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
 		         S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2, S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
 		         S4, E4, I4, A4, IH4, IN4, D4, R4, G4, H4,
-		         E_Om, I_Om, A_Om, R_Om, G_Om,
+		         E_Om, I_Om, A_Om, IH_Om, IN_Om, D_Om, R_Om, G_Om,
 		         betas] = simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2,
 		                                       gamma3, a1,
 		                                       a2, a3, eta, c1, n_0, vaccine_speeds, v_period1, v_period2, v_period3,
@@ -1231,7 +1290,7 @@ def fit_reopen(state, thread, confirmed0, death0, vaccine_speeds, reopen_day2_go
 def MT_fitting_init(state, confirmed, death, n_0, vaccine_speeds, reopen_day1_gov, Om_start_ix):
 	print('MT fitting init', state)
 	para_best = []
-	min_loss = 10000
+	min_loss = 100000
 	with concurrent.futures.ProcessPoolExecutor() as executor:
 		# t1 = time.perf_counter()
 		results = [
@@ -1464,24 +1523,25 @@ def fit_state_init_Om(state, ConfirmFile, DeathFile, PopFile, end_date, path):
 	para = para_init
 	#
 	# plotting
-	# print("DONE WITH para add") #Sk-12-24
+	print("DONE WITH para add") #Sk-12-24
 	[S, E, I, A, IH, IN, D, R, G, H,
 	 S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0,
 	 S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
 	 S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2,
 	 S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
 	 S4, E4, I4, A4, IH4, IN4, D4, R4, G4, H4,
-	 E_Om, I_Om, A_Om, R_Om, G_Om,
+	 E_Om, I_Om, A_Om, IH_Om, IN_Om, D_Om, R_Om, G_Om,
 	 betas] = plot_full_Om(state, confirmed_init, death_init, days_full, n_0, para, state_path, vaccine_speeds,
 	                       Om_start_ix)
 
+	print("DONE WITH plot full")
 	save_sim_vac([S, E, I, A, IH, IN, D, R, G, H,
 	              S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0,
 	              S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
 	              S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2,
 	              S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
 	              S4, E4, I4, A4, IH4, IN4, D4, R4, G4, H4,
-	              E_Om, I_Om, A_Om, R_Om, G_Om,
+	              E_Om, I_Om, A_Om, IH_Om, IN_Om, D_Om, R_Om, G_Om,
 	              betas], days_full, state_path)
 
 	para[-2] = days_full[para[-2]]
@@ -1499,7 +1559,7 @@ def save_para_vac(paras, state_path):
 	df = pd.DataFrame(paras, columns=para_label)
 	df.to_csv(f'{state_path}/para.csv', index=False, header=True)
 
-	# print('parameters saved\n')
+	print(f'parameters saved in = {state_path}\n')
 
 	return
 
@@ -1512,7 +1572,7 @@ def save_sim_vac(data, days, state_path):
 	      'S2', 'E2', 'I2', 'A2', 'IH2', 'IN2', 'D2', 'R2', 'G2', 'H2',
 	      'S3', 'E3', 'I3', 'A3', 'IH3', 'IN3', 'D3', 'R3', 'G3', 'H3',
 	      'S4', 'E4', 'I4', 'A4', 'IH4', 'IN4', 'D4', 'R4', 'G4', 'H4',
-	      'E_Om', 'I_Om', 'A_Om', 'R_Om', 'G_Om',
+	      'E_Om', 'I_Om', 'A_Om', 'IH_Om', 'IN_Om', 'D_Om','R_Om', 'G_Om',
 	      'beta']
 	df = pd.DataFrame(data, columns=days)
 	df.insert(0, 'series', c0)
@@ -1523,7 +1583,7 @@ def save_sim_vac(data, days, state_path):
 
 
 def plot_full_Om(state, confirmed, death, days, n_0, para, state_path, vaccine_speeds, Om_start_ix):
-	# print('inside plot1\n')  # SK-12-24
+	print('inside plot1\n')  # SK-12-24
 	[beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
 	 reopen_day1, sim_antibody_ratio] = para
 	print(f'inside plot state = {state}\n')  # SK-12-24
@@ -1555,7 +1615,7 @@ def plot_full_Om(state, confirmed, death, days, n_0, para, state_path, vaccine_s
 	         S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0, S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
 	         S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2, S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
 	         S4, E4, I4, A4, IH4, IN4, D4, R4, G4, H4,
-	         E_Om, I_Om, A_Om, R_Om, G_Om,
+	         E_Om, I_Om, A_Om, IH_Om, IN_Om, D_Om, R_Om, G_Om,
 	         betas] = simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2,
 	                                       gamma3, a1,
 	                                       a2, a3, eta, c1, n_0, vaccine_speeds, v_period1, v_period2, v_period3,
@@ -1625,7 +1685,7 @@ def plot_full_Om(state, confirmed, death, days, n_0, para, state_path, vaccine_s
 	        S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2,
 	        S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
 	        S4, E4, I4, A4, IH4, IN4, D4, R4, G4, H4,
-	        E_Om, I_Om, A_Om, R_Om, G_Om,
+	        E_Om, I_Om, A_Om, IH_Om, IN_Om, D_Om, R_Om, G_Om,
 	        betas]
 
 
@@ -1896,7 +1956,7 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_p
 	         S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2,
 	         S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
 	         S4, E4, I4, A4, IH4, IN4, D4, R4, G4, H4,
-	         E_Om, I_Om, A_Om, R_Om, G_Om, betas] = \
+	         E_Om, I_Om, A_Om, IH_Om, IN_Om, D_Om, R_Om, G_Om, betas] = \
 		simulate_vac_Omicron(size + ext_days, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2,
 		                     gamma3, a1, a2, a3, eta, c1, n_0, vaccine_speeds, v_period1, v_period2, v_period3, v_eff1,
 		                     v_eff2, v_eff3, releases, Om_start_ix, hiding_day, hiding_frac)
@@ -1909,8 +1969,10 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_p
 	# Om
 	dG_Om = [G_Om[i] - G_Om[i - 1] for i in range(1, len(G))]
 	dG_Om.insert(0, 0)
+	dD_Om = [D_Om[i] - D_Om[i - 1] for i in range(1, len(D))]
+	dD_Om.insert(0, 0)
 
-	return G0, G1, G2, G3, G4, D0, D1, D2, D3, D4, G, D, dG, dD, confirmed, death, d_confirmed, d_death, days_full, dG_Om
+	return G0, G1, G2, G3, G4, D0, D1, D2, D3, D4, G, D, dG, dD, confirmed, death, d_confirmed, d_death, days_full, dG_Om, dD_Om
 
 
 def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_range, reopen_date3, hiding_delay,
@@ -1960,7 +2022,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 		# states = ['dl', 'mh', 'kl', 'ar']
 		for state in states:
 			state_path = f'india/extended_SHORT_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
-			G0, G1, G2, G3, G4, D0, D1, D2, D3, D4, G, D, dG, dD, confirmed, death, d_confirmed, d_death, days, dG_Om = \
+			G0, G1, G2, G3, G4, D0, D1, D2, D3, D4, G, D, dG, dD, confirmed, death, d_confirmed, d_death, days, dG_Om, dD_Om = \
 				extend_state_split(state, 'india/indian_cases_confirmed_cases.csv',
 				                   'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
 				                   f'{sim_folder}/{state}/para.csv', state_path, sim_enddate, data_enddate, ext_days,
@@ -2177,7 +2239,7 @@ def gridFiguresV2(sim_enddate, releaseDays, Hiding_init3_range):
 
 
 def plotExtV2(state, sim_enddate, data_enddate, releaseDays, Hiding_init3_range):
-	print('plotting', state)
+
 	ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
 	DeathFile = 'india/indian_cases_confirmed_deaths.csv'
 	df = pd.read_csv(ConfirmFile)
@@ -2225,6 +2287,7 @@ def plotExtV2(state, sim_enddate, data_enddate, releaseDays, Hiding_init3_range)
 	fig.autofmt_xdate()
 	fig.savefig(f'{state_path}/{state}_{releaseDays}.png', bbox_inches='tight')
 	plt.close(fig)
+	print(f'plotted in {state_path}', state)
 	return
 
 
