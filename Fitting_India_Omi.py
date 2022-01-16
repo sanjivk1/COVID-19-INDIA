@@ -22,10 +22,10 @@ import matplotlib.dates as mdates
 
 np.set_printoptions(threshold=sys.maxsize)
 # Geo = 0.98
-Geo = 0.9
+Geo = 0.95
 num_para = 14
 
-num_threads = 5
+num_threads = 7
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
