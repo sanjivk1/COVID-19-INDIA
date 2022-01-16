@@ -107,7 +107,7 @@ hiding_frac = HIDING_FRACTION
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
 
-states = ['dl']
+# states = ['dl']
 
 state_dict = {'up': 'Uttar Pradesh',
               'mh': 'Maharastra',
@@ -2143,7 +2143,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 
 	# ax.scatter(days[1:len(India_d_confirmed)], [i / 1000 for i in India_d_confirmed[1:]], linewidth=5, linestyle=':')
 	# ax2.scatter(days[1:len(India_d_death)], [i / 1000 for i in India_d_death[1:]], linewidth=5, linestyle=':')
-	ax.scatter(days[1:len(India_d_confirmed)], [i / 1000 if i > 0 else 0 for i in India_d_confirmed[1:]], s=1)
+	# ax.scatter(days[1:len(India_d_confirmed)], [i / 1000 if i > 0 else 0 for i in India_d_confirmed[1:]], s=1)
 	ax2.scatter(days[1:len(India_d_confirmed)], [i / 1000 if i > 0 else 0 for i in India_d_confirmed[1:]], s=1)
 	#	ax2.scatter(days[1:len(India_d_death)], [i / 1000 for i in India_d_death[1:]], s=1)
 	# ax.legend()
