@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.95
 num_para = 14
 
-num_threads = 7
+num_threads = 10
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -97,7 +97,7 @@ fig_col = 3
 
 # SOME more initialized global variables
 ANTIBODY_RATIO = 0.40
-HIDING_DELAY = 25
+HIDING_DELAY = 35
 HIDING_FRACTION = 0.20
 global Om_start_ix
 hiding_delay = HIDING_DELAY + 365
@@ -866,8 +866,8 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 
 def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, Om_start):
 	# SOME HIDING STUFF
-	hiding_delay = HIDING_DELAY + 365
-	hiding_day = reopen_day1 + hiding_delay
+	hiding_delay = HIDING_DELAY
+	hiding_day = Om_start + hiding_delay
 	hiding_frac = HIDING_FRACTION
 
 	size = len(confirmed)
