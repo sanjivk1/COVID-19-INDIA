@@ -39,7 +39,7 @@ theta = 0.7
 theta2 = 0.8
 
 I_0 = 25
-Om_Intital = 1
+Om_Intital = 5
 beta_range = (1, 50)
 gammaE_range = (0.2, 0.3)
 alpha_range = (0.1, 0.9)
@@ -65,7 +65,7 @@ start_date = '2021-12-01'
 reopen_date1 = '2021-12-07'
 reopen_date2 = '2022-01-19'
 reopen_date3 = '2022-01-19'
-fitting_enddate = '2022-01-19'
+fitting_enddate = '2022-01-17'
 
 Om_start_date = '2021-12-02'
 
@@ -958,10 +958,11 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	metricd0 = r2_score(weighted_d_confirmed, weighted_d_G)
 	metricd1 = r2_score(weighted_d_death, weighted_d_D)
 
-	metricf0 = 0.90 * metric0 + 0.10 * metricd0
-	metricf1 = 0.90 * metric1 + 0.10 * metricd1
+	metricf0 = 0.80 * metric0 + 0.20 * metricd0
+	metricf1 = 0.80 * metric1 + 0.20 * metricd1
 	sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
-	metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
+	#metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
+	metric_antibody = 0  #something wrong with antibody
 	# print("metricf0, metricf1", metricf0,  metricf1)
 	return -(0.95 * metricf0 + 0.05 * metricf1 + 0.0 * metric_antibody)
 
