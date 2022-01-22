@@ -866,8 +866,9 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 
 def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, Om_start):
 	# SOME HIDING STUFF
-	hiding_delay = HIDING_DELAY
-	hiding_day = Om_start + hiding_delay
+	# hiding_delay = HIDING_DELAY
+	# hiding_day = Om_start + hiding_delay
+	hiding_day = hiding_delay
 	hiding_frac = HIDING_FRACTION
 
 	size = len(confirmed)
@@ -1157,7 +1158,8 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 	for i in range(len(release1)):
 		releases[reopen_day1 + i] = release1[i]
 
-		result, [S, E, I, A, IH, IN, D, R, G, H,
+
+	result, [S, E, I, A, IH, IN, D, R, G, H,
 		         S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0, S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
 		         S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2, S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
 		         S4, E4, I4, A4, IH4, IN4, D4, R4, G4, H4,
