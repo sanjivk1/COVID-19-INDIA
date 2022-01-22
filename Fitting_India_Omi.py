@@ -65,7 +65,7 @@ start_date = '2021-12-01'
 reopen_date1 = '2021-12-07'
 reopen_date2 = '2022-01-19'
 reopen_date3 = '2022-01-19'
-fitting_enddate = '2022-01-17'
+fitting_enddate = '2022-01-19'
 
 Om_start_date = '2021-12-15'
 
