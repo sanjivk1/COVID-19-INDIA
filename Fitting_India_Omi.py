@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 num_para = 14
 
-num_threads = 1
+num_threads = 7
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -53,7 +53,7 @@ a3_range = (0.01, 0.2)
 eta_range = (0.001, 0.95)
 c1_fixed = (0.9, 0.9)
 c1_range = (0.8, 1)
-h1_range = (1 / 20, 1 / 10)
+h1_range = (1 / 25, 1 / 10)
 Hiding_init1_range = (0.001, 10)
 h2_range = (1 / 30, 1 / 14)
 Hiding_init2_range = (0, 10)
@@ -62,7 +62,7 @@ k2_range = (0.1, 2)
 E_initial_range = (0.0000000001, 1)
 I_initial_range = (0.0000000001, 1)
 start_date = '2021-12-01'
-reopen_date1 = '2021-12-07'
+reopen_date1 = '2021-12-02'
 reopen_date2 = '2022-01-19'
 reopen_date3 = '2022-01-19'
 fitting_enddate = '2022-01-19'
@@ -965,7 +965,7 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
 	# metric_antibody = 0  #something wrong with antibody
 	# print("metricf0, metricf1", metricf0,  metricf1)
-	return -(0.90 * metricf0 + 0.05 * metricf1 + 0.05 * metric_antibody)
+	return -(0.80 * metricf0 + 0.15 * metricf1 + 0.05 * metric_antibody)
 
 
 # return -(0.90 * metricf0 + 0.10 * metricf1)
