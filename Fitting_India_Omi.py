@@ -107,7 +107,7 @@ hiding_frac = HIDING_FRACTION
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
 
-states = ['mn']
+# states = ['mn']
 
 state_dict = {'up': 'Uttar Pradesh',
               'mh': 'Maharastra',
