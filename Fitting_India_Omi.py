@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.95
 num_para = 14
 
-num_threads = 10
+num_threads = 5
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -54,13 +54,13 @@ eta_range = (0.001, 0.95)
 c1_fixed = (0.9, 0.9)
 c1_range = (0.8, 1)
 h1_range = (1 / 20, 1 / 10)
-Hiding_init1_range = (0, 10)
+Hiding_init1_range = (0.001, 10)
 h2_range = (1 / 30, 1 / 14)
 Hiding_init2_range = (0, 10)
 k_range = (0.1, 2)
 k2_range = (0.1, 2)
-E_initial_range = (0, 1)
-I_initial_range = (0, 1)
+E_initial_range = (0.001, 1)
+I_initial_range = (0.001, 1)
 start_date = '2021-12-01'
 reopen_date1 = '2021-12-07'
 reopen_date2 = '2022-01-19'
@@ -107,7 +107,7 @@ hiding_frac = HIDING_FRACTION
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
 
-# states = ['dl']
+states = ['mn']
 
 state_dict = {'up': 'Uttar Pradesh',
               'mh': 'Maharastra',
