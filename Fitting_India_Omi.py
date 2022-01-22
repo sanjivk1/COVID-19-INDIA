@@ -22,10 +22,10 @@ import matplotlib.dates as mdates
 
 np.set_printoptions(threshold=sys.maxsize)
 # Geo = 0.98
-Geo = 0.95
+Geo = 0.98
 num_para = 14
 
-num_threads = 5
+num_threads = 1
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -39,7 +39,7 @@ theta = 0.7
 theta2 = 0.8
 
 I_0 = 25
-Om_Intital = 5
+Om_Intital = 50
 beta_range = (1, 50)
 gammaE_range = (0.2, 0.3)
 alpha_range = (0.1, 0.9)
@@ -59,15 +59,15 @@ h2_range = (1 / 30, 1 / 14)
 Hiding_init2_range = (0, 10)
 k_range = (0.1, 2)
 k2_range = (0.1, 2)
-E_initial_range = (0.001, 1)
-I_initial_range = (0.001, 1)
+E_initial_range = (0.0000000001, 1)
+I_initial_range = (0.0000000001, 1)
 start_date = '2021-12-01'
 reopen_date1 = '2021-12-07'
 reopen_date2 = '2022-01-19'
 reopen_date3 = '2022-01-19'
 fitting_enddate = '2022-01-17'
 
-Om_start_date = '2021-12-02'
+Om_start_date = '2021-12-15'
 
 vac_date1 = '2021-12-01'
 daily_vspeed1 = 0.0015
@@ -962,10 +962,10 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	metricf0 = 0.80 * metric0 + 0.20 * metricd0
 	metricf1 = 0.80 * metric1 + 0.20 * metricd1
 	sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
-	#metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
-	metric_antibody = 0  #something wrong with antibody
+	metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
+	# metric_antibody = 0  #something wrong with antibody
 	# print("metricf0, metricf1", metricf0,  metricf1)
-	return -(0.95 * metricf0 + 0.05 * metricf1 + 0.0 * metric_antibody)
+	return -(0.90 * metricf0 + 0.05 * metricf1 + 0.05 * metric_antibody)
 
 
 # return -(0.90 * metricf0 + 0.10 * metricf1)
