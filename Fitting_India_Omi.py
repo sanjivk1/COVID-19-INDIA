@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 num_para = 14
 
-num_threads = 1
+num_threads = 5
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -107,7 +107,7 @@ hiding_frac = HIDING_FRACTION
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
 
-states = ['mn']
+# states = ['mn']
 
 state_dict = {'up': 'Uttar Pradesh',
               'mh': 'Maharastra',
@@ -960,13 +960,13 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	metricd0 = r2_score(weighted_d_confirmed, weighted_d_G)
 	metricd1 = r2_score(weighted_d_death, weighted_d_D)
 
-	metricf0 = 0.60 * metric0 + 0.40 * metricd0
-	metricf1 = 0.60 * metric1 + 0.40 * metricd1
+	metricf0 = 0.80 * metric0 + 0.20 * metricd0
+	metricf1 = 0.80 * metric1 + 0.20 * metricd1
 	sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
 	metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
 	# metric_antibody = 0  #something wrong with antibody
 	# print("metricf0, metricf1", metricf0,  metricf1)
-	return -(0.65 * metricf0 + 0.3 * metricf1 + 0.05 * metric_antibody)
+	return -(0.75 * metricf0 + 0.2 * metricf1 + 0.05 * metric_antibody)
 
 
 # return -(0.90 * metricf0 + 0.10 * metricf1)
