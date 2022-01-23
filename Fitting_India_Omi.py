@@ -52,7 +52,7 @@ a2_range = (0.001, 0.2)
 a3_range = (0.01, 0.2)
 eta_range = (0.001, 0.95)
 c1_fixed = (0.9, 0.9)
-c1_range = (0.8, 1)
+c1_range = (0.9, 1)
 h1_range = (1 / 25, 1 / 10)
 Hiding_init1_range = (0, 10)
 h2_range = (1 / 30, 1 / 14)
@@ -809,6 +809,7 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 				H0[-1] -= release * frac0
 				H1[-1] -= release * frac1
 				H2[-1] -= release * frac2
+				H3[-1] -= release * frac3
 				H4[-1] -= release * frac4
 		# Hiding0 += release
 		elif i == hiding_day:
@@ -1081,7 +1082,7 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 	c_max = 0
 	min_loss = 100000
 	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 22):  # SK-1-10--
-		for c1 in np.arange(c1_range[0], c1_range[1], 0.02):  # Sk-1-10 changed from .01
+		for c1 in np.arange(c1_range[0], c1_range[1], 0.05):  # Sk-1-10 changed from .01
 			# optimal = minimize(loss, [10, 0.05, 0.01, 0.1, 0.1, 0.1, 0.02], args=(c1, confirmed, death, n_0, SIDRG_sd),
 			optimal = minimize(loss_init_Om, [uni(beta_range[0], beta_range[1]),
 			                                  uni(gammaE_range[0], gammaE_range[1]),
@@ -1660,7 +1661,7 @@ def plot_full_Om(state, confirmed, death, days, n_0, para, state_path, vaccine_s
 	ax4.plot(days, [i / 1000 for i in H1], label='H1')
 	ax4.plot(days, [i / 1000 for i in H2], label='H2')
 	ax4.plot(days, [i / 1000 for i in H3], label='H3')
-	ax4.plot(days, [i / 1000 for i in H3], label='H4')
+	ax4.plot(days, [i / 1000 for i in H4], label='H4')
 
 	ax5.plot(days, betas, label='beta')
 

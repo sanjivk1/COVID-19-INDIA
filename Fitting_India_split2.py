@@ -737,6 +737,7 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 				H0[-1] -= release * frac0
 				H1[-1] -= release * frac1
 				H2[-1] -= release * frac2
+				H3[-1] -= release * frac3
 				H4[-1] -= release * frac4
 		# Hiding0 += release
 		elif i == hiding_day:
