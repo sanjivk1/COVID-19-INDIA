@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 num_para = 14
 
-num_threads = 2
+num_threads = 1
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -107,7 +107,7 @@ hiding_frac = HIDING_FRACTION
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
 
-# states = ['mn']
+states = ['mn']
 
 state_dict = {'up': 'Uttar Pradesh',
               'mh': 'Maharastra',
@@ -1654,11 +1654,13 @@ def plot_full_Om(state, confirmed, death, days, n_0, para, state_path, vaccine_s
 	ax3.plot(days, [i / 1000 for i in S1], label='S1')
 	ax3.plot(days, [i / 1000 for i in S2], label='S2')
 	ax3.plot(days, [i / 1000 for i in S3], label='S3')
+	ax3.plot(days, [i / 1000 for i in S4], label='S4')
 
 	ax4.plot(days, [i / 1000 for i in H0], label='H0')
 	ax4.plot(days, [i / 1000 for i in H1], label='H1')
 	ax4.plot(days, [i / 1000 for i in H2], label='H2')
 	ax4.plot(days, [i / 1000 for i in H3], label='H3')
+	ax4.plot(days, [i / 1000 for i in H3], label='H4')
 
 	ax5.plot(days, betas, label='beta')
 
