@@ -52,7 +52,7 @@ a2_range = (0.001, 0.2)
 a3_range = (0.01, 0.2)
 eta_range = (0.001, 0.95)
 c1_fixed = (0.9, 0.9)
-c1_range = (0.9, 1)
+c1_range = (0.8, 1)
 h1_range = (1 / 25, 1 / 10)
 Hiding_init1_range = (0, 10)
 h2_range = (1 / 30, 1 / 14)
@@ -1082,7 +1082,7 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 	c_max = 0
 	min_loss = 100000
 	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 22):  # SK-1-10--
-		for c1 in np.arange(c1_range[0], c1_range[1], 0.05):  # Sk-1-10 changed from .01
+		for c1 in np.arange(c1_range[0], c1_range[1], 0.02):  # Sk-1-10 changed from .01
 			# optimal = minimize(loss, [10, 0.05, 0.01, 0.1, 0.1, 0.1, 0.02], args=(c1, confirmed, death, n_0, SIDRG_sd),
 			optimal = minimize(loss_init_Om, [uni(beta_range[0], beta_range[1]),
 			                                  uni(gammaE_range[0], gammaE_range[1]),
