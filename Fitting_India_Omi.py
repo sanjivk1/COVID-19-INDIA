@@ -54,28 +54,28 @@ eta_range = (0.001, 0.95)
 c1_fixed = (0.9, 0.9)
 c1_range = (0.8, 1)
 h1_range = (1 / 25, 1 / 10)
-Hiding_init1_range = (0.001, 10)
+Hiding_init1_range = (0, 10)
 h2_range = (1 / 30, 1 / 14)
 Hiding_init2_range = (0, 10)
 k_range = (0.1, 2)
 k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
-start_date = '2021-12-01'
-reopen_date1 = '2021-12-02'
+start_date = '2021-11-15'
+reopen_date1 = '2021-12-01'
 reopen_date2 = '2022-01-19'
 reopen_date3 = '2022-01-19'
 fitting_enddate = '2022-01-19'
 
-Om_start_date = '2021-12-10'
+Om_start_date = '2021-12-15'
 
-vac_date1 = '2021-12-01'
+vac_date1 = '2021-11-15'
 daily_vspeed1 = 0.0015
-vac_date2 = '2021-12-02'
+vac_date2 = '2021-11-16'
 daily_vspeed2 = 0.00225
 daily_vspeed3 = 0.0036
 daily_vspeed4 = 0.004
-vac_date3 = '2021-12-03'
+vac_date3 = '2021-11-17'
 vac3_On = True
 # daily_vspeed = 0mohfwOct2.json
 v_period1 = 14
@@ -959,13 +959,13 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	metricd0 = r2_score(weighted_d_confirmed, weighted_d_G)
 	metricd1 = r2_score(weighted_d_death, weighted_d_D)
 
-	metricf0 = 0.50 * metric0 + 0.50 * metricd0
-	metricf1 = 0.50 * metric1 + 0.50 * metricd1
+	metricf0 = 0.60 * metric0 + 0.40 * metricd0
+	metricf1 = 0.60 * metric1 + 0.40 * metricd1
 	sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
 	metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
 	# metric_antibody = 0  #something wrong with antibody
 	# print("metricf0, metricf1", metricf0,  metricf1)
-	return -(0.60 * metricf0 + 0.35 * metricf1 + 0.05 * metric_antibody)
+	return -(0.65 * metricf0 + 0.3 * metricf1 + 0.05 * metric_antibody)
 
 
 # return -(0.90 * metricf0 + 0.10 * metricf1)
