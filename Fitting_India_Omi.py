@@ -39,7 +39,7 @@ theta = 0.7
 theta2 = 0.8
 
 I_0 = 25
-Om_Intital = 10
+Om_Intital = 4
 beta_range = (1, 50)
 gammaE_range = (0.2, 0.3)
 alpha_range = (0.1, 0.9)
