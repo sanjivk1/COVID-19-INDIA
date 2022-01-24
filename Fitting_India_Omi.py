@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 num_para = 14
 
-num_threads = 10
+num_threads = 7
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -53,7 +53,7 @@ a3_range = (0.01, 0.2)
 eta_range = (0.001, 0.95)
 c1_fixed = (0.9, 0.9)
 c1_range = (0.8, 1)
-h1_range = (1 / 25, 1 / 10)
+h1_range = (1 / 30, 1 / 10)
 Hiding_init1_range = (0, 10)
 h2_range = (1 / 30, 1 / 14)
 Hiding_init2_range = (0, 10)
@@ -62,7 +62,7 @@ k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
 start_date = '2021-11-15'
-reopen_date1 = '2021-12-01'
+reopen_date1 = '2021-11-16'
 reopen_date2 = '2022-01-22'
 reopen_date3 = '2022-01-22'
 fitting_enddate = '2022-01-22'
@@ -960,13 +960,13 @@ def loss_init_Om(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1, 
 	metricd0 = r2_score(weighted_d_confirmed, weighted_d_G)
 	metricd1 = r2_score(weighted_d_death, weighted_d_D)
 
-	metricf0 = 0.80 * metric0 + 0.20 * metricd0
-	metricf1 = 0.80 * metric1 + 0.20 * metricd1
+	metricf0 = 0.70 * metric0 + 0.30 * metricd0
+	metricf1 = 0.70 * metric1 + 0.30 * metricd1
 	sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
 	metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
 	# metric_antibody = 0  #something wrong with antibody
 	# print("metricf0, metricf1", metricf0,  metricf1)
-	return -(0.75 * metricf0 + 0.2 * metricf1 + 0.05 * metric_antibody)
+	return -(0.70 * metricf0 + 0.25 * metricf1 + 0.05 * metric_antibody)
 
 
 # return -(0.90 * metricf0 + 0.10 * metricf1)
@@ -1081,7 +1081,7 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
 	# 	death = [max(death[i] * scale2[i], 1) for i in range(size)]
 	c_max = 0
 	min_loss = 100000
-	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 22):  # SK-1-10--
+	for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 35):  # SK-1-10--
 		for c1 in np.arange(c1_range[0], c1_range[1], 0.02):  # Sk-1-10 changed from .01
 			# optimal = minimize(loss, [10, 0.05, 0.01, 0.1, 0.1, 0.1, 0.02], args=(c1, confirmed, death, n_0, SIDRG_sd),
 			optimal = minimize(loss_init_Om, [uni(beta_range[0], beta_range[1]),
