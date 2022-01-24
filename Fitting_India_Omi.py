@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 num_para = 14
 
-num_threads = 5
+num_threads = 10
 # num_threads = 1 #SK-12-24
 num_CI = 1000
 # num_CI = 5
@@ -96,7 +96,7 @@ fig_row = 5
 fig_col = 3
 
 # SOME more initialized global variables
-ANTIBODY_RATIO = 0.40
+ANTIBODY_RATIO = 0.60
 HIDING_DELAY = 35
 HIDING_FRACTION = 0.20
 global Om_start_ix
