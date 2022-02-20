@@ -1931,7 +1931,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 		#		 color=fig_color)
 		ax2.plot(days[1:len(India_dG)], [(India_dG[i] + India_dG_Om[i]) / 1000 for i in range(1, len(India_dG))],
 		         label=f'{round(Hiding_init3 * 100)}%', color=fig_color)
-		ax3.plot(days[1:len(India_dG_Om)], [i / 1000 for i in India_dG_Om[1:]], label=f'{round(Hiding_init3 * 100)}%',
+		ax3.plot(days[240:len(India_dG_Om)], [i / 1000 for i in India_dG_Om[240:]], label=f'{round(Hiding_init3 * 100)}%',
 		         color=fig_color)
 
 		India_results.extend(
@@ -2825,46 +2825,51 @@ def box_all():
 	RMSE_df = pd.read_csv(f'{sim_folder}/RMSE.csv')
 	pop_df = pd.read_csv(PopFile)
 	RMSEs = []
-	# RMSEs_p1 = []
-	# RMSEs_p2 = []
+	RMSEs_p1 = []
+	RMSEs_p2 = []
+
 	R2s = []
-	# R2s_p1 = []
-	# R2s_p2 = []
+	R2s_p1 = []
+	R2s_p2 = []
+
 	for state in states:
 		state_full = state_dict[state]
 		n_0 = pop_df[pop_df.iloc[:, 0] == state].iloc[0]['POP']
 		row = RMSE_df[RMSE_df['state'] == state_full].iloc[0]
 		RMSEs.append(row['RMSE_confirmed'] / n_0)
-		# RMSEs_p1.append(row['RMSE_confirmed_phase1'] / n_0)
-		# RMSEs_p2.append(row['RMSE_confirmed_phase2'] / n_0)
+		RMSEs_p1.append(row['RMSE_confirmed_phase1'] / n_0)
+		RMSEs_p2.append(row['RMSE_confirmed_phase2'] / n_0)
 
 		R2s.append(row['R2_confirmed'])
-		# R2s_p1.append(row['R2_confirmed_phase1'])
-		# R2s_p2.append(row['R2_confirmed_phase2'])
+		R2s_p1.append(row['R2_confirmed_phase1'])
+		R2s_p2.append(row['R2_confirmed_phase2'])
 
 	fig = plt.figure()
-	fig.suptitle('RMSE per capita')
-	ax = fig.add_subplot()
-	ax.boxplot(RMSEs)
-	ax.set_xticklabels(['Confirmed cases'])
-	fig.savefig(f'{sim_folder}/box_RMSE.png', bbox_inches='tight')
-	plt.close(fig)
+	# fig.suptitle('RMSE per capita')
+	ax = fig.add_subplot(121)
+	ax.set_title('RMSE per Capita')
+	ax.boxplot([RMSEs], showfliers=False)
+	ax.set_xticklabels([''])
+	# fig.savefig(f'{sim_folder}/box_RMSE.png', bbox_inches='tight')
+	# plt.close(fig)
 
-	fig = plt.figure()
-	fig.suptitle('R2 Score')
-	ax = fig.add_subplot()
-	ax.boxplot(R2s)
-	ax.set_xticklabels(['Confirmed cases'])
-	fig.savefig(f'{sim_folder}/box_R2.png', bbox_inches='tight')
+	# fig = plt.figure()
+	# fig.suptitle('R2 Score')
+	ax = fig.add_subplot(122)
+	ax.set_title('R2 Score')
+	ax.boxplot([R2s], showfliers=False)
+	ax.set_xticklabels([''])
+	fig.tight_layout()
+	fig.savefig(f'{sim_folder}/boxplot.png', bbox_inches='tight')
 	plt.close(fig)
 	return
 
 
 def main():
 	# fit_all_split(fitting_enddate)
-	# compareVacRatesExtended()
+	compareVacRatesExtended()
 	# RMSE_all()
-	box_all()
+	# box_all()
 
 	# comparisonTable(fitting_enddate, reopen_date3)
 	# IndiaCumulativeByVacGroup()
