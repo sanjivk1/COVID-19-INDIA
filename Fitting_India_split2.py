@@ -95,9 +95,11 @@ size_ext = 150
 fig_row = 5
 fig_col = 3
 
+VAC_EFF = 0.50
 ANTIBODY_RATIO = 0.40
-HIDING_DELAY = 23
-HIDING_FRACTION = 0.15
+HIDING_DELAY = 300 #23
+HIDING_FRACTION = 0
+
 
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
@@ -537,7 +539,7 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		dR1_Om = (gamma + gamma2) * I1_Om[-1]
 		dG1_Om = (1 - alpha) * gammaE * E1_Om[-1]
 
-		vac_om_factor = 2
+		vac_om_factor = 1/VAC_EFF
 		# SK
 		# SK-12/7
 		dS2_Om = beta_Om * (1 - vac_eff1 / vac_om_factor) * S2[-1] * (I_Om + A_Om) / n_0  # SK-12/7
@@ -1788,6 +1790,11 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 
 	fig_India = plt.figure(figsize=(12, 4.5))
 	fig_India.suptitle(f'India {round(1 / h3)} Days')
+	if round(1/h3) == 30:
+		fig_India.suptitle(f'India: Fast Release rate')
+	else:
+		fig_India.suptitle(f'India: Moderate Release rate')
+
 	ax = fig_India.add_subplot(132)
 	ax2 = fig_India.add_subplot(133)
 	ax3 = fig_India.add_subplot(131)
@@ -1957,7 +1964,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 
 	fig_India.autofmt_xdate()
 	fig_India.savefig(
-		f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/India_{round(1 / h3)}.png',
+		f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/India_{round(1 / h3)}_{HIDING_FRACTION}_{VAC_EFF}.png',
 		bbox_inches="tight")
 	plt.close(fig_India)
 	# print(state_results)
@@ -2349,8 +2356,8 @@ def moving_avg(original_list, days):
 def compareVacRatesExtended():
 	sim_date = fitting_enddate
 	# sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
-	sim_date = '2021-11-14'
-	sim_folder = f'india/fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
+	sim_date = '2021-12-15'
+	sim_folder = f'india/T10_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
 	# Hiding_init3_range = np.arange(0, 1.01, 1)
 	Hiding_init3_range = [0, 1]
 
@@ -2358,20 +2365,20 @@ def compareVacRatesExtended():
 	#                      HIDING_FRACTION)
 	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 30, Hiding_init3_range, reopen_date3, HIDING_DELAY,
 	                     HIDING_FRACTION)
-	extend_release_allV2_NoOmi(sim_date, sim_folder, size_ext, 1 / 60, Hiding_init3_range, reopen_date3, HIDING_DELAY,
+	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 60, Hiding_init3_range, reopen_date3, HIDING_DELAY,
 	                     HIDING_FRACTION)
-	extend_release_allV2_NoOmi(sim_date, sim_folder, size_ext, 1 / 45, Hiding_init3_range, reopen_date3, HIDING_DELAY,
-	                     HIDING_FRACTION)
+	# extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 45, Hiding_init3_range, reopen_date3, HIDING_DELAY,
+	#                      HIDING_FRACTION)
 
-	gridFiguresV2(sim_date, 30, Hiding_init3_range)
+	# gridFiguresV2(sim_date, 30, Hiding_init3_range)
 	# gridFiguresV2(sim_date, 90, Hiding_init3_range)
 	gridFiguresV2(sim_date, 60, Hiding_init3_range)
-	gridFiguresV2(sim_date, 45, Hiding_init3_range)
+	# gridFiguresV2(sim_date, 45, Hiding_init3_range)
 
 	plotExtensionComposition(sim_date, 30, reopen_date3)
 	# plotExtensionComposition(sim_date, 90, reopen_date3)
 	plotExtensionComposition(sim_date, 60, reopen_date3)
-	plotExtensionComposition(sim_date, 45, reopen_date3)
+	# plotExtensionComposition(sim_date, 45, reopen_date3)
 	return
 
 
