@@ -2785,7 +2785,7 @@ def RMSE_all():
 	ax1.set_title('Cumulative Cases (Thousand)')
 	ax2.set_title('Cumulative Deaths (Thousand)')
 	ax3.set_title('Daily Cases (Thousand)')
-	ax4.set_title('Daily Cases (Thousand)')
+	ax4.set_title('Daily Deaths (Thousand)')
 	dates = [datetime.datetime.strptime(date, '%Y-%m-%d') for date in dates]
 
 	ax1.scatter(dates, [i / 1000 for i in India_confirmed], label='Reported', marker='.', linewidths=0)
@@ -2818,10 +2818,53 @@ def RMSE_all():
 	return
 
 
+def box_all():
+	sim_date = fitting_enddate
+	sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
+	PopFile = 'india/state_population.csv'
+	RMSE_df = pd.read_csv(f'{sim_folder}/RMSE.csv')
+	pop_df = pd.read_csv(PopFile)
+	RMSEs = []
+	# RMSEs_p1 = []
+	# RMSEs_p2 = []
+	R2s = []
+	# R2s_p1 = []
+	# R2s_p2 = []
+	for state in states:
+		state_full = state_dict[state]
+		n_0 = pop_df[pop_df.iloc[:, 0] == state].iloc[0]['POP']
+		row = RMSE_df[RMSE_df['state'] == state_full].iloc[0]
+		RMSEs.append(row['RMSE_confirmed'] / n_0)
+		# RMSEs_p1.append(row['RMSE_confirmed_phase1'] / n_0)
+		# RMSEs_p2.append(row['RMSE_confirmed_phase2'] / n_0)
+
+		R2s.append(row['R2_confirmed'])
+		# R2s_p1.append(row['R2_confirmed_phase1'])
+		# R2s_p2.append(row['R2_confirmed_phase2'])
+
+	fig = plt.figure()
+	fig.suptitle('RMSE per capita')
+	ax = fig.add_subplot()
+	ax.boxplot(RMSEs)
+	ax.set_xticklabels(['Confirmed cases'])
+	fig.savefig(f'{sim_folder}/box_RMSE.png', bbox_inches='tight')
+	plt.close(fig)
+
+	fig = plt.figure()
+	fig.suptitle('R2 Score')
+	ax = fig.add_subplot()
+	ax.boxplot(R2s)
+	ax.set_xticklabels(['Confirmed cases'])
+	fig.savefig(f'{sim_folder}/box_R2.png', bbox_inches='tight')
+	plt.close(fig)
+	return
+
+
 def main():
 	# fit_all_split(fitting_enddate)
-	compareVacRatesExtended()
+	# compareVacRatesExtended()
 	# RMSE_all()
+	box_all()
 
 	# comparisonTable(fitting_enddate, reopen_date3)
 	# IndiaCumulativeByVacGroup()
