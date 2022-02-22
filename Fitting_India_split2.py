@@ -95,10 +95,10 @@ size_ext = 150
 fig_row = 5
 fig_col = 3
 
-VAC_EFF = 0.50
+VAC_EFF = 0.75
 ANTIBODY_RATIO = 0.40
-HIDING_DELAY = 300 #23
-HIDING_FRACTION = 0
+HIDING_DELAY = 23
+HIDING_FRACTION = 0.15
 
 
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
