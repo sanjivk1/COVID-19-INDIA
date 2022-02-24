@@ -2892,13 +2892,15 @@ def plot_state(state, ax, path):
 	sim_df = pd.read_csv(f'{path}/{state}/sim.csv')
 	dates = sim_df.columns[1:].tolist()
 	G = sim_df[sim_df['series'] == 'G'].iloc[0, 1:]
+	dG = [G[i] - G[i - 1] for i in range(1, len(G))]
 	ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
 	data_df = pd.read_csv(ConfirmFile)
 	confirmed = data_df[data_df['state'] == state].iloc[0].loc[dates[0]:dates[-1]]
+	dconfirmed = [confirmed[i] - confirmed[i - 1] for i in range(1, len(confirmed))]
 	dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in dates]
 	ax.set_title(state_dict[state])
-	ax.plot(dates, [g / 1000 for g in G], label='G')
-	ax.plot(dates, [g / 1000 for g in confirmed], linewidth=2, linestyle=':', label='Cumulative\nCases')
+	ax.plot(dates[1:], dG, label='dG')
+	ax.plot(dates[1:], dconfirmed, linewidth=2, linestyle=':', label='Daily\nCases')
 	return
 
 
