@@ -2872,9 +2872,40 @@ def box_all():
 	return
 
 
+def grid_all(end_date):
+	path = f'india/T{num_threads}_fitting_split2C_{end_date}_{reopen_date1}_{reopen_date2}'
+	fig = plt.figure(figsize=(16, 16))
+	for i in range(len(states)):
+		ax = fig.add_subplot(8, 5, i + 1)
+		state = sorted(states)[i]
+		plot_state(state, ax, path)
+
+	fig.autofmt_xdate(rotation=45)
+	fig.tight_layout()
+	ax.legend(bbox_to_anchor=(1.1, 0), loc="lower left")
+	fig.savefig(f'{path}/grid.png', bbox_inches='tight')
+	plt.close(fig)
+	return
+
+
+def plot_state(state, ax, path):
+	sim_df = pd.read_csv(f'{path}/{state}/sim.csv')
+	dates = sim_df.columns[1:].tolist()
+	G = sim_df[sim_df['series'] == 'G'].iloc[0, 1:]
+	ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
+	data_df = pd.read_csv(ConfirmFile)
+	confirmed = data_df[data_df['state'] == state].iloc[0].loc[dates[0]:dates[-1]]
+	dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in dates]
+	ax.set_title(state_dict[state])
+	ax.plot(dates, [g / 1000 for g in G], label='G')
+	ax.plot(dates, [g / 1000 for g in confirmed], linewidth=2, linestyle=':', label='Cumulative\nCases')
+	return
+
+
 def main():
 	# fit_all_split(fitting_enddate)
-	compareVacRatesExtended()
+	grid_all(fitting_enddate)
+	# compareVacRatesExtended()
 	# RMSE_all()
 	# box_all()
 
