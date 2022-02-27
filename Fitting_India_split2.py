@@ -95,10 +95,10 @@ size_ext = 150
 fig_row = 5
 fig_col = 3
 
-VAC_EFF = 0.75
+VAC_EFF = 0.75   # Two values to be used 0.5 and 0.75
 ANTIBODY_RATIO = 0.40
-HIDING_DELAY = 23
-HIDING_FRACTION = 0.15
+HIDING_DELAY = 23   # Set it to 360 to remove lockdown
+HIDING_FRACTION = 0.25  # Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown
 
 
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
