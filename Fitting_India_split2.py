@@ -95,11 +95,10 @@ size_ext = 150
 fig_row = 5
 fig_col = 3
 
-VAC_EFF = 0.75   # Two values to be used 0.5 and 0.75
+VAC_EFF = 0.75  # Two values to be used 0.5 and 0.75
 ANTIBODY_RATIO = 0.40
-HIDING_DELAY = 23   # Set it to 360 to remove lockdown
+HIDING_DELAY = 23  # Set it to 360 to remove lockdown
 HIDING_FRACTION = 0.25  # Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown
-
 
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
@@ -539,7 +538,7 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		dR1_Om = (gamma + gamma2) * I1_Om[-1]
 		dG1_Om = (1 - alpha) * gammaE * E1_Om[-1]
 
-		vac_om_factor = 1/VAC_EFF
+		vac_om_factor = 1 / VAC_EFF
 		# SK
 		# SK-12/7
 		dS2_Om = beta_Om * (1 - vac_eff1 / vac_om_factor) * S2[-1] * (I_Om + A_Om) / n_0  # SK-12/7
@@ -1780,7 +1779,6 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_p
 	return G0, G1, G2, G3, G4, D0, D1, D2, D3, D4, G, D, dG, dD, confirmed, death, d_confirmed, d_death, days_full, dG_Om
 
 
-
 def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_range, reopen_date3, hiding_delay,
                          hiding_frac):
 	# postfix = '_1_9'
@@ -1790,7 +1788,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 
 	fig_India = plt.figure(figsize=(12, 4.5))
 	fig_India.suptitle(f'India {round(1 / h3)} Days')
-	if round(1/h3) == 30:
+	if round(1 / h3) == 30:
 		fig_India.suptitle(f'India: Fast Release rate')
 	else:
 		fig_India.suptitle(f'India: Moderate Release rate')
@@ -1938,19 +1936,32 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 		#		 color=fig_color)
 		ax2.plot(days[1:len(India_dG)], [(India_dG[i] + India_dG_Om[i]) / 1000 for i in range(1, len(India_dG))],
 		         label=f'{round(Hiding_init3 * 100)}%', color=fig_color)
-		ax3.plot(days[240:len(India_dG_Om)], [i / 1000 for i in India_dG_Om[240:]], label=f'{round(Hiding_init3 * 100)}%',
+		ax3.plot(days[240:len(India_dG_Om)], [i / 1000 for i in India_dG_Om[240:]],
+		         label=f'{round(Hiding_init3 * 100)}%',
 		         color=fig_color)
 
 		India_results.extend(
 			[India_G0, India_G1, India_G2, India_G3, India_G4, India_D0, India_D1, India_D2, India_D3, India_D4,
 			 India_G, India_D, India_dG, India_dD, India_dG_Om])
 
-	# ax.fill_between(days[1:len(India_dG)], [i / 1000 for i in India_results[12][1:]],
-	#                 [i / 1000 for i in India_results[-3][1:]], alpha=0.3, color='orange')
-	# ax2.fill_between(days[1:len(India_dD)], [i / 1000 for i in India_results[13][1:]],
-	#                  [i / 1000 for i in India_results[-2][1:]], alpha=0.3, color='orange')
-	#	ax3.fill_between(days[1:len(India_dG_Om)], [i / 1000 for i in India_results[12][1:]],
-	#					 [i / 1000 for i in India_results[-1][1:]], alpha=0.3, color='red')
+	India_dG0 = India_results[0 * 15 + 12][1:]
+	print(India_dG0)
+	India_dG1 = India_results[1 * 15 + 12][1:]
+	India_dG_all0 = [India_results[0 * 15 + 12][i] + India_results[0 * 15 + 14][i] for i in
+	                 range(1, len(India_results[0 * 15 + 12]))]
+	India_dG_all1 = [India_results[1 * 15 + 12][i] + India_results[1 * 15 + 14][i] for i in
+	                 range(1, len(India_results[1 * 15 + 12]))]
+	India_dG_Om0 = India_results[0 * 15 + 14][1:]
+	India_dG_Om1 = India_results[1 * 15 + 14][1:]
+	ax.fill_between(days[1:len(India_dG)], [i / 1000 for i in India_dG0],
+	                [i / 1000 for i in India_dG1], alpha=0.3, color='orange',
+	                where=[India_dG1[i] < India_dG0[i] for i in range(len(India_dG0))])
+	ax2.fill_between(days[1:len(India_dG)], [i / 1000 for i in India_dG_all0],
+	                 [i / 1000 for i in India_dG_all1], alpha=0.3, color='orange',
+	                 where=[India_dG_all1[i] < India_dG_all0[i] for i in range(len(India_dG_all0))])
+	ax3.fill_between(days[1:len(India_dG_Om)], [i / 1000 for i in India_dG_Om0],
+	                 [i / 1000 for i in India_dG_Om1], alpha=0.3, color='orange',
+	                 where=[India_dG_Om1[i] < India_dG_Om0[i] for i in range(len(India_dG_Om0))])
 
 	# ax.scatter(days[1:len(India_d_confirmed)], [i / 1000 for i in India_d_confirmed[1:]], linewidth=5, linestyle=':')
 	# ax2.scatter(days[1:len(India_d_death)], [i / 1000 for i in India_d_death[1:]], linewidth=5, linestyle=':')
@@ -1992,7 +2003,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 
 
 def extend_state_split_NoOmi(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_path, sim_enddate, data_enddate,
-                       ext_days, h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac):
+                             ext_days, h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac):
 	print('extending', state)
 	# state_path = f'india/extended_split2C_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
 	# if not os.path.exists(state_path):
@@ -2105,8 +2116,8 @@ def extend_state_split_NoOmi(state, ConfirmFile, DeathFile, PopFile, ParaFile, s
 	         S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
 	         betas] = \
 		simulate_vac(size + ext_days, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2,
-		                     gamma3, a1, a2, a3, eta, c1, n_0, vaccine_speeds, v_period1, v_period2,  v_eff1,
-		                     v_eff2,  releases)
+		             gamma3, a1, a2, a3, eta, c1, n_0, vaccine_speeds, v_period1, v_period2, v_eff1,
+		             v_eff2, releases)
 
 	dG = [G[i] - G[i - 1] for i in range(1, len(G))]
 	dG.insert(0, 0)
@@ -2117,13 +2128,11 @@ def extend_state_split_NoOmi(state, ConfirmFile, DeathFile, PopFile, ParaFile, s
 	# dG_Om = [G_Om[i] - G_Om[i - 1] for i in range(1, len(G))]
 	# dG_Om.insert(0, 0)
 
-	return G0, G1, G2, G3, D0, D1, D2, D3,  G, D, dG, dD, confirmed, death, d_confirmed, d_death, days_full
-
-
+	return G0, G1, G2, G3, D0, D1, D2, D3, G, D, dG, dD, confirmed, death, d_confirmed, d_death, days_full
 
 
 def extend_release_allV2_NoOmi(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_range, reopen_date3, hiding_delay,
-                         hiding_frac):
+                               hiding_frac):
 	# postfix = '_1_9'
 	matplotlib.use('Agg')
 
@@ -2171,15 +2180,17 @@ def extend_release_allV2_NoOmi(sim_enddate, sim_folder, ext_days, h3, Hiding_ini
 			state_path = f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
 			G0, G1, G2, G3, D0, D1, D2, D3, G, D, dG, dD, confirmed, death, d_confirmed, d_death, days = \
 				extend_state_split_NoOmi(state, 'india/indian_cases_confirmed_cases.csv',
-				                   'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
-				                   f'{sim_folder}/{state}/para.csv', state_path, sim_enddate, data_enddate, ext_days,
-				                   h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac)
+				                         'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
+				                         f'{sim_folder}/{state}/para.csv', state_path, sim_enddate, data_enddate,
+				                         ext_days,
+				                         h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac)
 			# WHY-SK
 			if not state_results[state]:
 				state_results[state].extend(
-					[[datetime.datetime.strftime(day, '%Y-%m-%d') for day in days], G0, G1, G2, G3, D0, D1, D2, D3, G, D, dG, dD])
+					[[datetime.datetime.strftime(day, '%Y-%m-%d') for day in days], G0, G1, G2, G3, D0, D1, D2, D3, G,
+					 D, dG, dD])
 			else:
-				state_results[state].extend([G0, G1, G2, G3,  D0, D1, D2, D3,  G, D, dG, dD])
+				state_results[state].extend([G0, G1, G2, G3, D0, D1, D2, D3, G, D, dG, dD])
 
 			if len(India_G) == 0:
 				India_G0 = G0.copy()
@@ -2201,7 +2212,7 @@ def extend_release_allV2_NoOmi(sim_enddate, sim_folder, ext_days, h3, Hiding_ini
 				India_death = death.copy()
 				India_d_death = d_death.copy()
 
-				# India_dG_Om = dG_Om.copy()
+			# India_dG_Om = dG_Om.copy()
 			else:
 				India_G0 = [India_G0[i] + G0[i] for i in range(len(G0))]
 				India_G1 = [India_G1[i] + G1[i] for i in range(len(G1))]
@@ -2222,7 +2233,7 @@ def extend_release_allV2_NoOmi(sim_enddate, sim_folder, ext_days, h3, Hiding_ini
 				India_death = [India_death[i] + death[i] for i in range(len(confirmed))]
 				India_d_death = [India_d_death[i] + d_death[i] for i in range(len(confirmed))]
 
-				# India_dG_Om = [India_dG_Om[i] + dG_Om[i] for i in range(len(dG_Om))]
+		# India_dG_Om = [India_dG_Om[i] + dG_Om[i] for i in range(len(dG_Om))]
 
 		sim_endday = days.index(datetime.datetime.strptime(sim_enddate, '%Y-%m-%d'))
 		data_endday = days.index(datetime.datetime.strptime(data_enddate, '%Y-%m-%d'))
@@ -2277,7 +2288,7 @@ def extend_release_allV2_NoOmi(sim_enddate, sim_folder, ext_days, h3, Hiding_ini
 		#          color=fig_color)
 
 		India_results.extend(
-			[India_G0, India_G1, India_G2, India_G3,  India_D0, India_D1, India_D2, India_D3,
+			[India_G0, India_G1, India_G2, India_G3, India_D0, India_D1, India_D2, India_D3,
 			 India_G, India_D, India_dG, India_dD])
 
 	# ax.fill_between(days[1:len(India_dG)], [i / 1000 for i in India_results[12][1:]],
@@ -2324,9 +2335,6 @@ def extend_release_allV2_NoOmi(sim_enddate, sim_folder, ext_days, h3, Hiding_ini
 		out_df.to_csv(f'{state_path}/{round(1 / h3)}.csv', index=False)
 
 	return
-
-
-
 
 
 def save_para_all_vac(fitting_folder):
@@ -2491,7 +2499,6 @@ def plotExtV2_NoOmi(state, sim_enddate, data_enddate, releaseDays, Hiding_init3_
 	fig.savefig(f'{state_path}/{state}_{releaseDays}.png', bbox_inches='tight')
 	plt.close(fig)
 	return
-
 
 
 def plotExtensionComposition(sim_enddate, releaseDays, reopen_date3):
@@ -2906,8 +2913,8 @@ def plot_state(state, ax, path):
 
 def main():
 	# fit_all_split(fitting_enddate)
-	grid_all(fitting_enddate)
-	# compareVacRatesExtended()
+	# grid_all(fitting_enddate)
+	compareVacRatesExtended()
 	# RMSE_all()
 	# box_all()
 
