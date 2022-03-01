@@ -97,8 +97,8 @@ fig_col = 3
 
 VAC_EFF = 0.50  # Two values to be used 0.5 and 0.75
 ANTIBODY_RATIO = 0.40
-HIDING_DELAY = 23  # Set it to 360 to remove lockdown
-HIDING_FRACTION = 0.25  # Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown
+HIDING_DELAY = 360  # Set it to 360 to remove lockdown
+HIDING_FRACTION = 0  # Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown
 
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
@@ -1945,7 +1945,6 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 			 India_G, India_D, India_dG, India_dD, India_dG_Om])
 
 	India_dG0 = India_results[0 * 15 + 12][1:]
-	print(India_dG0)
 	India_dG1 = India_results[1 * 15 + 12][1:]
 	India_dG_all0 = [India_results[0 * 15 + 12][i] + India_results[0 * 15 + 14][i] for i in
 	                 range(1, len(India_results[0 * 15 + 12]))]
