@@ -2910,10 +2910,69 @@ def plot_state(state, ax, path):
 	return
 
 
+def dl_plotter():
+	releaseDays = 30
+	Hiding_init3_range = [0, 1]
+	sim_enddate = fitting_enddate
+	data_enddate = fitting_enddate
+	state = 'dl'
+	ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
+	DeathFile = 'india/indian_cases_confirmed_deaths.csv'
+	df = pd.read_csv(ConfirmFile)
+	confirmed = df[df.iloc[:, 0] == state]
+	df2 = pd.read_csv(DeathFile)
+	death = df2[df2.iloc[:, 0] == state]
+	# confirmed = confirmed.iloc[0].loc[start_date: data_enddate]
+	# death = death.iloc[0].loc[start_date: data_enddate]
+	confirmed = confirmed.iloc[0].loc[start_date:]
+	death = death.iloc[0].loc[start_date:]
+	d_confirmed = [confirmed[i] - confirmed[i - 1] for i in range(1, len(confirmed))]
+	d_confirmed.insert(0, 0)
+	d_death = [death[i] - death[i - 1] for i in range(1, len(death))]
+	d_death.insert(0, 0)
+	state_path = f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
+	df = pd.read_csv(f'{state_path}/{releaseDays}.csv')
+	days = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in df.columns[1:]]
+	events = ['2021-12-28', '2022-01-10']
+	fig = plt.figure(figsize=(12, 4.5))
+	fig.suptitle(f'{state_dict[state]} {releaseDays} Days')
+	ax = fig.add_subplot(121)
+	ax2 = fig.add_subplot(122)
+	ax.set_title('Daily Cases (Thousand)')
+	ax2.set_title('Daily Deaths (Thousand)')
+	for i in range(len(Hiding_init3_range)):
+		Hiding_init3 = Hiding_init3_range[i]
+		# G = df.iloc[i * 15 + 10][1:]
+		# D = df.iloc[i * 15 + 11][1:]
+		dG = df.iloc[i * 15 + 12][1:]
+		dD = df.iloc[i * 15 + 13][1:]
+		dG_Om = df.iloc[i * 15 + 14][1:]
+		dG = [dG[i] + dG_Om[i] for i in range(len(dG))]
+		fig_color = 'r'
+		if Hiding_init3 == 1:
+			fig_color = 'orange'
+		ax.plot(days[300:len(dG)], [i / 1000 for i in dG[300:]], label=f'{round(Hiding_init3 * 100)}%', color=fig_color)
+		ax2.plot(days[300:len(dD)], [i / 1000 for i in dD[300:]], label=f'{round(Hiding_init3 * 100)}%', color=fig_color)
+	[ax.axvline(datetime.datetime.strptime(event, '%Y-%m-%d'), label=event, linestyle='dashed', color='tab:grey') for
+	 event in events]
+	[ax2.axvline(datetime.datetime.strptime(event, '%Y-%m-%d'), label=event, linestyle='dashed', color='tab:grey') for
+	 event in events]
+	ax.scatter(days[300:len(d_confirmed)], [i / 1000 for i in d_confirmed[300:]], s=1)
+	ax2.scatter(days[300:len(d_death)], [i / 1000 for i in d_death[300:]], s=1)
+	ax.legend()
+	ax2.legend()
+	fig.autofmt_xdate()
+	fig.savefig(f'{state_path}/{state}_{releaseDays}_policies.png', bbox_inches='tight')
+	# plt.show()
+	plt.close(fig)
+	return
+
+
 def main():
 	# fit_all_split(fitting_enddate)
 	# grid_all(fitting_enddate)
-	compareVacRatesExtended()
+	# compareVacRatesExtended()
+	dl_plotter()
 	# RMSE_all()
 	# box_all()
 
