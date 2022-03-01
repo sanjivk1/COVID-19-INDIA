@@ -95,7 +95,7 @@ size_ext = 150
 fig_row = 5
 fig_col = 3
 
-VAC_EFF = 0.75  # Two values to be used 0.5 and 0.75
+VAC_EFF = 0.50  # Two values to be used 0.5 and 0.75
 ANTIBODY_RATIO = 0.40
 HIDING_DELAY = 23  # Set it to 360 to remove lockdown
 HIDING_FRACTION = 0.25  # Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown
@@ -2373,19 +2373,19 @@ def compareVacRatesExtended():
 	#                      HIDING_FRACTION)
 	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 30, Hiding_init3_range, reopen_date3, HIDING_DELAY,
 	                     HIDING_FRACTION)
-	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 60, Hiding_init3_range, reopen_date3, HIDING_DELAY,
-	                     HIDING_FRACTION)
+	# extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 60, Hiding_init3_range, reopen_date3, HIDING_DELAY,
+	#                      HIDING_FRACTION)
 	# extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 45, Hiding_init3_range, reopen_date3, HIDING_DELAY,
 	#                      HIDING_FRACTION)
 
-	# gridFiguresV2(sim_date, 30, Hiding_init3_range)
+	gridFiguresV2(sim_date, 30, Hiding_init3_range)
 	# gridFiguresV2(sim_date, 90, Hiding_init3_range)
-	gridFiguresV2(sim_date, 60, Hiding_init3_range)
+	# gridFiguresV2(sim_date, 60, Hiding_init3_range)
 	# gridFiguresV2(sim_date, 45, Hiding_init3_range)
 
 	plotExtensionComposition(sim_date, 30, reopen_date3)
 	# plotExtensionComposition(sim_date, 90, reopen_date3)
-	plotExtensionComposition(sim_date, 60, reopen_date3)
+	# plotExtensionComposition(sim_date, 60, reopen_date3)
 	# plotExtensionComposition(sim_date, 45, reopen_date3)
 	return
 
