@@ -8,6 +8,7 @@ import multiprocessing
 from scipy.optimize import minimize
 import matplotlib
 
+import seaborn as sns
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mtick
 import sys
@@ -97,7 +98,8 @@ fig_col = 3
 
 VAC_EFF = 0.50  # Two values to be used 0.5 and 0.75
 ANTIBODY_RATIO = 0.40
-HIDING_DELAY = 360  # Set it to 360 to remove lockdown
+# HIDING_DELAY = 360  # Set it to 360 to remove lockdown
+HIDING_DELAY = 23  # Set it to 360 to remove lockdown
 HIDING_FRACTION = 0  # Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown
 
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
@@ -2001,6 +2003,130 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 	return
 
 
+def heatmap_all():
+	# fig = plt.figure()
+	# ax = fig.add_subplot()
+	sim_date = fitting_enddate
+	# sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
+	sim_date = '2021-12-15'
+	sim_folder = f'india/T10_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
+
+	Hiding_init3 = 0
+	release_speeds = [1 / i for i in range(30, 65, 5)]
+	hiding_fractions = [0.25, 0.2, 0.15, 0]
+	# hiding_fractions = [0]
+	India_daily_peaks = []
+	for release_speed in release_speeds:
+		India_daily_peaks.append([])
+		for hiding_fraction in hiding_fractions:
+			India_dG, days = extend_release_all_heatmap(sim_date, sim_folder, size_ext, release_speed,
+			                                            Hiding_init3, reopen_date3, HIDING_DELAY, hiding_fraction)
+			reopen_day3 = days.index(datetime.datetime.strptime(reopen_date3, '%Y-%m-%d'))
+			India_dG = India_dG[reopen_day3:]
+			# ax.plot(India_dG, label=f'{release_speed} {hiding_fraction}')
+			India_daily_peaks[-1].append(max(India_dG))
+
+	# y, x = np.meshgrid(hiding_fractions, release_speeds)
+	# fig = plt.figure()
+	# ax = fig.add_subplot()
+	# c = ax.pcolormesh(India_daily_peaks, cmap='Blues_r')
+	# fig.colorbar(c, ax=ax)
+	ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_fractions, yticklabels=[round(1 / i) for i in release_speeds])
+	ax.set(xlabel='Hiding Fraction', ylabel='Release Duration')
+	plt.show()
+
+	return
+
+
+def extend_release_all_heatmap(sim_enddate, sim_folder, ext_days, h3, Hiding_init3, reopen_date3, hiding_delay,
+                               hiding_frac):
+	data_enddate = fitting_enddate
+
+	state_results = {}
+
+	# Hiding_init3_range = np.arange(0.5, 1.01, 0.1)
+
+	boostVac = True
+
+	India_G0 = []
+	India_G1 = []
+	India_G2 = []
+	India_G3 = []
+	India_G4 = []
+	India_D0 = []
+	India_D1 = []
+	India_D2 = []
+	India_D3 = []
+	India_D4 = []
+	India_G = []
+	India_D = []
+	India_dG = []
+	India_dD = []
+	India_confirmed = []
+	India_death = []
+	India_d_confirmed = []
+	India_d_death = []
+	India_dG_Om = []
+	# states = ['dl', 'mh', 'kl', 'ar']
+	for state in states:
+		state_path = f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
+		G0, G1, G2, G3, G4, D0, D1, D2, D3, D4, G, D, dG, dD, confirmed, death, d_confirmed, d_death, days, dG_Om = \
+			extend_state_split(state, 'india/indian_cases_confirmed_cases.csv',
+			                   'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
+			                   f'{sim_folder}/{state}/para.csv', state_path, sim_enddate, data_enddate, ext_days,
+			                   h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac)
+
+		# state_results[state] = [[datetime.datetime.strftime(day, '%Y-%m-%d') for day in days], G0, G1, G2, G3, G4, D0,
+		#                         D1, D2, D3, D4, G, D, dG, dD, dG_Om]
+
+		if len(India_G) == 0:
+			India_G0 = G0.copy()
+			India_G1 = G1.copy()
+			India_G2 = G2.copy()
+			India_G3 = G3.copy()
+			India_G4 = G4.copy()
+			India_D0 = D0.copy()
+			India_D1 = D1.copy()
+			India_D2 = D2.copy()
+			India_D3 = D3.copy()
+			India_D4 = D4.copy()
+			India_G = G.copy()
+			India_dG = dG.copy()
+			India_D = D.copy()
+			India_dD = dD.copy()
+			India_confirmed = confirmed.copy()
+			India_d_confirmed = d_confirmed.copy()
+			India_death = death.copy()
+			India_d_death = d_death.copy()
+
+			India_dG_Om = dG_Om.copy()
+		else:
+			India_G0 = [India_G0[i] + G0[i] for i in range(len(G0))]
+			India_G1 = [India_G1[i] + G1[i] for i in range(len(G1))]
+			India_G2 = [India_G2[i] + G2[i] for i in range(len(G2))]
+			India_G3 = [India_G3[i] + G3[i] for i in range(len(G3))]
+			India_G4 = [India_G4[i] + G4[i] for i in range(len(G4))]
+			India_D0 = [India_D0[i] + D0[i] for i in range(len(D0))]
+			India_D1 = [India_D1[i] + D1[i] for i in range(len(D1))]
+			India_D2 = [India_D2[i] + D2[i] for i in range(len(D2))]
+			India_D3 = [India_D3[i] + D3[i] for i in range(len(D3))]
+			India_D4 = [India_D4[i] + D4[i] for i in range(len(D4))]
+			India_G = [India_G[i] + G[i] for i in range(len(G))]
+			India_dG = [India_dG[i] + dG[i] for i in range(len(G))]
+			India_D = [India_D[i] + D[i] for i in range(len(G))]
+			India_dD = [India_dD[i] + dD[i] for i in range(len(G))]
+			India_confirmed = [India_confirmed[i] + confirmed[i] for i in range(len(confirmed))]
+			India_d_confirmed = [India_d_confirmed[i] + d_confirmed[i] for i in range(len(confirmed))]
+			India_death = [India_death[i] + death[i] for i in range(len(confirmed))]
+			India_d_death = [India_d_death[i] + d_death[i] for i in range(len(confirmed))]
+
+			India_dG_Om = [India_dG_Om[i] + dG_Om[i] for i in range(len(dG_Om))]
+
+	India_dG_all = [India_dG[i] + India_dG_Om[i] for i in range(len(India_dG))]
+
+	return India_dG_all, days
+
+
 def extend_state_split_NoOmi(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_path, sim_enddate, data_enddate,
                              ext_days, h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac):
 	print('extending', state)
@@ -2952,7 +3078,8 @@ def dl_plotter():
 		if Hiding_init3 == 1:
 			fig_color = 'orange'
 		ax.plot(days[300:len(dG)], [i / 1000 for i in dG[300:]], label=f'{round(Hiding_init3 * 100)}%', color=fig_color)
-		ax2.plot(days[300:len(dD)], [i / 1000 for i in dD[300:]], label=f'{round(Hiding_init3 * 100)}%', color=fig_color)
+		ax2.plot(days[300:len(dD)], [i / 1000 for i in dD[300:]], label=f'{round(Hiding_init3 * 100)}%',
+		         color=fig_color)
 	[ax.axvline(datetime.datetime.strptime(event, '%Y-%m-%d'), label=event, linestyle='dashed', color='tab:grey') for
 	 event in events]
 	[ax2.axvline(datetime.datetime.strptime(event, '%Y-%m-%d'), label=event, linestyle='dashed', color='tab:grey') for
@@ -2972,9 +3099,11 @@ def main():
 	# fit_all_split(fitting_enddate)
 	# grid_all(fitting_enddate)
 	# compareVacRatesExtended()
-	dl_plotter()
+	# dl_plotter()
 	# RMSE_all()
 	# box_all()
+
+	heatmap_all()
 
 	# comparisonTable(fitting_enddate, reopen_date3)
 	# IndiaCumulativeByVacGroup()
