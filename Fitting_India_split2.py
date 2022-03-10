@@ -2004,8 +2004,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 
 
 def heatmap_all():
-	# fig = plt.figure()
-	# ax = fig.add_subplot()
+
 	sim_date = fitting_enddate
 	# sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
 	sim_date = '2021-12-15'
@@ -2026,13 +2025,9 @@ def heatmap_all():
 			# ax.plot(India_dG, label=f'{release_speed} {hiding_fraction}')
 			India_daily_peaks[-1].append(max(India_dG))
 
-	# y, x = np.meshgrid(hiding_fractions, release_speeds)
-	# fig = plt.figure()
-	# ax = fig.add_subplot()
-	# c = ax.pcolormesh(India_daily_peaks, cmap='Blues_r')
-	# fig.colorbar(c, ax=ax)
 	ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_fractions, yticklabels=[round(1 / i) for i in release_speeds])
-	ax.set(xlabel='Hiding Fraction', ylabel='Release Duration')
+	ax.set(xlabel='Hiding Fraction', ylabel='Release Duration', title='Peak Daily Infections')
+	plt.savefig(f'{sim_folder}/heatmap.png', bbox_inches='tight')
 	plt.show()
 
 	return
