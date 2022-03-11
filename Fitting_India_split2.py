@@ -96,7 +96,7 @@ size_ext = 150
 fig_row = 5
 fig_col = 3
 
-VAC_EFF = 0.50  # Two values to be used 0.5 and 0.75
+VAC_EFF_OM = 0.50  # Two values to be used 0.5 and 0.75
 ANTIBODY_RATIO = 0.40
 # HIDING_DELAY = 360  # Set it to 360 to remove lockdown
 HIDING_DELAY = 23  # Set it to 360 to remove lockdown
@@ -378,7 +378,7 @@ beta_om_fac = 1.7
 
 def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3,
                          eta, c1, n_0, vaccine_speeds, vac_period1, vac_period2, vac_period3, vac_eff1, vac_eff2,
-                         vac_eff3, releases, OmStart_day, hiding_day, hiding_frac):
+                         vac_eff3, releases, OmStart_day, hiding_day, hiding_frac, vac_eff_om):
 	result = True
 
 	# no dose
@@ -540,7 +540,7 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
 		dR1_Om = (gamma + gamma2) * I1_Om[-1]
 		dG1_Om = (1 - alpha) * gammaE * E1_Om[-1]
 
-		vac_om_factor = 1 / VAC_EFF
+		vac_om_factor = 1 / vac_eff_om
 		# SK
 		# SK-12/7
 		dS2_Om = beta_Om * (1 - vac_eff1 / vac_om_factor) * S2[-1] * (I_Om + A_Om) / n_0  # SK-12/7
@@ -1522,7 +1522,7 @@ def tmp():
 
 
 def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_path, sim_enddate, data_enddate,
-                       ext_days, h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac):
+                       ext_days, h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac, vac_eff_om):
 	print('extending', state)
 	# state_path = f'india/extended_split2C_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
 	# if not os.path.exists(state_path):
@@ -1637,137 +1637,7 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_p
 	         E_Om, I_Om, A_Om, R_Om, G_Om, betas] = \
 		simulate_vac_Omicron(size + ext_days, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2,
 		                     gamma3, a1, a2, a3, eta, c1, n_0, vaccine_speeds, v_period1, v_period2, v_period3, v_eff1,
-		                     v_eff2, v_eff3, releases, Om_start_ix, hiding_day, hiding_frac)
-
-	dG = [G[i] - G[i - 1] for i in range(1, len(G))]
-	dG.insert(0, 0)
-	dD = [D[i] - D[i - 1] for i in range(1, len(D))]
-	dD.insert(0, 0)
-
-	# Om
-	dG_Om = [G_Om[i] - G_Om[i - 1] for i in range(1, len(G))]
-	dG_Om.insert(0, 0)
-
-	return G0, G1, G2, G3, G4, D0, D1, D2, D3, D4, G, D, dG, dD, confirmed, death, d_confirmed, d_death, days_full, dG_Om
-
-
-def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, state_path, sim_enddate, data_enddate,
-                       ext_days, h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac):
-	print('extending', state)
-	# state_path = f'india/extended_split2C_{sim_enddate}_{reopen_date1}_{reopen_date2}/{state}'
-	# if not os.path.exists(state_path):
-	# 	os.makedirs(state_path)
-	df = pd.read_csv(ParaFile)
-	beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1, \
-	reopen_day1, antibody_ratio, h2, Hiding_init2, reopen_day2, metric1, metric2, r1, r2 = df.iloc[0]
-
-	df = pd.read_csv(PopFile)
-	n_0 = df[df.iloc[:, 0] == state].iloc[0]['POP']
-
-	df = pd.read_csv(ConfirmFile)
-	confirmed = df[df.iloc[:, 0] == state]
-	df2 = pd.read_csv(DeathFile)
-	death = df2[df2.iloc[:, 0] == state]
-
-	dates = list(confirmed.columns)
-	dates = dates[dates.index(start_date):dates.index(data_enddate) + 1]
-
-	confirmed = confirmed.iloc[0].loc[start_date: data_enddate]
-	death = death.iloc[0].loc[start_date: data_enddate]
-	size = len(confirmed)
-	days_full = [datetime.datetime.strptime(start_date, '%Y-%m-%d') + datetime.timedelta(days=i) for i in
-	             range(size + ext_days)]
-
-	d_confirmed = [confirmed[i] - confirmed[i - 1] for i in range(1, len(confirmed))]
-	d_confirmed.insert(0, 0)
-	d_death = [death[i] - death[i - 1] for i in range(1, len(death))]
-	d_death.insert(0, 0)
-
-	reopen_day1 = dates.index(reopen_day1)
-	reopen_day2 = dates.index(reopen_day2)
-	reopen_day3 = days_full.index(datetime.datetime.strptime(reopen_date3, '%Y-%m-%d'))
-	hiding_day = reopen_day3 + hiding_delay
-	# print(reopen_day1, reopen_day2, reopen_day3)
-	sim_endday = days_full.index(datetime.datetime.strptime(sim_enddate, '%Y-%m-%d'))
-	data_endday = days_full.index(datetime.datetime.strptime(data_enddate, '%Y-%m-%d'))
-	vaccine_day = days_full.index(datetime.datetime.strptime(vac_date1, '%Y-%m-%d'))
-
-	Om_start_ix = days_full.index(datetime.datetime.strptime(Om_start_date, '%Y-%m-%d'))
-
-	S = [n_0 * eta]
-	E = [n_0 * eta * E_initial]
-	I = [n_0 * eta * I_initial * (1 - alpha)]
-	A = [n_0 * eta * I_initial * alpha]
-	IH = [0]
-	IN = [I[-1] * gamma2]
-	D = [death[0]]
-	R = [0]
-	G = [confirmed[0]]
-	H = [n_0 * eta * (Hiding_init1 + Hiding_init2 + 1 + Hiding_init1 - Hiding_init2 * Hiding_init3)]
-
-	releases = [0] * (size + ext_days)
-	H1_left = n_0 * eta * Hiding_init1
-	r = h1 * H1_left
-	release_days1 = math.ceil(1 / h1)
-	release1 = []
-	for i in range(release_days1):
-		release1.append(min(r, H1_left))
-		H1_left -= min(r, H1_left)
-	for i in range(len(release1)):
-		releases[reopen_day1 + i] = release1[i]
-
-	H2_left = n_0 * eta * Hiding_init2
-	r = h2 * H2_left
-	release_days2 = math.ceil(1 / h2)
-	release2 = []
-	for i in range(release_days2):
-		release2.append(min(r, H2_left))
-		H2_left -= min(r, H2_left)
-	for i in range(len(release2)):
-		if reopen_day2 + i < size + ext_days:
-			releases[reopen_day2 + i] = release2[i]
-
-	H3_left = n_0 * eta * (1 + Hiding_init1 - Hiding_init2 * Hiding_init3)
-	r = h3 * H3_left
-	release_days3 = math.ceil(1 / h3)
-	release3 = []
-	for i in range(release_days3):
-		release3.append(min(r, H3_left))
-		H3_left -= min(r, H3_left)
-	for i in range(len(release3)):
-		if reopen_day3 + i < size + ext_days:
-			releases[reopen_day3 + i] += release3[i]
-
-	vaccine_day1 = days_full.index(datetime.datetime.strptime(vac_date1, '%Y-%m-%d'))
-	vaccine_day2 = days_full.index(datetime.datetime.strptime(vac_date2, '%Y-%m-%d'))
-	vaccine_speeds = [0] * len(days_full)
-	for i in range(vaccine_day1, vaccine_day2):
-		vaccine_speeds[i] = daily_vspeed1
-	# for i in range(vaccine_day2, len(days_full)):
-	# 	vaccine_speeds[i] = daily_vspeed2
-	if vac3_On:
-		vaccine_day3 = days_full.index(datetime.datetime.strptime(vac_date3, '%Y-%m-%d'))
-		for i in range(vaccine_day2, vaccine_day3):
-			vaccine_speeds[i] = daily_vspeed2
-		for i in range(vaccine_day3, len(days_full)):
-			vaccine_speeds[i] = daily_vspeed3
-	else:
-		for i in range(vaccine_day2, len(days_full)):
-			vaccine_speeds[i] = daily_vspeed2
-	if boostVac:
-		for i in range(reopen_day3, len(days_full)):
-			vaccine_speeds[i] = daily_vspeed4
-
-	result, [S, E, I, A, IH, IN, D, R, G, H,
-	         S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0,
-	         S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
-	         S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2,
-	         S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
-	         S4, E4, I4, A4, IH4, IN4, D4, R4, G4, H4,
-	         E_Om, I_Om, A_Om, R_Om, G_Om, betas] = \
-		simulate_vac_Omicron(size + ext_days, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2,
-		                     gamma3, a1, a2, a3, eta, c1, n_0, vaccine_speeds, v_period1, v_period2, v_period3, v_eff1,
-		                     v_eff2, v_eff3, releases, Om_start_ix, hiding_day, hiding_frac)
+		                     v_eff2, v_eff3, releases, Om_start_ix, hiding_day, hiding_frac, vac_eff_om)
 
 	dG = [G[i] - G[i - 1] for i in range(1, len(G))]
 	dG.insert(0, 0)
@@ -1837,7 +1707,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 				extend_state_split(state, 'india/indian_cases_confirmed_cases.csv',
 				                   'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
 				                   f'{sim_folder}/{state}/para.csv', state_path, sim_enddate, data_enddate, ext_days,
-				                   h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac)
+				                   h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac, VAC_EFF_OM)
 			# WHY-SK
 			if not state_results[state]:
 				state_results[state].extend(
@@ -1976,7 +1846,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 
 	fig_India.autofmt_xdate()
 	fig_India.savefig(
-		f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/India_{round(1 / h3)}_{HIDING_FRACTION}_{VAC_EFF}.png',
+		f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/India_{round(1 / h3)}_{HIDING_FRACTION}_{VAC_EFF_OM}.png',
 		bbox_inches="tight")
 	plt.close(fig_India)
 	# print(state_results)
@@ -2004,39 +1874,47 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 
 
 def heatmap_all():
-
 	sim_date = fitting_enddate
 	# sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
 	sim_date = '2021-12-15'
 	sim_folder = f'india/T10_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
 
 	Hiding_init3 = 0
-	release_speeds = [1 / i for i in range(30, 65, 5)]
-	hiding_fractions = [0.25, 0.2, 0.15, 0]
+	# release_speeds = [1 / i for i in range(30, 65, 5)]
+	vac_eff_oms = [0.2, 0.3, 0.4, 0.5, 0.6, 0.7]
+	hiding_fractions = [0.25, 0.2, 0.15, 0.1, 0.05, 0]
 	# hiding_fractions = [0]
 	India_daily_peaks = []
-	for release_speed in release_speeds:
+	for vac_eff_om in vac_eff_oms:
 		India_daily_peaks.append([])
 		for hiding_fraction in hiding_fractions:
-			India_dG, days = extend_release_all_heatmap(sim_date, sim_folder, size_ext, release_speed,
-			                                            Hiding_init3, reopen_date3, HIDING_DELAY, hiding_fraction)
+			India_dG, days = extend_release_all_heatmap(sim_date, sim_folder, size_ext, Hiding_init3, reopen_date3,
+			                                            HIDING_DELAY, hiding_fraction, vac_eff_om)
 			reopen_day3 = days.index(datetime.datetime.strptime(reopen_date3, '%Y-%m-%d'))
 			India_dG = India_dG[reopen_day3:]
 			# ax.plot(India_dG, label=f'{release_speed} {hiding_fraction}')
 			India_daily_peaks[-1].append(max(India_dG))
 
-	ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_fractions, yticklabels=[round(1 / i) for i in release_speeds])
-	ax.set(xlabel='Hiding Fraction', ylabel='Release Duration', title='Peak Daily Infections')
+	ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_fractions, yticklabels=vac_eff_oms)
+	ax.set(xlabel='Lockdown Percentage', ylabel='Vaccine Efficacy against Omicron', title='Peak Daily Infections')
 	plt.savefig(f'{sim_folder}/heatmap.png', bbox_inches='tight')
-	plt.show()
+
+	fig = plt.figure()
+	ax = fig.add_subplot()
+	for i, vac_eff_om in enumerate(vac_eff_oms):
+		ax.plot(hiding_fractions, India_daily_peaks[i], label=f'Efficacy={vac_eff_om}')
+	ax.legend()
+	ax.set_xlabel('Lockdown Percentage')
+	ax.set_ylabel('Peak Daily Infections')
+	fig.savefig(f'{sim_folder}/peak_v_lockdown.png', bbox_inches='tight')
 
 	return
 
 
-def extend_release_all_heatmap(sim_enddate, sim_folder, ext_days, h3, Hiding_init3, reopen_date3, hiding_delay,
-                               hiding_frac):
+def extend_release_all_heatmap(sim_enddate, sim_folder, ext_days, Hiding_init3, reopen_date3, hiding_delay, hiding_frac,
+                               vac_eff_om):
 	data_enddate = fitting_enddate
-
+	h3 = 1 / 30
 	state_results = {}
 
 	# Hiding_init3_range = np.arange(0.5, 1.01, 0.1)
@@ -2069,7 +1947,7 @@ def extend_release_all_heatmap(sim_enddate, sim_folder, ext_days, h3, Hiding_ini
 			extend_state_split(state, 'india/indian_cases_confirmed_cases.csv',
 			                   'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
 			                   f'{sim_folder}/{state}/para.csv', state_path, sim_enddate, data_enddate, ext_days,
-			                   h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac)
+			                   h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac, vac_eff_om)
 
 		# state_results[state] = [[datetime.datetime.strftime(day, '%Y-%m-%d') for day in days], G0, G1, G2, G3, G4, D0,
 		#                         D1, D2, D3, D4, G, D, dG, dD, dG_Om]
