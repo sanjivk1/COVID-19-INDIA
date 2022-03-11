@@ -1895,7 +1895,8 @@ def heatmap_all():
 			# ax.plot(India_dG, label=f'{release_speed} {hiding_fraction}')
 			India_daily_peaks[-1].append(max(India_dG))
 
-	ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_fractions, yticklabels=vac_eff_oms)
+	ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_fractions, yticklabels=vac_eff_oms,
+	                 cmap='OrRd')
 	ax.set(xlabel='Lockdown Percentage', ylabel='Vaccine Efficacy against Omicron', title='Peak Daily Infections')
 	plt.savefig(f'{sim_folder}/heatmap.png', bbox_inches='tight')
 
