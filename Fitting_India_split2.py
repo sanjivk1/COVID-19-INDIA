@@ -1882,7 +1882,7 @@ def heatmap_all():
 	Hiding_init3 = 0
 	# release_speeds = [1 / i for i in range(30, 65, 5)]
 	vac_eff_oms = [0.2, 0.3, 0.4, 0.5, 0.6, 0.7]
-	hiding_fractions = [0.25, 0.2, 0.15, 0.1, 0.05, 0]
+	hiding_fractions = [0.5, 0.4, 0.3, 0.2, 0.1, 0]
 	# hiding_fractions = [0]
 	India_daily_peaks = []
 	for vac_eff_om in vac_eff_oms:
@@ -1896,7 +1896,7 @@ def heatmap_all():
 			India_daily_peaks[-1].append(max(India_dG))
 
 	ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_fractions, yticklabels=vac_eff_oms,
-	                 cmap='OrRd')
+	                 cmap='autumn_r')
 	ax.set(xlabel='Lockdown Percentage', ylabel='Vaccine Efficacy against Omicron', title='Peak Daily Infections')
 	plt.savefig(f'{sim_folder}/heatmap.png', bbox_inches='tight')
 
