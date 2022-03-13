@@ -2903,8 +2903,10 @@ def box_all():
 	# fig.suptitle('RMSE per capita')
 	ax = fig.add_subplot(121)
 	ax.set_title('RMSE per Capita')
-	ax.boxplot([RMSEs], showfliers=False)
+	bp = ax.boxplot([RMSEs], patch_artist=True, showfliers=False)
 	ax.set_xticklabels([''])
+	for patch in bp['boxes']:
+		patch.set(facecolor='lightblue')
 	# fig.savefig(f'{sim_folder}/box_RMSE.png', bbox_inches='tight')
 	# plt.close(fig)
 
@@ -2912,8 +2914,10 @@ def box_all():
 	# fig.suptitle('R2 Score')
 	ax = fig.add_subplot(122)
 	ax.set_title('R2 Score')
-	ax.boxplot([R2s], showfliers=False)
+	bp = ax.boxplot([R2s], patch_artist=True, showfliers=False)
 	ax.set_xticklabels([''])
+	for patch in bp['boxes']:
+		patch.set(facecolor='lightblue')
 	fig.tight_layout()
 	fig.savefig(f'{sim_folder}/boxplot.png', bbox_inches='tight')
 	plt.close(fig)
