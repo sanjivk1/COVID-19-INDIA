@@ -1912,6 +1912,48 @@ def heatmap_all():
 	return
 
 
+def heatmap_all2():
+	sim_date = fitting_enddate
+	# sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
+	sim_date = '2021-12-15'
+	sim_folder = f'india/T10_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
+
+	Hiding_init3 = 0
+	# release_speeds = [1 / i for i in range(30, 65, 5)]
+	vac_eff_oms = [0.2, 0.3, 0.4, 0.5, 0.6, 0.7]
+	vac_eff_om = 0.4
+	hiding_delays = [10, 15, 20, 25, 30, 35]
+	hiding_fractions = [0.5, 0.4, 0.3, 0.2, 0.1, 0]
+	hiding_fractions.reverse()
+	# hiding_fractions = [0]
+	India_daily_peaks = []
+	for hiding_fraction in hiding_fractions:
+		India_daily_peaks.append([])
+		for hiding_delay in hiding_delays:
+			India_dG, days = extend_release_all_heatmap(sim_date, sim_folder, size_ext, Hiding_init3, reopen_date3,
+			                                            hiding_delay, hiding_fraction, vac_eff_om)
+			reopen_day3 = days.index(datetime.datetime.strptime(reopen_date3, '%Y-%m-%d'))
+			India_dG = India_dG[reopen_day3:]
+			# ax.plot(India_dG, label=f'{release_speed} {hiding_fraction}')
+			India_daily_peaks[-1].append(max(India_dG))
+
+	ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_delays, yticklabels=hiding_fractions,
+	                 cmap='autumn_r')
+	ax.set(xlabel='Lockdown Delay', ylabel='Lockdown Percentage', title='Peak Daily Infections')
+	plt.savefig(f'{sim_folder}/heatmap2.png', bbox_inches='tight')
+
+	fig = plt.figure()
+	ax = fig.add_subplot()
+	for i, hiding_fraction in enumerate(hiding_fractions):
+		ax.plot(hiding_delays, India_daily_peaks[i], label=f'Lockdown Percentage={hiding_fraction}')
+	ax.legend()
+	ax.set_xlabel('Lockdown Delay')
+	ax.set_ylabel('Peak Daily Infections')
+	fig.savefig(f'{sim_folder}/peak_v_delay.png', bbox_inches='tight')
+
+	return
+
+
 def extend_release_all_heatmap(sim_enddate, sim_folder, ext_days, Hiding_init3, reopen_date3, hiding_delay, hiding_frac,
                                vac_eff_om):
 	data_enddate = fitting_enddate
@@ -2977,7 +3019,8 @@ def main():
 	# RMSE_all()
 	# box_all()
 
-	heatmap_all()
+	# heatmap_all()
+	heatmap_all2()
 
 	# comparisonTable(fitting_enddate, reopen_date3)
 	# IndiaCumulativeByVacGroup()
