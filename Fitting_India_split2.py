@@ -1922,7 +1922,7 @@ def heatmap_all2():
 	# release_speeds = [1 / i for i in range(30, 65, 5)]
 	vac_eff_oms = [0.2, 0.3, 0.4, 0.5, 0.6, 0.7]
 	vac_eff_om = 0.4
-	hiding_delays = [10, 15, 20, 25, 30, 35]
+	hiding_delays = [10, 15, 20, 25, 30, 35, 40, 45, 50]
 	hiding_fractions = [0.5, 0.4, 0.3, 0.2, 0.1, 0]
 	hiding_fractions.reverse()
 	# hiding_fractions = [0]
