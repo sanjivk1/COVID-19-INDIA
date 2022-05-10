@@ -22,7 +22,127 @@ from matplotlib.dates import DateFormatter
 import matplotlib.dates as mdates
 
 
+def plot_forecast():
+	folders = ["india/extended_split2V2_2021-08-14_2021-03-15_2021-06-10",
+	           'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1',
+	           'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9',
+	           'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10',
+	           'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10']
+	end_dates = ['2021-08-14',
+	             '2021-09-08',
+	             '2021-10-07',
+	             '2021-11-09',
+	             '2021-12-15']
+	min_date = ''
+	max_date = ''
+	fig = plt.figure(figsize=(12, 5))
+	ax1 = fig.add_subplot(121)
+	ax2 = fig.add_subplot(122)
+
+	for index, (end_date, folder) in enumerate(zip(end_dates, folders)):
+		forecast_file = f'{folder}/india30.csv'
+		df = pd.read_csv(forecast_file)
+		dGs = df[df['series'] == 'dG']
+		dDs = df[df['series'] == 'dD']
+		if min_date == '' or min_date > dGs.columns[1]:
+			min_date = dGs.columns[1]
+		if max_date == '' or max_date < dGs.columns[-1]:
+			max_date = dGs.columns[-1]
+		dG_low = dGs.iloc[0, 1:]
+		dG_high = dGs.iloc[1, 1:]
+		dD_low = dDs.iloc[0, 1:]
+		dD_high = dDs.iloc[1, 1:]
+		# print(dG_low)
+		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_low)
+		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high)
+
+		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_low)
+		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high)
+
+	x1_low, x1_high = ax1.get_xlim()
+	y1_low, y1_high = ax1.get_ylim()
+
+	x2_low, x2_high = ax2.get_xlim()
+	y2_low, y2_high = ax2.get_ylim()
+	print(y1_low, y1_high)
+	plt.close(fig)
+	# fig.autofmt_xdate()
+	# plt.show()
+
+	ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
+	DeathFile = 'india/indian_cases_confirmed_deaths.csv'
+	confirm_data_df = pd.read_csv(ConfirmFile)
+	death_data_df = pd.read_csv(DeathFile)
+	confirm_data_df = confirm_data_df.iloc[:, 1:]
+	death_data_df = death_data_df.iloc[:, 1:]
+	confirmed = []
+	death = []
+	for i in confirm_data_df.columns:
+		confirmed.append(sum(confirm_data_df[i]))
+		death.append(sum(death_data_df[i]))
+	confirmed_df = pd.DataFrame([confirmed], columns=confirm_data_df.columns)
+	death_df = pd.DataFrame([death], columns=death_data_df.columns)
+
+	d_confirmed = [0]
+	d_death = [0]
+	for i in range(1, len(confirmed_df.columns)):
+		d_confirmed.append(confirmed_df.iloc[0, i] - confirmed_df.iloc[0, i - 1])
+		d_death.append(death_df.iloc[0, i] - death_df.iloc[0, i - 1])
+	d_confirmed_df = pd.DataFrame([d_confirmed], columns=confirm_data_df.columns)
+	d_death_df = pd.DataFrame([d_death], columns=death_data_df.columns)
+
+	for index, (end_date, folder) in enumerate(zip(end_dates, folders)):
+		fig = plt.figure(figsize=(12, 5))
+		ax1 = fig.add_subplot(121)
+		ax2 = fig.add_subplot(122)
+		ax1.set_title('Daily Cases (Thousand)')
+		ax2.set_title('Daily Deaths (Thousand)')
+		forecast_file = f'{folder}/india30.csv'
+		df = pd.read_csv(forecast_file)
+		dGs = df[df['series'] == 'dG']
+		dDs = df[df['series'] == 'dD']
+		dG_low = list(dGs.iloc[1, 1:])
+		dG_high = list(dGs.iloc[0, 1:])
+		dD_low = list(dDs.iloc[1, 1:])
+		dD_high = list(dDs.iloc[0, 1:])
+		dG_low = [i / 1000 for i in dG_low]
+		dG_high = [i / 1000 for i in dG_high]
+		dD_low = [i / 1000 for i in dD_low]
+		dD_high = [i / 1000 for i in dD_high]
+		# print(end_date)
+		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_low, color='orange')
+		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, color='red')
+
+		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_low, color='orange')
+		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, color='red')
+
+		ax1.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, dG_low,
+		                 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
+		ax2.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, dD_low,
+		                 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
+
+		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
+		         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
+		d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date]]
+		d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
+		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey')
+		ax2.scatter(dates, d_death, s=1, zorder=1, color='grey')
+		# ax1.scatter(dates, d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date], s=1, zorder=1, color='grey')
+		# ax2.scatter(dates, d_death_df.iloc[0].loc[dDs.columns[1]:end_date], s=1, zorder=1, color='grey')
+
+		ax1.set_xlim(x1_low, x1_high)
+		ax1.set_ylim(y1_low / 1000, y1_high / 1000)
+		ax2.set_xlim(x2_low, x2_high)
+		ax2.set_ylim(y2_low / 1000, y2_high / 1000)
+		fig.autofmt_xdate()
+		fig.savefig(f'india/comparison/{index}.png')
+		# plt.show()
+		plt.close(fig)
+	return
+
+
 def main():
+	plot_forecast()
 	return
 
 
