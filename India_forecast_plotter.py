@@ -1,25 +1,7 @@
-import traceback
 import numpy as np
 import pandas as pd
-import time
-import math
-import concurrent.futures
-import multiprocessing
-from scipy.optimize import minimize
-import matplotlib
-
-import seaborn as sns
 import matplotlib.pyplot as plt
-import matplotlib.ticker as mtick
-import sys
-from sklearn.metrics import r2_score, mean_squared_error
-from SIRfunctions import SEIARG, SEIARG_fixed, weighted_deviation, weighted_relative_deviation, computeBeta_combined
 import datetime
-from numpy.random import uniform as uni
-import os
-import warnings
-from matplotlib.dates import DateFormatter
-import matplotlib.dates as mdates
 import glob
 from PIL import Image
 
@@ -261,10 +243,16 @@ def plot_forecast_V2():
 		ax2.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, dD_low,
 		                 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
 
-		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
-		         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
-		d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date]]
-		d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
+		if index == 4:
+			dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
+			         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:].index)]
+			d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:]]
+			d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:]]
+		else:
+			dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
+			         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
+			d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date]]
+			d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
 		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey')
 		ax2.scatter(dates, d_death, s=1, zorder=1, color='grey')
 		# ax1.scatter(dates, d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date], s=1, zorder=1, color='grey')
@@ -293,7 +281,7 @@ def make_gif():
 
 def main():
 	# plot_forecast()
-	# plot_forecast_V2()
+	plot_forecast_V2()
 	make_gif()
 	return
 
