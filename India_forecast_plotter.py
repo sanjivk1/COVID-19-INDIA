@@ -134,7 +134,7 @@ def plot_forecast_V2():
 	             'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1/india30.csv',
 	             'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9/india30.csv',
 	             'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10/india30.csv',
-	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30.csv',
+	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0_0.5.csv',
 	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.15_0.5.csv',
 	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.2_0.5.csv',
 	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.25_0.5.csv']
@@ -146,17 +146,17 @@ def plot_forecast_V2():
 	             '2021-12-15',
 	             '2021-12-15',
 	             '2021-12-15']
-	figure_names = ['india/comparison/0.png',
-	                'india/comparison/1.png',
-	                'india/comparison/2.png',
-	                'india/comparison/3.png',
-	                'india/comparison/4.png',
+	figure_names = ['india/comparison/India_30Aug1.png',
+	                'india/comparison/India_30Sept1.png',
+	                'india/comparison/India_30Oct1.png',
+	                'india/comparison/India_30Nov1.png',
+	                'india/comparison/India_30Dec1.png',
 	                'india/comparison/lockdown/0.15.png',
 	                'india/comparison/lockdown/0.2.png',
 	                'india/comparison/lockdown/0.25.png']
 	min_date = ''
 	max_date = ''
-	fig = plt.figure(figsize=(12, 5))
+	fig = plt.figure(figsize=(10, 3))
 	ax1 = fig.add_subplot(121)
 	ax2 = fig.add_subplot(122)
 
@@ -220,7 +220,7 @@ def plot_forecast_V2():
 	d_death_df = pd.DataFrame([d_death], columns=death_data_df.columns)
 
 	for index, (end_date, csv_file, title, figure_name) in enumerate(zip(end_dates, csv_files, titles, figure_names)):
-		fig = plt.figure(figsize=(12, 5))
+		fig = plt.figure(figsize=(10, 3))
 		fig.suptitle(title)
 		ax1 = fig.add_subplot(121)
 		ax2 = fig.add_subplot(122)
@@ -284,7 +284,7 @@ def plot_forecast_V2():
 
 
 def make_gif():
-	fp_in = 'india/comparison/*.png'
+	fp_in = 'india/comparison/Inida_30*.png'
 	fp_out = 'india/comparison/forecast.gif'
 	imgs = (Image.open(f) for f in sorted(glob.glob(fp_in)))
 	img = next(imgs)
@@ -295,7 +295,7 @@ def make_gif():
 
 def main():
 	# plot_forecast()
-	plot_forecast_V2()
+	# plot_forecast_V2()
 	make_gif()
 	return
 
