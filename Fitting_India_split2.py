@@ -100,7 +100,7 @@ VAC_EFF_OM = 0.50  # Two values to be used 0.5 and 0.75
 ANTIBODY_RATIO = 0.40
 # HIDING_DELAY = 360  # Set it to 360 to remove lockdown
 HIDING_DELAY = 23  # Set it to 360 to remove lockdown
-HIDING_FRACTION = 0  # Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown
+HIDING_FRACTION = 0.25  # Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown
 
 states = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd', 'ld']
@@ -1856,7 +1856,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 	                ['G0', 'G1', 'G2', 'G3', 'G4', 'D0', 'D1', 'D2', 'D3', 'D4', 'G', 'D', 'dG', 'dD', 'dG_Om'] * len(
 		                Hiding_init3_range))
 	India_df.to_csv(
-		f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/india{round(1 / h3)}.csv',
+		f'india/extended_split2V2_{sim_enddate}_{reopen_date1}_{reopen_date2}/india{round(1 / h3)}_{HIDING_FRACTION}_{VAC_EFF_OM}.csv',
 		index=False)
 
 	for state in states:
@@ -3018,13 +3018,13 @@ def dl_plotter():
 def main():
 	# fit_all_split(fitting_enddate)
 	# grid_all(fitting_enddate)
-	# compareVacRatesExtended()
+	compareVacRatesExtended()
 	# dl_plotter()
 	# RMSE_all()
 	# box_all()
 
 	# heatmap_all()
-	heatmap_all2()
+	# heatmap_all2()
 
 	# comparisonTable(fitting_enddate, reopen_date3)
 	# IndiaCumulativeByVacGroup()

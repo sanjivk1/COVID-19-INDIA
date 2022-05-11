@@ -127,26 +127,41 @@ def plot_forecast():
 
 # add Omicron in December
 def plot_forecast_V2():
-	months = ['August', 'September', 'October', 'November', 'December']
-	folders = ["india/extended_split2V2_2021-08-14_2021-03-15_2021-06-10",
-	           'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1',
-	           'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9',
-	           'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10',
-	           'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10']
+	titles = ['August Forecast', 'September Forecast', 'October Forecast', 'November Forecast', 'December Forecast',
+	          'December Forecast (0.15 Lockdown)', 'December Forecast (0.2 Lockdown)',
+	          'December Forecast (0.25 Lockdown)']
+	csv_files = ["india/extended_split2V2_2021-08-14_2021-03-15_2021-06-10/india30.csv",
+	             'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1/india30.csv',
+	             'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9/india30.csv',
+	             'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10/india30.csv',
+	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30.csv',
+	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.15_0.5.csv',
+	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.2_0.5.csv',
+	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.25_0.5.csv']
 	end_dates = ['2021-08-14',
 	             '2021-09-08',
 	             '2021-10-07',
 	             '2021-11-09',
+	             '2021-12-15',
+	             '2021-12-15',
+	             '2021-12-15',
 	             '2021-12-15']
+	figure_names = ['india/comparison/0.png',
+	                'india/comparison/1.png',
+	                'india/comparison/2.png',
+	                'india/comparison/3.png',
+	                'india/comparison/4.png',
+	                'india/comparison/lockdown/0.15.png',
+	                'india/comparison/lockdown/0.2.png',
+	                'india/comparison/lockdown/0.25.png']
 	min_date = ''
 	max_date = ''
 	fig = plt.figure(figsize=(12, 5))
 	ax1 = fig.add_subplot(121)
 	ax2 = fig.add_subplot(122)
 
-	for index, (end_date, folder) in enumerate(zip(end_dates, folders)):
-		forecast_file = f'{folder}/india30.csv'
-		df = pd.read_csv(forecast_file)
+	for index, (end_date, csv_file) in enumerate(zip(end_dates, csv_files)):
+		df = pd.read_csv(csv_file)
 		dGs = df[df['series'] == 'dG']
 		dDs = df[df['series'] == 'dD']
 		if min_date == '' or min_date > dGs.columns[1]:
@@ -204,15 +219,14 @@ def plot_forecast_V2():
 	d_confirmed_df = pd.DataFrame([d_confirmed], columns=confirm_data_df.columns)
 	d_death_df = pd.DataFrame([d_death], columns=death_data_df.columns)
 
-	for index, (end_date, folder, month) in enumerate(zip(end_dates, folders, months)):
+	for index, (end_date, csv_file, title, figure_name) in enumerate(zip(end_dates, csv_files, titles, figure_names)):
 		fig = plt.figure(figsize=(12, 5))
-		fig.suptitle(f'{month} Forecast')
+		fig.suptitle(title)
 		ax1 = fig.add_subplot(121)
 		ax2 = fig.add_subplot(122)
 		ax1.set_title('Daily Cases (Thousand)')
 		ax2.set_title('Daily Deaths (Thousand)')
-		forecast_file = f'{folder}/india30.csv'
-		df = pd.read_csv(forecast_file)
+		df = pd.read_csv(csv_file)
 		dGs = df[df['series'] == 'dG']
 		dDs = df[df['series'] == 'dD']
 		dG_low = dGs.iloc[1, 1:]
@@ -220,7 +234,7 @@ def plot_forecast_V2():
 		dD_low = dDs.iloc[1, 1:]
 		dD_high = dDs.iloc[0, 1:]
 
-		if index == 4:
+		if index >= 4:
 			dG_Oms = df[df['series'] == 'dG_Om']
 			dG_Om_low = dG_Oms.iloc[1, 1:]
 			dG_Om_high = dG_Oms.iloc[0, 1:]
@@ -243,7 +257,7 @@ def plot_forecast_V2():
 		ax2.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, dD_low,
 		                 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
 
-		if index == 4:
+		if index >= 4:
 			dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
 			         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:].index)]
 			d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:]]
@@ -263,7 +277,7 @@ def plot_forecast_V2():
 		ax2.set_xlim(x2_low, x2_high)
 		ax2.set_ylim(y2_low / 1000, y2_high / 1000)
 		fig.autofmt_xdate()
-		fig.savefig(f'india/comparison/{index}.png')
+		fig.savefig(figure_name)
 		# plt.show()
 		plt.close(fig)
 	return
