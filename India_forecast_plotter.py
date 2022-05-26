@@ -4,6 +4,7 @@ import matplotlib.pyplot as plt
 import datetime
 import glob
 from PIL import Image
+import cv2
 
 
 def plot_forecast():
@@ -315,10 +316,28 @@ def make_gif():
 	return
 
 
+def make_mp4():
+	img_array = []
+	for filename in glob.glob('india/comparison/India*.png'):
+		img = cv2.imread(filename)
+		height, width, layers = img.shape
+		size = (width, height)
+		img_array.append(img)
+	fps = 24
+	out = cv2.VideoWriter('india/comparison/forecast.mp4', cv2.VideoWriter_fourcc(*'mp4v'), fps, size)
+
+	for i in range(len(img_array)):
+		for _ in range(fps):
+			out.write(img_array[i])
+	out.release()
+	return
+
+
 def main():
 	# plot_forecast()
-	plot_forecast_V2()
+	# plot_forecast_V2()
 	# make_gif()
+	make_mp4()
 	return
 
 
