@@ -9,15 +9,15 @@ import cv2
 
 def plot_forecast():
 	folders = ["india/extended_split2V2_2021-08-14_2021-03-15_2021-06-10",
-	           'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1',
-	           'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9',
-	           'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10',
-	           'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10']
+			   'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1',
+			   'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9',
+			   'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10',
+			   'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10']
 	end_dates = ['2021-08-14',
-	             '2021-09-08',
-	             '2021-10-07',
-	             '2021-11-09',
-	             '2021-12-15']
+				 '2021-09-08',
+				 '2021-10-07',
+				 '2021-11-09',
+				 '2021-12-15']
 	min_date = ''
 	max_date = ''
 	fig = plt.figure(figsize=(12, 5))
@@ -102,12 +102,12 @@ def plot_forecast():
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, color='red')
 
 		ax1.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, dG_low,
-		                 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
+						 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
 		ax2.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, dD_low,
-		                 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
+						 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
 
 		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
-		         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
+				 list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
 		d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date]]
 		d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
 		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey')
@@ -129,46 +129,45 @@ def plot_forecast():
 # add Omicron in December
 def plot_forecast_V2():
 	titles = ['August Forecast', 'September Forecast', 'October Forecast', 'November Forecast', 'December Forecast',
-	          'December Forecast (0.15 Lockdown)', 'December Forecast (0.2 Lockdown)',
-	          'December Forecast (0.25 Lockdown)']
+			  'December Forecast (0.15 Lockdown)', 'December Forecast (0.2 Lockdown)',
+			  'December Forecast (0.25 Lockdown)']
 	csv_files = ["india/extended_split2V2_2021-08-14_2021-03-15_2021-06-10/india30.csv",
-	             'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1/india30.csv',
-	             'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9/india30.csv',
-	             'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10/india30.csv',
-	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0_0.5.csv',
-	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.15_0.5.csv',
-	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.2_0.5.csv',
-	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.25_0.5.csv']
+				 'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1/india30.csv',
+				 'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9/india30.csv',
+				 'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10/india30.csv',
+				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0_0.5.csv',
+				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.15_0.5.csv',
+				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.2_0.5.csv',
+				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.25_0.5.csv']
 	end_dates = ['2021-08-14',
-	             '2021-09-08',
-	             '2021-10-07',
-	             '2021-11-09',
-	             '2021-12-15',
-	             '2021-12-15',
-	             '2021-12-15',
-	             '2021-12-15']
+				 '2021-09-08',
+				 '2021-10-07',
+				 '2021-11-09',
+				 '2021-12-15',
+				 '2021-12-15',
+				 '2021-12-15',
+				 '2021-12-15']
 	figure_names = ['india/comparison/India_30_08.png',
-	                'india/comparison/India_30_09.png',
-	                'india/comparison/India_30_10.png',
-	                'india/comparison/India_30_11.png',
-	                'india/comparison/India_30_12.png',
-	                'india/comparison/lockdown/0.15.png',
-	                'india/comparison/lockdown/0.2.png',
-	                'india/comparison/lockdown/0.25.png']
+					'india/comparison/India_30_09.png',
+					'india/comparison/India_30_10.png',
+					'india/comparison/India_30_11.png',
+					'india/comparison/India_30_12.png',
+					'india/comparison/lockdown/0.15.png',
+					'india/comparison/lockdown/0.2.png',
+					'india/comparison/lockdown/0.25.png']
 	texts = [
-		'Projection of Confirmed Cases and Deaths for India starting from\n'
-		'August 2021. Actual Cases illustrated as dot plot.\n',
-		'Projection of Confirmed Cases and Deaths for India starting from\n'
-		'September 2021. Actual Cases illustrated as dot plot.\n',
-		'The optimistic scenario shows improvements. Projection of Confirmed\n'
-		'Cases and Deaths for India starting from October 2021. Actual Cases\n'
-		'illustrated as dot plot.',
-		'The optimistic scenario shows further improvements. Projection of\n'
-		'Confirmed Cases and Deaths for India starting from November 2021.\n'
-		'Actual Cases illustrated as dot plot.',
-		'The Omicron impact is clearly illustrated. Projection of Confirmed Cases\n'
-		'and Deaths for India starting from December 2021. Actual Cases\n'
-		'illustrated as dot plot.']
+		'Projection for India starting from August 2021.\n',
+
+		'Projection for India starting from September 2021.\n',
+
+		'The optimistic scenario shows improvements. Projection for India\n'
+		'starting from October 2021.',
+
+		'The optimistic scenario shows further improvements. Projection for\n'
+		'India starting from November 2021.',
+
+		'The Omicron impact is clearly illustrated. Projection for India starting\n'
+		'from December 2021.']
 	min_date = ''
 	max_date = ''
 	fig_width, fig_height = 10, 5
@@ -263,28 +262,28 @@ def plot_forecast_V2():
 		dD_low = [i / 1000 for i in dD_low]
 		dD_high = [i / 1000 for i in dD_high]
 		# print(end_date)
-		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_low, color='orange')
-		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, color='red')
+		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_low, color='orange', label='Optimistic')
+		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, color='red', label='Pessimistic')
 
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_low, color='orange')
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, color='red')
 
 		ax1.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, dG_low,
-		                 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
+						 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
 		ax2.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, dD_low,
-		                 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
+						 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
 
 		if index >= 4:
 			dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
-			         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:].index)]
+					 list(confirm_data_df.iloc[0].loc[dGs.columns[1]:].index)]
 			d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:]]
 			d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:]]
 		else:
 			dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
-			         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
+					 list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
 			d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date]]
 			d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
-		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey')
+		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey', label='Reported')
 		ax2.scatter(dates, d_death, s=1, zorder=1, color='grey')
 		# ax1.scatter(dates, d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date], s=1, zorder=1, color='grey')
 		# ax2.scatter(dates, d_death_df.iloc[0].loc[dDs.columns[1]:end_date], s=1, zorder=1, color='grey')
@@ -293,6 +292,8 @@ def plot_forecast_V2():
 		ax1.set_ylim(y1_low / 1000, y1_high / 1000)
 		ax2.set_xlim(x2_low, x2_high)
 		ax2.set_ylim(y2_low / 1000, y2_high / 1000)
+
+		ax1.legend(loc='upper left')
 
 		# ax1.set_facecolor('lightcyan')
 		# ax2.set_facecolor('lightcyan')
@@ -312,7 +313,7 @@ def make_gif():
 	imgs = (Image.open(f) for f in sorted(glob.glob(fp_in)))
 	img = next(imgs)
 	img.save(fp=fp_out, format='GIF', append_images=imgs,
-	         save_all=True, duration=1000, loop=0)
+			 save_all=True, duration=1000, loop=0)
 	return
 
 
@@ -325,9 +326,9 @@ def make_mp4():
 		img_array.append(img)
 	fps = 24
 	out = cv2.VideoWriter('india/comparison/forecast.mp4', cv2.VideoWriter_fourcc(*'mp4v'), fps, size)
-
+	seconds = 2
 	for i in range(len(img_array)):
-		for _ in range(fps):
+		for _ in range(seconds * fps):
 			out.write(img_array[i])
 	out.release()
 	return
@@ -335,7 +336,7 @@ def make_mp4():
 
 def main():
 	# plot_forecast()
-	# plot_forecast_V2()
+	plot_forecast_V2()
 	# make_gif()
 	make_mp4()
 	return
