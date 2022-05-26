@@ -155,11 +155,19 @@ def plot_forecast_V2():
 	                'india/comparison/lockdown/0.2.png',
 	                'india/comparison/lockdown/0.25.png']
 	texts = [
-		'Projection of Confirmed Cases and Deaths for India starting from August 2021. Actual Cases\nillustrated as dot plot.',
-		'Projection of Confirmed Cases and Deaths for India starting from September 2021. Actual Cases\nillustrated as dot plot.',
-		'The optimistic scenario shows improvements. Projection of Confirmed Cases and Deaths for India\nstarting from October 2021. Actual Cases illustrated as dot plot.',
-		'The optimistic scenario shows further improvements. Projection of Confirmed Cases and Deaths\nfor India starting from November 2021. Actual Cases illustrated as dot plot.',
-		'The Omicron impact is clearly illustrated. Projection of Confirmed Cases and Deaths for India\nstarting from December 2021. Actual Cases illustrated as dot plot.']
+		'Projection of Confirmed Cases and Deaths for India starting from\n'
+		'August 2021. Actual Cases illustrated as dot plot.\n',
+		'Projection of Confirmed Cases and Deaths for India starting from\n'
+		'September 2021. Actual Cases illustrated as dot plot.\n',
+		'The optimistic scenario shows improvements. Projection of Confirmed\n'
+		'Cases and Deaths for India starting from October 2021. Actual Cases\n'
+		'illustrated as dot plot.',
+		'The optimistic scenario shows further improvements. Projection of\n'
+		'Confirmed Cases and Deaths for India starting from November 2021.\n'
+		'Actual Cases illustrated as dot plot.',
+		'The Omicron impact is clearly illustrated. Projection of Confirmed Cases\n'
+		'and Deaths for India starting from December 2021. Actual Cases\n'
+		'illustrated as dot plot.']
 	min_date = ''
 	max_date = ''
 	fig_width, fig_height = 10, 5
@@ -286,7 +294,7 @@ def plot_forecast_V2():
 		ax2.set_ylim(y2_low / 1000, y2_high / 1000)
 		fig.autofmt_xdate()
 		plt.subplots_adjust(bottom=0.3)
-		fig.text(0.1, 0.1, text, fontsize=12)
+		fig.text(0.1, 0.05, text, fontsize=16)
 		fig.savefig(figure_name)
 		# plt.show()
 		plt.close(fig)
