@@ -292,6 +292,10 @@ def plot_forecast_V2():
 		ax1.set_ylim(y1_low / 1000, y1_high / 1000)
 		ax2.set_xlim(x2_low, x2_high)
 		ax2.set_ylim(y2_low / 1000, y2_high / 1000)
+
+		# ax1.set_facecolor('lightcyan')
+		# ax2.set_facecolor('lightcyan')
+		fig.set_facecolor('azure')
 		fig.autofmt_xdate()
 		plt.subplots_adjust(bottom=0.3)
 		fig.text(0.1, 0.05, text, fontsize=16)
