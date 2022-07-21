@@ -5,7 +5,7 @@ import datetime
 import glob
 from PIL import Image
 import cv2
-from sklearn.metrics import r2_score, mean_squared_error
+from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_percentage_error
 
 
 def plot_forecast():
@@ -364,14 +364,17 @@ def forecast_accuracy():
 	cols = ['metric', '15 days', '30days', '45 days']
 	RMSEs = ['RMSE per capita']
 	R2s = ['R2']
+	MAPEs = ['MAPE']
 	RMSEs.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:15], dG_high.iloc[:15])) / india_pop)
 	R2s.append(r2_score(d_confirmed.iloc[:15], dG_high.iloc[:15]))
+	MAPEs.append(mean_absolute_percentage_error(d_confirmed.iloc[:15], dG_high.iloc[:15]))
 	RMSEs.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:30], dG_high.iloc[:30])) / india_pop)
 	R2s.append(r2_score(d_confirmed.iloc[:30], dG_high.iloc[:30]))
+	MAPEs.append(mean_absolute_percentage_error(d_confirmed.iloc[:30], dG_high.iloc[:30]))
 	RMSEs.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:45], dG_high.iloc[:45])) / india_pop)
 	R2s.append(r2_score(d_confirmed.iloc[:45], dG_high.iloc[:45]))
-	# print(RMSEs, R2s)
-	out_df = pd.DataFrame([RMSEs, R2s], columns=cols)
+	MAPEs.append(mean_absolute_percentage_error(d_confirmed.iloc[:45], dG_high.iloc[:45]))
+	out_df = pd.DataFrame([RMSEs, R2s, MAPEs], columns=cols)
 	print(out_df)
 	out_df.to_csv('india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/accuracy.csv', index=False)
 
