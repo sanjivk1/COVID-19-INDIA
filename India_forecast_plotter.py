@@ -10,15 +10,15 @@ from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_percenta
 
 def plot_forecast():
 	folders = ["india/extended_split2V2_2021-08-14_2021-03-15_2021-06-10",
-			   'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1',
-			   'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9',
-			   'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10',
-			   'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10']
+	           'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1',
+	           'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9',
+	           'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10',
+	           'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10']
 	end_dates = ['2021-08-14',
-				 '2021-09-08',
-				 '2021-10-07',
-				 '2021-11-09',
-				 '2021-12-15']
+	             '2021-09-08',
+	             '2021-10-07',
+	             '2021-11-09',
+	             '2021-12-15']
 	min_date = ''
 	max_date = ''
 	fig = plt.figure(figsize=(12, 5))
@@ -103,12 +103,12 @@ def plot_forecast():
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, color='red')
 
 		ax1.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, dG_low,
-						 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
+		                 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
 		ax2.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, dD_low,
-						 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
+		                 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
 
 		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
-				 list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
+		         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
 		d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date]]
 		d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
 		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey')
@@ -130,32 +130,32 @@ def plot_forecast():
 # add Omicron in December
 def plot_forecast_V2():
 	titles = ['August Forecast', 'September Forecast', 'October Forecast', 'November Forecast', 'December Forecast',
-			  'December Forecast (0.15 Lockdown)', 'December Forecast (0.2 Lockdown)',
-			  'December Forecast (0.25 Lockdown)']
+	          'December Forecast (0.15 Lockdown)', 'December Forecast (0.2 Lockdown)',
+	          'December Forecast (0.25 Lockdown)']
 	csv_files = ["india/extended_split2V2_2021-08-14_2021-03-15_2021-06-10/india30.csv",
-				 'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1/india30.csv',
-				 'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9/india30.csv',
-				 'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10/india30.csv',
-				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0_0.5.csv',
-				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.15_0.5.csv',
-				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.2_0.5.csv',
-				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.25_0.5.csv']
+	             'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1/india30.csv',
+	             'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9/india30.csv',
+	             'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10/india30.csv',
+	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0_0.5.csv',
+	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.15_0.5.csv',
+	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.2_0.5.csv',
+	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.25_0.5.csv']
 	end_dates = ['2021-08-14',
-				 '2021-09-08',
-				 '2021-10-07',
-				 '2021-11-09',
-				 '2021-12-15',
-				 '2021-12-15',
-				 '2021-12-15',
-				 '2021-12-15']
+	             '2021-09-08',
+	             '2021-10-07',
+	             '2021-11-09',
+	             '2021-12-15',
+	             '2021-12-15',
+	             '2021-12-15',
+	             '2021-12-15']
 	figure_names = ['india/comparison/India_30_08.png',
-					'india/comparison/India_30_09.png',
-					'india/comparison/India_30_10.png',
-					'india/comparison/India_30_11.png',
-					'india/comparison/India_30_12.png',
-					'india/comparison/lockdown/0.15.png',
-					'india/comparison/lockdown/0.2.png',
-					'india/comparison/lockdown/0.25.png']
+	                'india/comparison/India_30_09.png',
+	                'india/comparison/India_30_10.png',
+	                'india/comparison/India_30_11.png',
+	                'india/comparison/India_30_12.png',
+	                'india/comparison/lockdown/0.15.png',
+	                'india/comparison/lockdown/0.2.png',
+	                'india/comparison/lockdown/0.25.png']
 	texts = [
 		'Projection for India starting from August 2021.\n',
 
@@ -263,25 +263,27 @@ def plot_forecast_V2():
 		dD_low = [i / 1000 for i in dD_low]
 		dD_high = [i / 1000 for i in dD_high]
 		# print(end_date)
-		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_low, color='orange', label='Optimistic')
-		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, color='red', label='Pessimistic')
+		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_low, color='orange',
+		         label='Optimistic')
+		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, color='red',
+		         label='Pessimistic')
 
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_low, color='orange')
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, color='red')
 
 		ax1.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, dG_low,
-						 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
+		                 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
 		ax2.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, dD_low,
-						 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
+		                 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
 
 		if index >= 4:
 			dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
-					 list(confirm_data_df.iloc[0].loc[dGs.columns[1]:].index)]
+			         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:].index)]
 			d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:]]
 			d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:]]
 		else:
 			dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
-					 list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
+			         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
 			d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date]]
 			d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
 		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey', label='Reported')
@@ -314,7 +316,7 @@ def make_gif():
 	imgs = (Image.open(f) for f in sorted(glob.glob(fp_in)))
 	img = next(imgs)
 	img.save(fp=fp_out, format='GIF', append_images=imgs,
-			 save_all=True, duration=1000, loop=0)
+	         save_all=True, duration=1000, loop=0)
 	return
 
 
@@ -344,6 +346,12 @@ def forecast_accuracy():
 	df = pd.read_csv(csv_file)
 	dGs = df[df['series'] == 'dG']
 	dDs = df[df['series'] == 'dD']
+	Gs = df[df['series'] == 'G']
+	Ds = df[df['series'] == 'D']
+	G_low = Gs.iloc[1, 1:]
+	G_high = Gs.iloc[0, 1:]
+	D_low = Ds.iloc[1, 1:]
+	D_high = Ds.iloc[0, 1:]
 	dG_low = dGs.iloc[1, 1:]
 	dG_high = dGs.iloc[0, 1:]
 	dD_low = dDs.iloc[1, 1:]
@@ -354,27 +362,82 @@ def forecast_accuracy():
 	dG_low = dG_low.add(dG_Om_low)
 	dG_high = dG_high.add(dG_Om_high)
 	d_confirmed = d_confirmed_df.iloc[0].loc['2021-12-15':].iloc[:45]
+	d_death = d_death_df.iloc[0].loc['2021-12-15':].iloc[:45]
 	dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in d_confirmed.index]
 	dG_low = dG_low['2021-12-15':].iloc[:45]
 	dG_high = dG_high['2021-12-15':].iloc[:45]
+	dD_low = dD_low['2021-12-15':].iloc[:45]
+	dD_high = dD_high['2021-12-15':].iloc[:45]
 
 	# dG_low = dG_low['2021-12-15':]
 	# dG_high = dG_high['2021-12-15':]
 	india_pop = 1210568112
 	cols = ['metric', '15 days', '30days', '45 days']
-	RMSEs = ['RMSE per capita']
-	R2s = ['R2']
-	MAPEs = ['MAPE']
-	RMSEs.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:15], dG_high.iloc[:15])) / india_pop)
-	R2s.append(r2_score(d_confirmed.iloc[:15], dG_high.iloc[:15]))
-	MAPEs.append(mean_absolute_percentage_error(d_confirmed.iloc[:15], dG_high.iloc[:15]))
-	RMSEs.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:30], dG_high.iloc[:30])) / india_pop)
-	R2s.append(r2_score(d_confirmed.iloc[:30], dG_high.iloc[:30]))
-	MAPEs.append(mean_absolute_percentage_error(d_confirmed.iloc[:30], dG_high.iloc[:30]))
-	RMSEs.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:45], dG_high.iloc[:45])) / india_pop)
-	R2s.append(r2_score(d_confirmed.iloc[:45], dG_high.iloc[:45]))
-	MAPEs.append(mean_absolute_percentage_error(d_confirmed.iloc[:45], dG_high.iloc[:45]))
-	out_df = pd.DataFrame([RMSEs, R2s, MAPEs], columns=cols)
+
+	RMSEs_G = ['RMSE per capita(daily cases)']
+	R2s_G = ['R2(daily cases)']
+	MAPEs_G = ['MAPE(daily cases)']
+	RMSEs_G.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:15], dG_high.iloc[:15])) / india_pop)
+	R2s_G.append(r2_score(d_confirmed.iloc[:15], dG_high.iloc[:15]))
+	MAPEs_G.append(mean_absolute_percentage_error(d_confirmed.iloc[:15], dG_high.iloc[:15]))
+	RMSEs_G.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:30], dG_high.iloc[:30])) / india_pop)
+	R2s_G.append(r2_score(d_confirmed.iloc[:30], dG_high.iloc[:30]))
+	MAPEs_G.append(mean_absolute_percentage_error(d_confirmed.iloc[:30], dG_high.iloc[:30]))
+	RMSEs_G.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:45], dG_high.iloc[:45])) / india_pop)
+	R2s_G.append(r2_score(d_confirmed.iloc[:45], dG_high.iloc[:45]))
+	MAPEs_G.append(mean_absolute_percentage_error(d_confirmed.iloc[:45], dG_high.iloc[:45]))
+
+	RMSEs_D = ['RMSE per capita(daily death)']
+	R2s_D = ['R2(daily death)']
+	MAPEs_D = ['MAPE(daily death)']
+	RMSEs_D.append(np.sqrt(mean_squared_error(d_death.iloc[:15], dD_high.iloc[:15])) / india_pop)
+	R2s_D.append(r2_score(d_death.iloc[:15], dD_high.iloc[:15]))
+	MAPEs_D.append(mean_absolute_percentage_error(d_death.iloc[:15], dD_high.iloc[:15]))
+	RMSEs_D.append(np.sqrt(mean_squared_error(d_death.iloc[:30], dD_high.iloc[:30])) / india_pop)
+	R2s_D.append(r2_score(d_death.iloc[:30], dD_high.iloc[:30]))
+	MAPEs_D.append(mean_absolute_percentage_error(d_death.iloc[:30], dD_high.iloc[:30]))
+	RMSEs_D.append(np.sqrt(mean_squared_error(d_death.iloc[:45], dD_high.iloc[:45])) / india_pop)
+	R2s_D.append(r2_score(d_death.iloc[:45], dD_high.iloc[:45]))
+	MAPEs_D.append(mean_absolute_percentage_error(d_death.iloc[:45], dD_high.iloc[:45]))
+
+	cum_confirmed = confirmed_df.iloc[0].loc['2021-12-15':]
+	cum_death = death_df.iloc[0].loc['2021-12-15':]
+	cum_confirmed = cum_confirmed.sub(confirmed_df.iloc[0].loc['2021-12-14'])
+	cum_death = cum_death.sub(death_df.iloc[0].loc['2021-12-14'])
+	cum_G_high = G_high['2021-12-15':]
+	cum_G_high = cum_G_high.sub(G_high['2021-12-14'])
+	cum_D_high = D_high['2021-12-15':]
+	cum_D_high = cum_D_high.sub(D_high['2021-12-14'])
+
+	RMSEs_cum_G = ['RMSE per capita(cumulative cases)']
+	R2s_cum_G = ['R2(cumulative cases)']
+	MAPEs_cum_G = ['MAPE(cumulative cases)']
+	RMSEs_cum_G.append(np.sqrt(mean_squared_error(cum_confirmed.iloc[:15], cum_G_high.iloc[:15])) / india_pop)
+	R2s_cum_G.append(r2_score(cum_confirmed.iloc[:15], cum_G_high.iloc[:15]))
+	MAPEs_cum_G.append(mean_absolute_percentage_error(cum_confirmed.iloc[:15], cum_G_high.iloc[:15]))
+	RMSEs_cum_G.append(np.sqrt(mean_squared_error(cum_confirmed.iloc[:30], cum_G_high.iloc[:30])) / india_pop)
+	R2s_cum_G.append(r2_score(cum_confirmed.iloc[:30], cum_G_high.iloc[:30]))
+	MAPEs_cum_G.append(mean_absolute_percentage_error(cum_confirmed.iloc[:30], cum_G_high.iloc[:30]))
+	RMSEs_cum_G.append(np.sqrt(mean_squared_error(cum_confirmed.iloc[:45], cum_G_high.iloc[:45])) / india_pop)
+	R2s_cum_G.append(r2_score(cum_confirmed.iloc[:45], cum_G_high.iloc[:45]))
+	MAPEs_cum_G.append(mean_absolute_percentage_error(cum_confirmed.iloc[:45], cum_G_high.iloc[:45]))
+
+	RMSEs_cum_D = ['RMSE per capita(cumulative deaths)']
+	R2s_cum_D = ['R2(cumulative deaths)']
+	MAPEs_cum_D = ['MAPE(cumulative deaths)']
+	RMSEs_cum_D.append(np.sqrt(mean_squared_error(cum_death.iloc[:15], cum_D_high.iloc[:15])) / india_pop)
+	R2s_cum_D.append(r2_score(cum_death.iloc[:15], cum_D_high.iloc[:15]))
+	MAPEs_cum_D.append(mean_absolute_percentage_error(cum_death.iloc[:15], cum_D_high.iloc[:15]))
+	RMSEs_cum_D.append(np.sqrt(mean_squared_error(cum_death.iloc[:30], cum_D_high.iloc[:30])) / india_pop)
+	R2s_cum_D.append(r2_score(cum_death.iloc[:30], cum_D_high.iloc[:30]))
+	MAPEs_cum_D.append(mean_absolute_percentage_error(cum_death.iloc[:30], cum_D_high.iloc[:30]))
+	RMSEs_cum_D.append(np.sqrt(mean_squared_error(cum_death.iloc[:45], cum_D_high.iloc[:45])) / india_pop)
+	R2s_cum_D.append(r2_score(cum_death.iloc[:45], cum_D_high.iloc[:45]))
+	MAPEs_cum_D.append(mean_absolute_percentage_error(cum_death.iloc[:45], cum_D_high.iloc[:45]))
+
+	out_df = pd.DataFrame(
+		[RMSEs_G, R2s_G, MAPEs_G, RMSEs_D, R2s_D, MAPEs_D, RMSEs_cum_G, R2s_cum_G, MAPEs_cum_G, RMSEs_cum_D, R2s_cum_D,
+		 MAPEs_cum_D], columns=cols)
 	print(out_df)
 	out_df.to_csv('india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/accuracy.csv', index=False)
 
