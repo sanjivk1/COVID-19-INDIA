@@ -340,7 +340,7 @@ def forecast_accuracy():
 		d_death.append(death_df.iloc[0, i] - death_df.iloc[0, i - 1])
 	d_confirmed_df = pd.DataFrame([d_confirmed], columns=confirm_data_df.columns)
 	d_death_df = pd.DataFrame([d_death], columns=death_data_df.columns)
-	csv_file = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30.csv'
+	csv_file = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0_0.5.csv'
 	df = pd.read_csv(csv_file)
 	dGs = df[df['series'] == 'dG']
 	dDs = df[df['series'] == 'dD']
@@ -353,13 +353,17 @@ def forecast_accuracy():
 	dG_Om_high = dG_Oms.iloc[0, 1:]
 	dG_low = dG_low.add(dG_Om_low)
 	dG_high = dG_high.add(dG_Om_high)
-	d_confirmed = d_confirmed_df.iloc[0].loc['2021-12-15':].iloc[:30]
+	d_confirmed = d_confirmed_df.iloc[0].loc['2021-12-15':].iloc[:45]
 	dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in d_confirmed.index]
-	print(dates)
-	dG_low = dG_low['2021-12-15':].iloc[:30]
-	dG_high = dG_high['2021-12-15':].iloc[:30]
-	print(np.sqrt(mean_squared_error(d_confirmed, dG_low)))
-	print(np.sqrt(mean_squared_error(d_confirmed, dG_high)))
+	print(d_confirmed)
+	dG_low = dG_low['2021-12-15':].iloc[:45]
+	dG_high = dG_high['2021-12-15':].iloc[:45]
+
+	# dG_low = dG_low['2021-12-15':]
+	# dG_high = dG_high['2021-12-15':]
+	n_0 = 1210568112
+	print(np.sqrt(mean_squared_error(d_confirmed, dG_low)) / n_0)
+	print(np.sqrt(mean_squared_error(d_confirmed, dG_high)) / n_0)
 	print(r2_score(d_confirmed, dG_low))
 	print(r2_score(d_confirmed, dG_high))
 	dates2 = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in dG_low.index]
