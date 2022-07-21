@@ -358,8 +358,8 @@ def forecast_accuracy():
 	dG_high = dG_high['2021-12-15':].iloc[:30]
 	print(np.sqrt(mean_squared_error(d_confirmed, dG_low)))
 	print(np.sqrt(mean_squared_error(d_confirmed, dG_high)))
-	print(np.sqrt(r2_score(d_confirmed, dG_low)))
-	print(np.sqrt(r2_score(d_confirmed, dG_high)))
+	print(r2_score(d_confirmed, dG_low))
+	print(r2_score(d_confirmed, dG_high))
 	dates2 = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in dG_low.index]
 	fig = plt.figure()
 	ax1 = fig.add_subplot()
