@@ -355,26 +355,26 @@ def forecast_accuracy():
 	dG_high = dG_high.add(dG_Om_high)
 	d_confirmed = d_confirmed_df.iloc[0].loc['2021-12-15':].iloc[:45]
 	dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in d_confirmed.index]
-	print(d_confirmed)
 	dG_low = dG_low['2021-12-15':].iloc[:45]
 	dG_high = dG_high['2021-12-15':].iloc[:45]
 
 	# dG_low = dG_low['2021-12-15':]
 	# dG_high = dG_high['2021-12-15':]
-	n_0 = 1210568112
-	print(np.sqrt(mean_squared_error(d_confirmed, dG_low)) / n_0)
-	print(np.sqrt(mean_squared_error(d_confirmed, dG_high)) / n_0)
-	print(r2_score(d_confirmed, dG_low))
-	print(r2_score(d_confirmed, dG_high))
-	dates2 = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in dG_low.index]
-	fig = plt.figure()
-	ax1 = fig.add_subplot()
-	ax1.plot(dates, d_confirmed, label='confirmed')
-	ax1.plot(dates2, dG_low, label='low')
-	ax1.plot(dates2, dG_high, label='high')
-	ax1.legend()
-	fig.autofmt_xdate()
-	plt.show()
+	india_pop = 1210568112
+	cols = ['metric', '15 days', '30days', '45 days']
+	RMSEs = ['RMSE per capita']
+	R2s = ['R2']
+	RMSEs.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:15], dG_high.iloc[:15])) / india_pop)
+	R2s.append(r2_score(d_confirmed.iloc[:15], dG_high.iloc[:15]))
+	RMSEs.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:30], dG_high.iloc[:30])) / india_pop)
+	R2s.append(r2_score(d_confirmed.iloc[:30], dG_high.iloc[:30]))
+	RMSEs.append(np.sqrt(mean_squared_error(d_confirmed.iloc[:45], dG_high.iloc[:45])) / india_pop)
+	R2s.append(r2_score(d_confirmed.iloc[:45], dG_high.iloc[:45]))
+	# print(RMSEs, R2s)
+	out_df = pd.DataFrame([RMSEs, R2s], columns=cols)
+	print(out_df)
+	out_df.to_csv('india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/accuracy.csv', index=False)
+
 	return
 
 
