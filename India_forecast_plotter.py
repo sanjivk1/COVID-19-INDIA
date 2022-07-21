@@ -4,6 +4,7 @@ import matplotlib.pyplot as plt
 import datetime
 import glob
 from PIL import Image
+from sklearn.metrics import r2_score, mean_squared_error
 
 
 def plot_forecast():
@@ -315,10 +316,67 @@ def make_gif():
 	return
 
 
+def forecast_accuracy():
+	ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
+	DeathFile = 'india/indian_cases_confirmed_deaths.csv'
+	confirm_data_df = pd.read_csv(ConfirmFile)
+	death_data_df = pd.read_csv(DeathFile)
+	confirm_data_df = confirm_data_df.iloc[:, 1:]
+	death_data_df = death_data_df.iloc[:, 1:]
+	confirmed = []
+	death = []
+	for i in confirm_data_df.columns:
+		confirmed.append(sum(confirm_data_df[i]))
+		death.append(sum(death_data_df[i]))
+	confirmed_df = pd.DataFrame([confirmed], columns=confirm_data_df.columns)
+	death_df = pd.DataFrame([death], columns=death_data_df.columns)
+
+	d_confirmed = [0]
+	d_death = [0]
+	for i in range(1, len(confirmed_df.columns)):
+		d_confirmed.append(confirmed_df.iloc[0, i] - confirmed_df.iloc[0, i - 1])
+		d_death.append(death_df.iloc[0, i] - death_df.iloc[0, i - 1])
+	d_confirmed_df = pd.DataFrame([d_confirmed], columns=confirm_data_df.columns)
+	d_death_df = pd.DataFrame([d_death], columns=death_data_df.columns)
+	csv_file = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30.csv'
+	df = pd.read_csv(csv_file)
+	dGs = df[df['series'] == 'dG']
+	dDs = df[df['series'] == 'dD']
+	dG_low = dGs.iloc[1, 1:]
+	dG_high = dGs.iloc[0, 1:]
+	dD_low = dDs.iloc[1, 1:]
+	dD_high = dDs.iloc[0, 1:]
+	dG_Oms = df[df['series'] == 'dG_Om']
+	dG_Om_low = dG_Oms.iloc[1, 1:]
+	dG_Om_high = dG_Oms.iloc[0, 1:]
+	dG_low = dG_low.add(dG_Om_low)
+	dG_high = dG_high.add(dG_Om_high)
+	d_confirmed = d_confirmed_df.iloc[0].loc['2021-12-15':].iloc[:30]
+	dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in d_confirmed.index]
+	print(dates)
+	dG_low = dG_low['2021-12-15':].iloc[:30]
+	dG_high = dG_high['2021-12-15':].iloc[:30]
+	print(np.sqrt(mean_squared_error(d_confirmed, dG_low)))
+	print(np.sqrt(mean_squared_error(d_confirmed, dG_high)))
+	print(np.sqrt(r2_score(d_confirmed, dG_low)))
+	print(np.sqrt(r2_score(d_confirmed, dG_high)))
+	dates2 = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in dG_low.index]
+	fig = plt.figure()
+	ax1 = fig.add_subplot()
+	ax1.plot(dates, d_confirmed, label='confirmed')
+	ax1.plot(dates2, dG_low, label='low')
+	ax1.plot(dates2, dG_high, label='high')
+	ax1.legend()
+	fig.autofmt_xdate()
+	plt.show()
+	return
+
+
 def main():
 	# plot_forecast()
-	plot_forecast_V2()
+	# plot_forecast_V2()
 	# make_gif()
+	forecast_accuracy()
 	return
 
 
