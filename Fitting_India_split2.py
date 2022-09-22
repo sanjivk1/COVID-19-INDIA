@@ -2899,27 +2899,59 @@ def box_all():
 		R2s_p1.append(row['R2_confirmed_phase1'])
 		R2s_p2.append(row['R2_confirmed_phase2'])
 
+	# boxplot without outliers and with scatters
 	fig = plt.figure()
-	# fig.suptitle('RMSE per capita')
 	ax = fig.add_subplot(121)
 	ax.set_title('RMSE per Capita')
-	bp = ax.boxplot([RMSEs], patch_artist=True, showfliers=False)
+	bp = ax.boxplot(RMSEs, patch_artist=True, showfliers=False)
+	# ax.scatter(np.random.normal(1, 0.03, len(RMSEs)), RMSEs, alpha=0.6)
 	ax.set_xticklabels([''])
 	for patch in bp['boxes']:
 		patch.set(facecolor='lightblue')
-	# fig.savefig(f'{sim_folder}/box_RMSE.png', bbox_inches='tight')
-	# plt.close(fig)
+	q1 = np.quantile(RMSEs, 0.25)
+	q3 = np.quantile(RMSEs, 0.75)
+	iqr = q3 - q1
+	upper_bound = q3 + (1.5 * iqr)
+	lower_bound = q1 - (1.5 * iqr)
+	RMSEs2 = [RMSE for RMSE in RMSEs if (RMSE >= lower_bound) & (RMSE <= upper_bound)]
+	ax.scatter(np.random.normal(1, 0.05, len(RMSEs2)), RMSEs2, facecolors='darkred', edgecolors='k', zorder=2)
 
-	# fig = plt.figure()
-	# fig.suptitle('R2 Score')
 	ax = fig.add_subplot(122)
 	ax.set_title('R2 Score')
-	bp = ax.boxplot([R2s], patch_artist=True, showfliers=False)
+	bp = ax.boxplot(R2s, patch_artist=True, showfliers=False)
+	# ax.scatter(np.random.normal(1, 0.03, len(R2s)), R2s, alpha=0.6)
+	ax.set_xticklabels([''])
+	for patch in bp['boxes']:
+		patch.set(facecolor='lightblue')
+	q1 = np.quantile(R2s, 0.25)
+	q3 = np.quantile(R2s, 0.75)
+	iqr = q3 - q1
+	upper_bound = q3 + (1.5 * iqr)
+	lower_bound = q1 - (1.5 * iqr)
+	R2s2 = [R2 for R2 in R2s if (R2 >= lower_bound) & (R2 <= upper_bound)]
+	ax.scatter(np.random.normal(1, 0.05, len(R2s2)), R2s2, facecolors='darkred', edgecolors='k', zorder=2)
+	fig.tight_layout()
+	fig.savefig(f'{sim_folder}/boxplot.png', bbox_inches='tight')
+	plt.close(fig)
+
+	#  boxplot with outliers
+	fig = plt.figure()
+	ax = fig.add_subplot(121)
+	ax.set_title('RMSE per Capita')
+	bp = ax.boxplot(RMSEs, patch_artist=True, showfliers=True)
+	# ax.scatter(np.random.normal(1, 0.03, len(RMSEs)), RMSEs, alpha=0.6)
+	ax.set_xticklabels([''])
+	for patch in bp['boxes']:
+		patch.set(facecolor='lightblue')
+	ax = fig.add_subplot(122)
+	ax.set_title('R2 Score')
+	bp = ax.boxplot(R2s, patch_artist=True, showfliers=True)
+	# ax.scatter(np.random.normal(1, 0.03, len(R2s)), R2s, alpha=0.6)
 	ax.set_xticklabels([''])
 	for patch in bp['boxes']:
 		patch.set(facecolor='lightblue')
 	fig.tight_layout()
-	fig.savefig(f'{sim_folder}/boxplot.png', bbox_inches='tight')
+	fig.savefig(f'{sim_folder}/boxplot_fliers.png', bbox_inches='tight')
 	plt.close(fig)
 	return
 
@@ -3018,10 +3050,10 @@ def dl_plotter():
 def main():
 	# fit_all_split(fitting_enddate)
 	# grid_all(fitting_enddate)
-	compareVacRatesExtended()
+	# compareVacRatesExtended()
 	# dl_plotter()
 	# RMSE_all()
-	# box_all()
+	box_all()
 
 	# heatmap_all()
 	# heatmap_all2()
