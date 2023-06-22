@@ -148,11 +148,11 @@ def plot_forecast_V2():
 	             '2021-12-15',
 	             '2021-12-15',
 	             '2021-12-15']
-	figure_names = ['india/comparison/India_30_08.png',
-	                'india/comparison/India_30_09.png',
-	                'india/comparison/India_30_10.png',
-	                'india/comparison/India_30_11.png',
-	                'india/comparison/India_30_12.png',
+	figure_names = ['india/comparison/India_30Aug1.png',
+	                'india/comparison/India_30Sept1.png',
+	                'india/comparison/India_30Oct1.png',
+	                'india/comparison/India_30Nov1.png',
+	                'india/comparison/India_30Dev1.png',
 	                'india/comparison/lockdown/0.15.png',
 	                'india/comparison/lockdown/0.2.png',
 	                'india/comparison/lockdown/0.25.png']
