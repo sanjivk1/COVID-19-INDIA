@@ -152,7 +152,7 @@ def plot_forecast_V2():
 	                'india/comparison/India_30Sept1.png',
 	                'india/comparison/India_30Oct1.png',
 	                'india/comparison/India_30Nov1.png',
-	                'india/comparison/India_30Dev1.png',
+	                'india/comparison/India_30Dec1.png',
 	                'india/comparison/lockdown/0.15.png',
 	                'india/comparison/lockdown/0.2.png',
 	                'india/comparison/lockdown/0.25.png']
@@ -171,7 +171,7 @@ def plot_forecast_V2():
 		'from December 2021.']
 	min_date = ''
 	max_date = ''
-	fig_width, fig_height = 10, 5
+	fig_width, fig_height = 14, 3.2
 	fig = plt.figure(figsize=(fig_width, fig_height))
 	ax1 = fig.add_subplot(121)
 	ax2 = fig.add_subplot(122)
@@ -203,10 +203,14 @@ def plot_forecast_V2():
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_low)
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high)
 
-	x1_low, x1_high = ax1.get_xlim()
+	# x1_low, x1_high = ax1.get_xlim()
+	x1_low = datetime.datetime.strptime(dGs.columns[1], '%Y-%m-%d')
+	x1_high = datetime.datetime.strptime(dGs.columns[-1], '%Y-%m-%d')
 	y1_low, y1_high = ax1.get_ylim()
 
-	x2_low, x2_high = ax2.get_xlim()
+	# x2_low, x2_high = ax2.get_xlim()
+	x2_low = datetime.datetime.strptime(dDs.columns[1], '%Y-%m-%d')
+	x2_high = datetime.datetime.strptime(dDs.columns[-1], '%Y-%m-%d')
 	y2_low, y2_high = ax2.get_ylim()
 	# print(y1_low, y1_high)
 	plt.close(fig)
@@ -288,8 +292,10 @@ def plot_forecast_V2():
 			d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
 		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey', label='Reported')
 		ax2.scatter(dates, d_death, s=1, zorder=1, color='grey')
-		ax1.axvline(datetime.datetime.strptime(end_date, '%Y-%m-%d'), c='grey', linestyle=':',label='Data end')
-		ax2.axvline(datetime.datetime.strptime(end_date, '%Y-%m-%d'), c='grey', linestyle=':')
+		ax1.axvspan(dates[0], datetime.datetime.strptime(end_date, '%Y-%m-%d'), color='blue', alpha=0.1)
+		ax2.axvspan(dates[0], datetime.datetime.strptime(end_date, '%Y-%m-%d'), color='blue', alpha=0.1)
+		# ax1.axvline(datetime.datetime.strptime(end_date, '%Y-%m-%d'), c='grey', linestyle=':', label='Data end')
+		# ax2.axvline(datetime.datetime.strptime(end_date, '%Y-%m-%d'), c='grey', linestyle=':')
 		# ax1.scatter(dates, d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date], s=1, zorder=1, color='grey')
 		# ax2.scatter(dates, d_death_df.iloc[0].loc[dDs.columns[1]:end_date], s=1, zorder=1, color='grey')
 
