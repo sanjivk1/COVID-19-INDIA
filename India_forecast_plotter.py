@@ -276,7 +276,7 @@ def plot_forecast_V2():
 		ax2.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, dD_low,
 		                 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
 
-		if index >= 4:
+		if index >= 5:
 			dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
 			         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:].index)]
 			d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:]]
@@ -288,6 +288,8 @@ def plot_forecast_V2():
 			d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
 		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey', label='Reported')
 		ax2.scatter(dates, d_death, s=1, zorder=1, color='grey')
+		ax1.axvline(datetime.datetime.strptime(end_date, '%Y-%m-%d'), c='grey', linestyle=':',label='Data end')
+		ax2.axvline(datetime.datetime.strptime(end_date, '%Y-%m-%d'), c='grey', linestyle=':')
 		# ax1.scatter(dates, d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date], s=1, zorder=1, color='grey')
 		# ax2.scatter(dates, d_death_df.iloc[0].loc[dDs.columns[1]:end_date], s=1, zorder=1, color='grey')
 
@@ -300,11 +302,11 @@ def plot_forecast_V2():
 
 		# ax1.set_facecolor('lightcyan')
 		# ax2.set_facecolor('lightcyan')
-		fig.set_facecolor('azure')
+		# fig.set_facecolor('azure')
 		fig.autofmt_xdate()
 		plt.subplots_adjust(bottom=0.3)
-		fig.text(0.1, 0.05, text, fontsize=16)
-		fig.savefig(figure_name)
+		# fig.text(0.1, 0.05, text, fontsize=16)
+		fig.savefig(figure_name, bbox_inches="tight")
 		# plt.show()
 		plt.close(fig)
 	return
@@ -463,10 +465,10 @@ def make_mp4():
 
 def main():
 	# plot_forecast()
-	# plot_forecast_V2()
+	plot_forecast_V2()
 	# make_gif()
 	# make_mp4()
-	forecast_accuracy()
+	# forecast_accuracy()
 	return
 
 
