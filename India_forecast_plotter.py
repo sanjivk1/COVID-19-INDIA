@@ -10,15 +10,15 @@ from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_percenta
 
 def plot_forecast():
 	folders = ["india/extended_split2V2_2021-08-14_2021-03-15_2021-06-10",
-	           'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1',
-	           'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9',
-	           'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10',
-	           'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10']
+			   'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1',
+			   'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9',
+			   'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10',
+			   'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10']
 	end_dates = ['2021-08-14',
-	             '2021-09-08',
-	             '2021-10-07',
-	             '2021-11-09',
-	             '2021-12-15']
+				 '2021-09-08',
+				 '2021-10-07',
+				 '2021-11-09',
+				 '2021-12-15']
 	min_date = ''
 	max_date = ''
 	fig = plt.figure(figsize=(12, 5))
@@ -103,12 +103,12 @@ def plot_forecast():
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, color='red')
 
 		ax1.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, dG_low,
-		                 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
+						 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
 		ax2.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, dD_low,
-		                 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
+						 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
 
 		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
-		         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
+				 list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
 		d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date]]
 		d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
 		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey')
@@ -130,32 +130,32 @@ def plot_forecast():
 # add Omicron in December
 def plot_forecast_V2():
 	titles = ['August Forecast', 'September Forecast', 'October Forecast', 'November Forecast', 'December Forecast',
-	          'December Forecast (0.15 Lockdown)', 'December Forecast (0.2 Lockdown)',
-	          'December Forecast (0.25 Lockdown)']
+			  'December Forecast (0.15 Lockdown)', 'December Forecast (0.2 Lockdown)',
+			  'December Forecast (0.25 Lockdown)']
 	csv_files = ["india/extended_split2V2_2021-08-14_2021-03-15_2021-06-10/india30.csv",
-	             'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1/india30.csv',
-	             'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9/india30.csv',
-	             'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10/india30.csv',
-	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0_0.5.csv',
-	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.15_0.5.csv',
-	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.2_0.5.csv',
-	             'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.25_0.5.csv']
+				 'india/extended_split2V2_2021-09-08_2021-03-15_2021-06-10_0_1/india30.csv',
+				 'india/extended_split2V2_2021-10-07_2021-03-15_2021-06-10_1_9/india30.csv',
+				 'india/extended_split2V2_2021-11-09_2021-03-15_2021-06-10/india30.csv',
+				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0_0.5.csv',
+				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.15_0.5.csv',
+				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.2_0.5.csv',
+				 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0.25_0.5.csv']
 	end_dates = ['2021-08-14',
-	             '2021-09-08',
-	             '2021-10-07',
-	             '2021-11-09',
-	             '2021-12-15',
-	             '2021-12-15',
-	             '2021-12-15',
-	             '2021-12-15']
+				 '2021-09-08',
+				 '2021-10-07',
+				 '2021-11-09',
+				 '2021-12-15',
+				 '2021-12-15',
+				 '2021-12-15',
+				 '2021-12-15']
 	figure_names = ['india/comparison/India_30Aug1.png',
-	                'india/comparison/India_30Sept1.png',
-	                'india/comparison/India_30Oct1.png',
-	                'india/comparison/India_30Nov1.png',
-	                'india/comparison/India_30Dec1.png',
-	                'india/comparison/lockdown/0.15.png',
-	                'india/comparison/lockdown/0.2.png',
-	                'india/comparison/lockdown/0.25.png']
+					'india/comparison/India_30Sept1.png',
+					'india/comparison/India_30Oct1.png',
+					'india/comparison/India_30Nov1.png',
+					'india/comparison/India_30Dec1.png',
+					'india/comparison/lockdown/0.15.png',
+					'india/comparison/lockdown/0.2.png',
+					'india/comparison/lockdown/0.25.png']
 	texts = [
 		'Projection for India starting from August 2021.\n',
 
@@ -268,26 +268,26 @@ def plot_forecast_V2():
 		dD_high = [i / 1000 for i in dD_high]
 		# print(end_date)
 		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_low, color='orange',
-		         label='Optimistic')
+				 label='Optimistic')
 		ax1.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, color='red',
-		         label='Pessimistic')
+				 label='Pessimistic')
 
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_low, color='orange')
 		ax2.plot([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, color='red')
 
 		ax1.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dGs.columns[1:]], dG_high, dG_low,
-		                 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
+						 where=[dG_high[i] > dG_low[i] for i in range(len(dG_high))], alpha=0.3, color='orange')
 		ax2.fill_between([datetime.datetime.strptime(d, '%Y-%m-%d') for d in dDs.columns[1:]], dD_high, dD_low,
-		                 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
+						 where=[dD_high[i] > dD_low[i] for i in range(len(dD_high))], alpha=0.3, color='orange')
 
 		if index >= 5:
 			dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
-			         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:].index)]
+					 list(confirm_data_df.iloc[0].loc[dGs.columns[1]:].index)]
 			d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:]]
 			d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:]]
 		else:
 			dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in
-			         list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
+					 list(confirm_data_df.iloc[0].loc[dGs.columns[1]:end_date].index)]
 			d_confirmed = [i / 1000 for i in d_confirmed_df.iloc[0].loc[dGs.columns[1]:end_date]]
 			d_death = [i / 1000 for i in d_death_df.iloc[0].loc[dDs.columns[1]:end_date]]
 		ax1.scatter(dates, d_confirmed, s=1, zorder=1, color='grey', label='Reported')
@@ -324,7 +324,7 @@ def make_gif():
 	imgs = (Image.open(f) for f in sorted(glob.glob(fp_in)))
 	img = next(imgs)
 	img.save(fp=fp_out, format='GIF', append_images=imgs,
-	         save_all=True, duration=1000, loop=0)
+			 save_all=True, duration=1000, loop=0)
 	return
 
 
@@ -469,12 +469,138 @@ def make_mp4():
 	return
 
 
+def scenario_comparison():
+	path = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10'
+	csv_files = [
+		'india30_0_0.5.csv',
+		'india30_0_0.75.csv',
+		'india60_0_0.5.csv',
+		'india60_0_0.75.csv'
+	]
+	labels = [
+		'fast;eff:50',
+		'fast;eff:75',
+		'moderate;eff:50',
+		'moderate;eff:75',
+	]
+	csv_files_fast = [
+		'india30_0_0.5.csv',
+		'india30_0_0.75.csv'
+	]
+	csv_files_moderate = [
+		'india60_0_0.5.csv',
+		'india60_0_0.75.csv'
+	]
+	colors = ['blue', 'green']
+	fig = plt.figure(figsize=(12, 4.5))
+	ax1 = fig.add_subplot(121)
+	ax2 = fig.add_subplot(122)
+
+	for csv_file, label in zip(csv_files, labels):
+		df = pd.read_csv(f'{path}/{csv_file}')
+		df = df[df['series'] == 'dG'].iloc[:, 1:]
+		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns)]
+		dG0 = list(df.iloc[0])
+		dG1 = list(df.iloc[1])
+		ax1.plot(dates, dG0, label=label)
+	ax1.legend()
+
+	for csv_file, label in zip(csv_files, labels):
+		df = pd.read_csv(f'{path}/{csv_file}')
+		df = df[df['series'] == 'dG'].iloc[:, 1:]
+		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns)]
+		dG0 = list(df.iloc[0])
+		dG1 = list(df.iloc[1])
+		ax2.plot(dates, dG1, label=label)
+	ax2.legend()
+
+	# for csv_file, color in zip(csv_files_fast, colors):
+	# 	df = pd.read_csv(f'{path}/{csv_file}')
+	# 	df = df[df['series'] == 'dG'].iloc[:, 1:]
+	# 	dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns)]
+	# 	dG0 = list(df.iloc[0])
+	# 	dG1 = list(df.iloc[1])
+	# 	ax1.plot(dates, dG0, color=color)
+	# 	ax1.plot(dates, dG1, color=color)
+	# 	ax1.fill_between(dates, dG0, dG1, where=[dG0[i] > dG1[i] for i in range(len(dG0))], alpha=0.3, color=color)
+	#
+	# for csv_file, color in zip(csv_files_moderate, colors):
+	# 	df = pd.read_csv(f'{path}/{csv_file}')
+	# 	df = df[df['series'] == 'dG'].iloc[:, 1:]
+	# 	dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns)]
+	# 	dG0 = list(df.iloc[0])
+	# 	dG1 = list(df.iloc[1])
+	# 	ax2.plot(dates, dG0, color=color)
+	# 	ax2.plot(dates, dG1, color=color)
+	# 	ax2.fill_between(dates, dG0, dG1, where=[dG0[i] > dG1[i] for i in range(len(dG0))], alpha=0.3, color=color)
+
+	fig.autofmt_xdate()
+	plt.show()
+	# print(df.columns)
+	return
+
+
+def scenario_comparison2():
+	path = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10'
+	csv_files = [
+		'india30_0_0.5.csv',
+		'india60_0_0.5.csv',
+		'india30_0_0.75.csv',
+		'india60_0_0.75.csv'
+	]
+	labels = [
+		'Fast Release,\n50% Efficacy',
+		'Moderate Release,\n50% Efficacy',
+		'Fast Release,\n75% Efficacy',
+		'Moderate Release,\n75% Efficacy',
+	]
+	fig = plt.figure(figsize=(9, 4.5))
+	ax1 = fig.add_subplot(121)
+	ax2 = fig.add_subplot(122)
+	for csv_file, label in zip(csv_files, labels):
+		df = pd.read_csv(f'{path}/{csv_file}')
+		G = list(df[df['series'] == 'G'].iloc[0, 1:])
+		dG = list(df[df['series'] == 'dG'].iloc[0, 1:])
+		dG_Om = list(df[df['series'] == 'dG_Om'].iloc[0, 1:])
+		G_total = []
+		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns[1:])]
+		for i in range(len(G)):
+			if len(G_total) == 0:
+				G_total.append(G[i] + dG[i] + dG_Om[i])
+			else:
+				G_total.append(G_total[-1] + dG[i] + dG_Om[i])
+		ax1.plot(dates[300:], [G / 1000000 for G in G_total[300:]], label=label)
+
+		G = list(df[df['series'] == 'G'].iloc[1, 1:])
+		dG = list(df[df['series'] == 'dG'].iloc[1, 1:])
+		dG_Om = list(df[df['series'] == 'dG_Om'].iloc[1, 1:])
+		G_total = []
+		for i in range(len(G)):
+			if len(G_total) == 0:
+				G_total.append(G[i] + dG[i] + dG_Om[i])
+			else:
+				G_total.append(G_total[-1] + dG[i] + dG_Om[i])
+		ax2.plot(dates[300:], [G / 1000000 for G in G_total[300:]], label=label)
+	ax1.set_title('Pessimistic Scenario')
+	ax2.set_title('Optimistic Scenario')
+	ax1.set_ylabel('Cumulative Cases(Million)')
+	ax2.set_ylabel('Cumulative Cases(Million)')
+	# ax1.legend()
+	ax2.legend(loc='lower left', bbox_to_anchor=(1, 0))
+	fig.autofmt_xdate()
+	fig.savefig(f'{path}/scenarios.png', bbox_inches="tight")
+	# plt.show()
+	return
+
+
 def main():
 	# plot_forecast()
-	plot_forecast_V2()
+	# plot_forecast_V2()
 	# make_gif()
 	# make_mp4()
 	# forecast_accuracy()
+	# scenario_comparison()
+	scenario_comparison2()
 	return
 
 
