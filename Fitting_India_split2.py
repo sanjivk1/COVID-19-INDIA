@@ -96,7 +96,7 @@ size_ext = 150
 fig_row = 5
 fig_col = 3
 
-VAC_EFF_OM = 0.5  # Two values to be used 0.5 and 0.75
+VAC_EFF_OM = 0.75  # Two values to be used 0.5 and 0.75
 ANTIBODY_RATIO = 0.40
 HIDING_DELAY = 360  # Set it to 360 to remove lockdown
 # HIDING_DELAY = 23  # Set it to 360 to remove lockdown
@@ -1668,7 +1668,7 @@ def extend_release_allV2(sim_enddate, sim_folder, ext_days, h3, Hiding_init3_ran
 	ax = fig_India.add_subplot(132)
 	ax2 = fig_India.add_subplot(133)
 	ax3 = fig_India.add_subplot(131)
-	ax.set_title('Daily current variant Cases (Thousand)')
+	ax.set_title('Daily Delta Cases (Thousand)')
 	ax2.set_title('Daily Total Cases (Thousand)')
 	ax3.set_title('Daily Omicron Cases (Thousand)')
 
