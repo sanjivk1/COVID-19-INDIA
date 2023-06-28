@@ -258,7 +258,7 @@ def read_oxford_data(confirmed, days):
 		if first_legend:
 			first_legend = False
 			ax2.fill_between(policy.index, policy, edgecolor='orange', color='orange', alpha=alphas[i % 2],
-			                 label='Forecast Peak(+30 days)')
+			                 label='AVG Forecast Peak(+30 days)')
 		else:
 			ax2.fill_between(policy.index, policy, edgecolor='orange', color='orange', alpha=alphas[i % 2])
 	# plt.ticklabel_format(style='plain', axis='y')
