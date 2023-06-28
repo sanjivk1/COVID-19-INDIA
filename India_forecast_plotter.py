@@ -540,7 +540,19 @@ def scenario_comparison():
 	return
 
 
+def make_confirmed():
+	df_confirmed = pd.read_csv('india/indian_cases_confirmed_cases.csv')
+	confirmed = []
+	cols = df_confirmed.columns[1:]
+	for d in cols:
+		confirmed.append(sum(df_confirmed[d]) / 1000000)
+	cols = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in cols]
+	df = pd.DataFrame([confirmed], columns=cols)
+	return df
+
+
 def scenario_comparison2():
+	confirmed_df = make_confirmed()
 	path = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10'
 	csv_files = [
 		'india30_0_0.5.csv',
@@ -559,28 +571,34 @@ def scenario_comparison2():
 	ax2 = fig.add_subplot(122)
 	for csv_file, label in zip(csv_files, labels):
 		df = pd.read_csv(f'{path}/{csv_file}')
-		G = list(df[df['series'] == 'G'].iloc[0, 1:])
-		dG = list(df[df['series'] == 'dG'].iloc[0, 1:])
-		dG_Om = list(df[df['series'] == 'dG_Om'].iloc[0, 1:])
+		G = list(df[df['series'] == 'G'].iloc[0, 300:df.columns.get_loc('2022-02-28')])
+		dG = list(df[df['series'] == 'dG'].iloc[0, 300:df.columns.get_loc('2022-02-28')])
+		dG_Om = list(df[df['series'] == 'dG_Om'].iloc[0, 300:df.columns.get_loc('2022-02-28')])
 		G_total = []
-		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns[1:])]
+		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns[300:df.columns.get_loc('2022-02-28')])]
 		for i in range(len(G)):
 			if len(G_total) == 0:
 				G_total.append(G[i] + dG[i] + dG_Om[i])
 			else:
 				G_total.append(G_total[-1] + dG[i] + dG_Om[i])
-		ax1.plot(dates[300:], [G / 1000000 for G in G_total[300:]], label=label)
+		ax1.plot(dates, [G / 1000000 for G in G_total], label=label)
 
-		G = list(df[df['series'] == 'G'].iloc[1, 1:])
-		dG = list(df[df['series'] == 'dG'].iloc[1, 1:])
-		dG_Om = list(df[df['series'] == 'dG_Om'].iloc[1, 1:])
+		G = list(df[df['series'] == 'G'].iloc[1, 300:df.columns.get_loc('2022-02-28')])
+		dG = list(df[df['series'] == 'dG'].iloc[1, 300:df.columns.get_loc('2022-02-28')])
+		dG_Om = list(df[df['series'] == 'dG_Om'].iloc[1, 300:df.columns.get_loc('2022-02-28')])
 		G_total = []
 		for i in range(len(G)):
 			if len(G_total) == 0:
 				G_total.append(G[i] + dG[i] + dG_Om[i])
 			else:
 				G_total.append(G_total[-1] + dG[i] + dG_Om[i])
-		ax2.plot(dates[300:], [G / 1000000 for G in G_total[300:]], label=label)
+		ax2.plot(dates, [G / 1000000 for G in G_total], label=label)
+	confirmed_df = confirmed_df.iloc[:, confirmed_df.columns.get_loc(dates[0]):
+				   confirmed_df.columns.get_loc(datetime.datetime.strptime('2022-01-31', '%Y-%m-%d'))]
+	ax1.scatter(confirmed_df.columns, confirmed_df, s=1, color='grey', label='Reported Cases')
+	ax2.scatter(confirmed_df.columns, confirmed_df, s=1, color='grey', label='Reported Cases')
+	# ax1.set_xlim(dates[300], dates[-1])
+	# ax2.set_xlim(dates[300], dates[-1])
 	ax1.set_title('Pessimistic Scenario')
 	ax2.set_title('Optimistic Scenario')
 	ax1.set_ylabel('Cumulative Cases(Million)')
