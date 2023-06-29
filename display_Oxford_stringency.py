@@ -3,6 +3,7 @@ import matplotlib
 import matplotlib.pyplot as plt
 import datetime as datetime
 import numpy as np
+from statsmodels.tsa.stattools import grangercausalitytests
 
 oxford_file_path1 = 'Oxford_data/OxCGRT_IND_differentiated_withnotes_2021.csv'
 oxford_file_path2 = 'Oxford_data/OxCGRT_IND_differentiated_withnotes_2022.csv'
@@ -70,46 +71,46 @@ states["Telangana"] = "TG"
 states["India"] = "India"
 
 statesI = ['kl', 'dl', 'tg', 'rj', 'hr', 'jk', 'ka', 'la', 'mh', 'pb', 'tn', 'up', 'ap', 'ut', 'or', 'wb', 'py', 'ch',
-           'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd',
-           'ld']
+		   'ct', 'gj', 'hp', 'mp', 'br', 'mn', 'mz', 'ga', 'an', 'as', 'jh', 'ar', 'tr', 'nl', 'ml', 'sk', 'dn_dd',
+		   'ld']
 
 state_dict = {'up': 'Uttar Pradesh',
-              'mh': 'Maharastra',
-              'br': 'Bihar',
-              'wb': 'West Bengal',
-              'mp': 'Madhya Pradesh',
-              'tn': 'Tamil Nadu',
-              'rj': 'Rajesthan',
-              'ka': 'Karnataka',
-              'gj': 'Gujarat',
-              'ap': 'Andhra Pradesh',
-              'or': 'Odisha',
-              'tg': 'Telangana',
-              'kl': 'Kerala',
-              'jh': 'Jharkhand',
-              'as': 'Assam',
-              'pb': 'Punjab',
-              'ct': 'Chhattisgarh',
-              'hr': 'Haryana',
-              'dl': 'Delhi',
-              'jk': 'Jammu and Kashmir',
-              'ut': 'Uttarakhand',
-              'hp': 'Himachal Pradesh',
-              'tr': 'Tripura',
-              'ml': 'Meghalaya',
-              'mn': 'Manipur',
-              'nl': 'Nagaland',
-              'ga': 'Goa',
-              'ar': 'Arunachal Pradesh',
-              'py': 'Puducherry',
-              'mz': 'Mizoram',
-              'ch': 'Chandigarh',
-              'sk': 'Sikkim',
-              'dn_dd': 'Daman and Diu',
-              'an': 'Andaman and Nicobar',
-              'ld': 'Ladakh',
-              'la': 'Lakshdweep'
-              }
+			  'mh': 'Maharastra',
+			  'br': 'Bihar',
+			  'wb': 'West Bengal',
+			  'mp': 'Madhya Pradesh',
+			  'tn': 'Tamil Nadu',
+			  'rj': 'Rajesthan',
+			  'ka': 'Karnataka',
+			  'gj': 'Gujarat',
+			  'ap': 'Andhra Pradesh',
+			  'or': 'Odisha',
+			  'tg': 'Telangana',
+			  'kl': 'Kerala',
+			  'jh': 'Jharkhand',
+			  'as': 'Assam',
+			  'pb': 'Punjab',
+			  'ct': 'Chhattisgarh',
+			  'hr': 'Haryana',
+			  'dl': 'Delhi',
+			  'jk': 'Jammu and Kashmir',
+			  'ut': 'Uttarakhand',
+			  'hp': 'Himachal Pradesh',
+			  'tr': 'Tripura',
+			  'ml': 'Meghalaya',
+			  'mn': 'Manipur',
+			  'nl': 'Nagaland',
+			  'ga': 'Goa',
+			  'ar': 'Arunachal Pradesh',
+			  'py': 'Puducherry',
+			  'mz': 'Mizoram',
+			  'ch': 'Chandigarh',
+			  'sk': 'Sikkim',
+			  'dn_dd': 'Daman and Diu',
+			  'an': 'Andaman and Nicobar',
+			  'ld': 'Ladakh',
+			  'la': 'Lakshdweep'
+			  }
 
 
 def read_india_cases(start_date, end_date):
@@ -258,7 +259,7 @@ def read_oxford_data(confirmed, days):
 		if first_legend:
 			first_legend = False
 			ax2.fill_between(policy.index, policy, edgecolor='orange', color='orange', alpha=alphas[i % 2],
-			                 label='AVG Forecast Peak(+30 days)')
+							 label='AVG Forecast Peak(+30 days)')
 		else:
 			ax2.fill_between(policy.index, policy, edgecolor='orange', color='orange', alpha=alphas[i % 2])
 	# plt.ticklabel_format(style='plain', axis='y')
@@ -273,6 +274,28 @@ def read_oxford_data(confirmed, days):
 
 	# plt.show()
 	fig.savefig('plot/stringency.png', bbox_inches='tight')
+	granger(Xdates, Y, Y1, policyRec)
+	return
+
+
+def granger(Xdates, Y, Y1, policyRec):
+	policies = pd.Series()
+	for policy in policyRec[1:]:
+		policies = pd.concat([policies, policy])
+	Y.index = Xdates
+	Y1.index = Xdates
+	Y = Y[Y.index >= policies.index[0]]
+	Y1 = Y1[Y1.index >= policies.index[0]]
+	Y.name = 'Y'
+	Y1.name = 'Y1'
+	policies.name = 'peak'
+	df = pd.merge(Y, policies, right_index=True, left_index=True)
+	print('Unvaccinated:')
+	grangercausalitytests(df, maxlag=30)
+
+	df = pd.merge(Y1, policies, right_index=True, left_index=True)
+	print('Vaccinated:')
+	grangercausalitytests(df, maxlag=30)
 	return
 
 
