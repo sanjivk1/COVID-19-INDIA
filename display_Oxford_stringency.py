@@ -290,11 +290,15 @@ def granger(Xdates, Y, Y1, policyRec):
 	Y1.name = 'Y1'
 	policies.name = 'peak'
 	df = pd.merge(Y, policies, right_index=True, left_index=True)
+	print('******************************')
 	print('Unvaccinated:')
+	print('******************************')
 	grangercausalitytests(df, maxlag=30)
 
 	df = pd.merge(Y1, policies, right_index=True, left_index=True)
+	print('******************************')
 	print('Vaccinated:')
+	print('******************************')
 	grangercausalitytests(df, maxlag=30)
 	return
 
