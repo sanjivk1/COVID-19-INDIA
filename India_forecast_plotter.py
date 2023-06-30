@@ -121,8 +121,8 @@ def plot_forecast():
 		ax2.set_xlim(x2_low, x2_high)
 		ax2.set_ylim(y2_low / 1000, y2_high / 1000)
 		fig.autofmt_xdate()
-		fig.savefig(f'india/comparison/{index}.png')
-		# plt.show()
+		# fig.savefig(f'india/comparison/{index}.png')
+		plt.show()
 		plt.close(fig)
 	return
 
@@ -474,77 +474,6 @@ def make_mp4():
 	return
 
 
-def scenario_comparison():
-	path = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10'
-	csv_files = [
-		'india30_0_0.5.csv',
-		'india30_0_0.75.csv',
-		'india60_0_0.5.csv',
-		'india60_0_0.75.csv'
-	]
-	labels = [
-		'fast;eff:50',
-		'fast;eff:75',
-		'moderate;eff:50',
-		'moderate;eff:75',
-	]
-	csv_files_fast = [
-		'india30_0_0.5.csv',
-		'india30_0_0.75.csv'
-	]
-	csv_files_moderate = [
-		'india60_0_0.5.csv',
-		'india60_0_0.75.csv'
-	]
-	colors = ['blue', 'green']
-	fig = plt.figure(figsize=(12, 4.5))
-	ax1 = fig.add_subplot(121)
-	ax2 = fig.add_subplot(122)
-
-	for csv_file, label in zip(csv_files, labels):
-		df = pd.read_csv(f'{path}/{csv_file}')
-		df = df[df['series'] == 'dG'].iloc[:, 1:]
-		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns)]
-		dG0 = list(df.iloc[0])
-		dG1 = list(df.iloc[1])
-		ax1.plot(dates, dG0, label=label)
-	ax1.legend()
-
-	for csv_file, label in zip(csv_files, labels):
-		df = pd.read_csv(f'{path}/{csv_file}')
-		df = df[df['series'] == 'dG'].iloc[:, 1:]
-		dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns)]
-		dG0 = list(df.iloc[0])
-		dG1 = list(df.iloc[1])
-		ax2.plot(dates, dG1, label=label)
-	ax2.legend()
-
-	# for csv_file, color in zip(csv_files_fast, colors):
-	# 	df = pd.read_csv(f'{path}/{csv_file}')
-	# 	df = df[df['series'] == 'dG'].iloc[:, 1:]
-	# 	dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns)]
-	# 	dG0 = list(df.iloc[0])
-	# 	dG1 = list(df.iloc[1])
-	# 	ax1.plot(dates, dG0, color=color)
-	# 	ax1.plot(dates, dG1, color=color)
-	# 	ax1.fill_between(dates, dG0, dG1, where=[dG0[i] > dG1[i] for i in range(len(dG0))], alpha=0.3, color=color)
-	#
-	# for csv_file, color in zip(csv_files_moderate, colors):
-	# 	df = pd.read_csv(f'{path}/{csv_file}')
-	# 	df = df[df['series'] == 'dG'].iloc[:, 1:]
-	# 	dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in list(df.columns)]
-	# 	dG0 = list(df.iloc[0])
-	# 	dG1 = list(df.iloc[1])
-	# 	ax2.plot(dates, dG0, color=color)
-	# 	ax2.plot(dates, dG1, color=color)
-	# 	ax2.fill_between(dates, dG0, dG1, where=[dG0[i] > dG1[i] for i in range(len(dG0))], alpha=0.3, color=color)
-
-	fig.autofmt_xdate()
-	plt.show()
-	# print(df.columns)
-	return
-
-
 def make_confirmed():
 	df_confirmed = pd.read_csv('india/indian_cases_confirmed_cases.csv')
 	confirmed = []
@@ -556,7 +485,7 @@ def make_confirmed():
 	return df
 
 
-def scenario_comparison2():
+def scenario_comparison():
 	confirmed_df = make_confirmed()
 	path = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10'
 	csv_files = [
@@ -623,7 +552,6 @@ def main():
 	# make_mp4()
 	# forecast_accuracy()
 	# scenario_comparison()
-	# scenario_comparison2()
 	return
 
 
