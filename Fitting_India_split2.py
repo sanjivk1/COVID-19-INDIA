@@ -87,19 +87,13 @@ daily_vspeed4 = 0.004
 v_period1 = 14
 v_eff1 = 0.65
 
-# time for the vaccine to fully take effect, and its efficacy
+# time for the vaccine to fully take effect, and its efficacy. this includes the wait between the 2 shots.
 v_period2 = 7 * 12
 v_eff2 = 0.8
 
 # time for the vaccine to wear off, and its efficacy
 v_period3 = 120
 v_eff3 = 0.4
-
-# number of days to forecast
-size_ext = 150
-
-fig_row = 5
-fig_col = 3
 
 # vaccine efficacy on Omicro
 VAC_EFF_OM = 0.75  # Two values to be used 0.5 and 0.75
@@ -153,6 +147,12 @@ state_dict = {'up': 'Uttar Pradesh',
 			  'la': 'Lakshdweep',
 			  'India': 'India'
 			  }
+
+# number of days to forecast
+size_ext = 150
+
+fig_row = 5
+fig_col = 3
 
 # not used in the paper
 num_para = 14
@@ -1556,6 +1556,8 @@ def fit_all_split(end_date):
 	Confirmed cases, confirmed deaths, population of each state are store in csv files under folder india
 	The reported numbers are up to 2022-02-28. If you want to add the latest data to the csv file, please make sure the
 	dates in the first row are complete and consecutive and follow the format "YYYY-mm-dd"
+
+	More parameters are defined as global variables at the beginning of the code
 
 	The fitting results will be saved in separate folders for each state under the path specified by "path"
 	"""
