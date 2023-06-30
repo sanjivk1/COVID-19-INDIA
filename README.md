@@ -5,7 +5,7 @@ This is a python package to fit and forecast the COVID-19 infection dynamics.
 ## Fitting
 
 Fitting is done by the python package scipy.optimize with randomized initial parameters and their ranges with
-multi-processing.
+multiprocessing.
 
 ## Forecast
 

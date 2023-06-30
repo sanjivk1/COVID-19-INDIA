@@ -244,11 +244,19 @@ def read_oxford_data(confirmed, days):
 	ax.plot(Xdates, Y1, color=colorS2, label='Vaccinated(India)')
 	ax.set_ylim(0, 100)
 	ax2 = ax.twinx()
-	ax2.plot(Xdates, dconfirmed7A, color='red', label='Daily Cases(7-day AVG)')
+
+	first_legend = True
 	for i in range(1, len(dconfirmed7A) - 1):
 		if dconfirmed7A[i - 1] < 50000 <= dconfirmed7A[i] <= dconfirmed7A[i + 1]:
-			ax2.axvline(Xdates[i], color='red', alpha=1, linestyle=':')
+			if first_legend:
+				first_legend = False
+				ax2.axvline(Xdates[i], color='red', alpha=1, linestyle=':', label='Rising 50K Cases(7-day AVG)')
+			else:
+				ax2.axvline(Xdates[i], color='red', alpha=1, linestyle=':')
 			print(Xdates[i].strftime('%Y-%m-%d'), 'stringency:', Y.iloc[i])
+
+	ax2.plot(Xdates, dconfirmed7A, color='red', label='Daily Cases(7-day AVG)')
+
 	policyRec = create_Rec_display()
 	# ax2.bar(Xdates, policyRec, color ='orange', alpha =0.5 )
 	alphas = [0.6, 0.3]

@@ -315,6 +315,11 @@ def plot_forecast_V2():
 		fig.savefig(figure_name, bbox_inches="tight")
 		# plt.show()
 		plt.close(fig)
+
+		# print the peak daily numbers
+		print(figure_name)
+		print(max(dG_high[dates.index(datetime.datetime.strptime(end_date, '%Y-%m-%d')):]))
+		print(max(dG_low[dates.index(datetime.datetime.strptime(end_date, '%Y-%m-%d')):]))
 	return
 
 
@@ -613,12 +618,12 @@ def scenario_comparison2():
 
 def main():
 	# plot_forecast()
-	# plot_forecast_V2()
+	plot_forecast_V2()
 	# make_gif()
 	# make_mp4()
 	# forecast_accuracy()
 	# scenario_comparison()
-	scenario_comparison2()
+	# scenario_comparison2()
 	return
 
 
