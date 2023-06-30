@@ -151,19 +151,19 @@ def create_Rec_display():
 	ret_series.append(seriesR)
 
 	index = pd.date_range('2021-08-20', '2021-09-12')
-	seriesR = pd.Series(213000, index)
+	seriesR = pd.Series(223000, index)
 	ret_series.append(seriesR)
 
 	index = pd.date_range('2021-09-13', '2021-10-12')
-	seriesR = pd.Series(115000, index)
+	seriesR = pd.Series(117000, index)
 	ret_series.append(seriesR)
 
 	index = pd.date_range('2021-10-13', '2021-11-16')
-	seriesR = pd.Series(113000, index)
+	seriesR = pd.Series(131000, index)
 	ret_series.append(seriesR)
 
 	index = pd.date_range('2021-11-17', '2021-12-10')
-	seriesR = pd.Series(110000, index)
+	seriesR = pd.Series(150000, index)
 	ret_series.append(seriesR)
 
 	index = pd.date_range('2021-12-11', '2022-01-08')
@@ -171,7 +171,7 @@ def create_Rec_display():
 	ret_series.append(seriesR)
 
 	index = pd.date_range('2022-01-09', '2022-04-01')
-	seriesR = pd.Series(800000, index)
+	seriesR = pd.Series(890000, index)
 	ret_series.append(seriesR)
 
 	return ret_series
