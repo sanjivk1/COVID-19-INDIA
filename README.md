@@ -1,9 +1,10 @@
 # Fitting India
 
-This is a python package to fit and forecast the COVID-19 infection dynamics based on the paper.
-It is a multi-threaded program where the number of threads can be specified.
-We recommend running it using multi-core machine. The model fitting currently available was done using
-a 96 core machine.
+This is a python package to fit and forecast the COVID-19 infection dynamics based on the paper [Early guidance for
+Sars-Cov-2 health policies in India: Social Distancing amidst Vaccination and Virus Variants*](https://www.medrxiv.org/content/10.1101/2022.02.02.22270353v2).
+It is a multiprocessing program where the number of processes can be specified.
+We recommend running it using multi-core machine.
+The model fitting currently available was done using a 96 core machine.
 
 ## Fitting
 
@@ -19,9 +20,15 @@ The forecast uses the best parameters acquired by the fitting, with assumptions 
 Run fit_all_split() in main() of Fitting_India_split.py to fit the model for every state in India.
 It is very computation heavy and takes a very long time to finish.
 
-Please first read the comments in the code first.
+The current data contain confirmed numbers up to 2022-02-28.
+If you want to run the fitting with updated data, you need to update 'india/indian_cases_confirmed_cases.csv' and '
+india/indian_cases_confirmed_deaths.csv' with complete and consecutive case numbers for each state in India, and make
+sure the dates in the first row follows the format "YYYY-mm-dd".
 
-Run compareVacRatesExtended() in main() of Fitting_India_split.py to get the forecast based on the model fitting for every state
+Please read the comments in the code to learn how to change the ending date of the fitting.
+
+Run compareVacRatesExtended() in main() of Fitting_India_split.py to get the forecast based on the model fitting for
+every state
 in India.
 
 More details on different parameters can be found in the code.

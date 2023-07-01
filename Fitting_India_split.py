@@ -55,12 +55,18 @@ k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
 
-# important dates
+# starting date of the data used for fitting
 start_date = '2021-02-01'
+
+# government announced reopen dates
 reopen_date1 = '2021-03-15'
 reopen_date2 = '2021-06-10'
-reopen_date3 = '2021-12-16'
+
+# ending date of the fitting
 fitting_enddate = '2021-12-15'
+
+# the new reopening date in the forecast. this should not be earlier than the fitting ending date
+reopen_date3 = '2021-12-16'
 
 # starting date of the Omicron variant
 Om_start_date = '2021-12-15'
@@ -1538,9 +1544,9 @@ def fit_all_split(end_date):
 	reopen_date2: Date of the 2nd reopening
 	States are stored by abbreviation in the list "states"
 
-	Confirmed cases, confirmed deaths, population of each state are store in csv files under folder india
+	Confirmed cases, confirmed deaths, population of each state are store in csv files under folder "/india/"
 	The reported numbers are up to 2022-02-28. If you want to add the latest data to the csv file, please make sure the
-	dates in the first row are complete and consecutive and follow the format "YYYY-mm-dd"
+	numbers are complete and consecutive and the dates in the first row follow the format "YYYY-mm-dd"
 
 	More parameters are defined as global variables at the beginning of the code. Be aware that the fitting will spawn
 	multiple processes for each state at the same time
