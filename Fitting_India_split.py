@@ -1542,8 +1542,8 @@ def fit_all_split(end_date):
 	The reported numbers are up to 2022-02-28. If you want to add the latest data to the csv file, please make sure the
 	dates in the first row are complete and consecutive and follow the format "YYYY-mm-dd"
 
-	More parameters are defined as global variables at the beginning of the code. Be aware that it will spawn multiple
-	processes for each state at the same time
+	More parameters are defined as global variables at the beginning of the code. Be aware that the fitting will spawn
+	multiple processes for each state at the same time
 
 	The fitting results will be saved in separate folders for each state under the path specified by "path"
 	"""
