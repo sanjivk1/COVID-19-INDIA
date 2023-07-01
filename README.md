@@ -26,9 +26,9 @@ india/indian_cases_confirmed_deaths.csv' with complete and consecutive case numb
 sure the dates in the first row follows the format "YYYY-mm-dd".
 
 Please read the comments in the code to learn how to change the ending date of the fitting.
+The current fitting ending date is set to be 2021-12-15.
 
 Run compareVacRatesExtended() in main() of Fitting_India_split.py to get the forecast based on the model fitting for
-every state
-in India.
+every state in India.
 
 More details on different parameters can be found in the code.
