@@ -13,9 +13,12 @@ The forecast uses the best parameters acquired by the fitting, with assumptions 
 
 ## How to use
 
-Run fit_all_split() in Fitting_India_split2.py to fit the model for every state in India.
+Run fit_all_split() in main() of Fitting_India_split.py to fit the model for every state in India.
+It is very computation heavy and takes a very long time to finish.
+We do not recommend running it on laptop or devices with weak processing power.
+Please first read the comments in the code first.
 
-Run compareVacRatesExtended() in Fitting_India_split2.py to get the forecast based on the model fitting for every state
+Run compareVacRatesExtended() in main() of Fitting_India_split.py to get the forecast based on the model fitting for every state
 in India.
 
-More details can be found in the code.
+More details on different parameters can be found in the code.
