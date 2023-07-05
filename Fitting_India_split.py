@@ -2978,7 +2978,7 @@ def box_all():
 	# boxplot without outliers and with scatters
 	fig = plt.figure()
 	ax = fig.add_subplot(121)
-	ax.set_title('RMSE per Capita')
+	ax.set_title('RMSE')
 	bp = ax.boxplot(RMSEs, patch_artist=True, showfliers=False)
 	# ax.scatter(np.random.normal(1, 0.03, len(RMSEs)), RMSEs, alpha=0.6)
 	ax.set_xticklabels([''])
@@ -3013,7 +3013,7 @@ def box_all():
 	#  boxplot with outliers
 	fig = plt.figure()
 	ax = fig.add_subplot(121)
-	ax.set_title('RMSE per Capita')
+	ax.set_title('RMSE')
 	bp = ax.boxplot(RMSEs, patch_artist=True, showfliers=True)
 	# ax.scatter(np.random.normal(1, 0.03, len(RMSEs)), RMSEs, alpha=0.6)
 	ax.set_xticklabels([''])
@@ -3126,13 +3126,13 @@ def dl_plotter():
 def main():
 	# fit_all_split(fitting_enddate)
 
-	compareVacRatesExtended()
+	# compareVacRatesExtended()
 
 	# the following are routines related to plotting
 	# grid_all(fitting_enddate)
 	# dl_plotter()
 	# RMSE_all()
-	# box_all()
+	box_all()
 	# heatmap_all()
 	# heatmap_all2()
 	# comparisonTable(fitting_enddate, reopen_date3)
