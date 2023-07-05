@@ -101,8 +101,11 @@ v_eff2 = 0.8
 v_period3 = 120
 v_eff3 = 0.4
 
+# Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown
+HIDING_FRACTION = 0
+
 # vaccine efficacy on Omicron
-VAC_EFF_OM = 0.75  # Two values to be used 0.5 and 0.75
+VAC_EFF_OM = 0.5  # Two values to be used 0.5 and 0.75
 
 # reported antibody ratio at the end of the initial phase
 ANTIBODY_RATIO = 0.40
@@ -164,7 +167,6 @@ fig_col = 3
 num_para = 14
 start_dev = 0
 HIDING_DELAY = 360  # Set it to 360 to remove lockdown. Not used in the paper
-HIDING_FRACTION = 0  # Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown. Not used in the paper
 
 
 def simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1,
@@ -2496,8 +2498,8 @@ def compareVacRatesExtended():
 	# forecast
 	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 30, Hiding_init3_range, reopen_date3, HIDING_DELAY,
 						 HIDING_FRACTION)
-	extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 60, Hiding_init3_range, reopen_date3, HIDING_DELAY,
-						 HIDING_FRACTION)
+	# extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 60, Hiding_init3_range, reopen_date3, HIDING_DELAY,
+	# 					 HIDING_FRACTION)
 
 	# extend_release_allV2(sim_date, sim_folder, size_ext, 1 / 45, Hiding_init3_range, reopen_date3, HIDING_DELAY,
 	#                      HIDING_FRACTION)
@@ -3122,7 +3124,7 @@ def dl_plotter():
 
 
 def main():
-	fit_all_split(fitting_enddate)
+	# fit_all_split(fitting_enddate)
 
 	compareVacRatesExtended()
 
