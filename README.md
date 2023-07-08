@@ -27,6 +27,14 @@ sure the dates in the first row follows the format "YYYY-mm-dd".
 
 Please read the comments in the code to learn how to change the ending date of the fitting.
 The current fitting ending date is set to be 2021-12-15.
+# ending date of the fitting
+fitting_enddate = '2021-12-15'
+
+# the new reopening date in the forecast. this should not be earlier than the fitting ending date
+reopen_date3 = '2021-12-16'
+
+# starting date of the Omicron variant or any other variant.
+Om_start_date = '2021-12-15'
 
 Run compareVacRatesExtended() in main() of Fitting_India_split.py to get the forecast based on the model fitting for
 every state in India.

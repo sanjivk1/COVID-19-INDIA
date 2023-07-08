@@ -107,10 +107,14 @@ HIDING_FRACTION = 0
 # vaccine efficacy on Omicron
 VAC_EFF_OM = 0.5  # Two values to be used 0.5 and 0.75
 
-# reported antibody ratio at the end of the initial phase
+# average of the reported antibody ratio during the initial phase (ICMR survey reported 22% (urban areas-January) in first wave
+# and 69% in July 2021 (second phase). Interpolated and averaged over fitting period in June (Feb-June: range of 20-60%).
+# Confirmed in following article: Nuzrath Jahan, Adarsha Brahma, Muthusamy Santhosh Kumar, Bhavani Shankara Bagepally, Manickam Ponnaiah, Tarun Bhatnagar, Manoj V Murhekar,
+# Seroprevalence of IgG antibodies against SARS-CoV-2 in India, March 2020 to August 2021: a systematic review and meta-analysis,
+# International Journal of Infectious Diseases, Volume 116, 2022, Pages 59-67, ISSN 1201-9712, https://doi.org/10.1016/j.ijid.2021.12.353.
 ANTIBODY_RATIO = 0.40
 
-# Multiplier on beta for Omicron variant
+# Multiplier on beta for Omicron variant-obtained from fitting the two different variants in South Africa
 beta_om_fac = 1.7
 
 # state list in abbreviations
