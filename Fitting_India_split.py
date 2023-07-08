@@ -3124,7 +3124,7 @@ def dl_plotter():
 
 
 def main():
-	# fit_all_split(fitting_enddate)
+	fit_all_split(fitting_enddate)
 
 	# compareVacRatesExtended()
 
@@ -3132,7 +3132,7 @@ def main():
 	# grid_all(fitting_enddate)
 	# dl_plotter()
 	# RMSE_all()
-	box_all()
+	# box_all()
 	# heatmap_all()
 	# heatmap_all2()
 	# comparisonTable(fitting_enddate, reopen_date3)
