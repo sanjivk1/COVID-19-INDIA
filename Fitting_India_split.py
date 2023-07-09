@@ -3132,10 +3132,11 @@ def main():
 
 	# compareVacRatesExtended()
 
+	# RMSE_all()
+
 	# the following are routines related to plotting
 	# grid_all(fitting_enddate)
 	# dl_plotter()
-	# RMSE_all()
 	# box_all()
 	# heatmap_all()
 	# heatmap_all2()
