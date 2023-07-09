@@ -36,6 +36,8 @@ reopen_date3 = '2021-12-16'
 ### Starting date of the Omicron variant or any other variant.
 Om_start_date = '2021-12-15'
 
+
+## How to get forecast Projects after fitting
 Run compareVacRatesExtended() in main() of Fitting_India_split.py to get the forecast based on the model fitting for
 every state in India.
 
