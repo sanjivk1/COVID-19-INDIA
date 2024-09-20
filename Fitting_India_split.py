@@ -26,7 +26,8 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 
 # number of processes in multiprocessing
-num_threads = 10
+num_threads = 2
+num_worker = 10
 
 # initial number of infection to start the simulation
 I_0 = 5
@@ -34,12 +35,12 @@ I_0 = 5
 Om_Intital = 50
 
 # ranges of each parameter for the optimizer
-beta_range = (1, 50)
-gammaE_range = (0.2, 0.3)
+beta_range = (1, 25) #--changes from 50 to 25
+gammaE_range = (0.2, 0.4)
 alpha_range = (0.1, 0.9)
-gamma_range = (0.04, 0.2)
-gamma2_range = (0.04, 0.2)
-gamma3_range = (0.04, 0.2)
+gamma_range = (0.07, 0.2)
+gamma2_range = (0.07, 0.2)
+gamma3_range = (0.07, 0.2)
 a1_range = (0.01, 0.5)
 a2_range = (0.001, 0.2)
 a3_range = (0.01, 0.2)
@@ -1230,7 +1231,7 @@ def MT_fitting_init(state, confirmed, death, n_0, vaccine_speeds, reopen_day1_go
 	print('MT fitting init', state)
 	para_best = []
 	min_loss = 10000
-	with concurrent.futures.ProcessPoolExecutor() as executor:
+	with concurrent.futures.ProcessPoolExecutor(num_worker) as executor:
 
 		# each process starts an optimization with randomized initial values of all parameters
 		results = [executor.submit(fit_init, state, i, confirmed, death, vaccine_speeds, reopen_day1_gov, n_0) for i in
@@ -1262,7 +1263,7 @@ def MT_fitting_reopen(state, confirmed, death, n_0, vaccine_speeds, reopen_day_g
 	print('MT fitting reopen', state)
 	para_best = []
 	min_loss = 10000
-	with concurrent.futures.ProcessPoolExecutor() as executor:
+	with concurrent.futures.ProcessPoolExecutor(num_worker) as executor:
 
 		# each process starts an optimization with randomized initial values of all parameters
 		results = [
@@ -1566,7 +1567,7 @@ def fit_all_split(end_date):
 	matplotlib.use('Agg')
 
 	# multiprocessing for each state's fitting
-	with concurrent.futures.ProcessPoolExecutor() as executor:
+	with concurrent.futures.ProcessPoolExecutor(num_worker) as executor:
 		[executor.submit(fit_state_split, state, 'india/indian_cases_confirmed_cases.csv',
 						 'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv', end_date, path) for
 		 state in states]
