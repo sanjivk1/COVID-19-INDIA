@@ -825,22 +825,22 @@ def bound_range(point):
 	I_initial = point[11]
 	h1 = point[12]
 	Hiding_init1 = point[13]
-	beta = sol[0]
-	gamma = sol[1]
-	gamma2 = sol[2]
-	a1 = sol[3]
-	a2 = sol[4]
-	a3 = sol[5]
-	eta = sol[6]
-	h = sol[7]
-	Hiding_init = sol[8]
-	k = sol[9]
-	k2 = sol[10]
+	# beta = sol[0]
+	# gamma = sol[1]
+	# gamma2 = sol[2]
+	# a1 = sol[3]
+	# a2 = sol[4]
+	# a3 = sol[5]
+	# eta = sol[6]
+	# h = sol[7]
+	# Hiding_init = sol[8]
+	# k = sol[9]
+	# k2 = sol[10]
 	para_error = (para_bound_error(beta,beta_range) + para_bound_error(gammaE,gammaE_range) + para_bound_error(eta,eta_range)\
 				 +para_bound_error(gamma,gamma_range)+para_bound_error(gamma2,gamma2_range) + para_bound_error(gamma3,gamma3_range)\
-				  + para_bound_error(Hiding_init,Hiding_init_range))/7
+				  + para_bound_error(Hiding_init1,Hiding_init1_range))/7
 	hiding_error = 0
-	if ((Hiding_init +1)* eta >= 1 ):
+	if ((Hiding_init1 +1)* eta >= 1 ):
 		hiding_error = 10
 	return para_error+ hiding_error
 
