@@ -35,11 +35,18 @@ Om_Intital = 50
 
 # ranges of each parameter for the optimizer
 beta_range = (1, 25) #--changes from 50 to 25
-gammaE_range = (0.15, 0.55)
 alpha_range = (0.1, 0.9)
-gamma_range = (0.04, 0.2)
-gamma2_range = (0.04, 0.2)
-gamma3_range = (0.04, 0.2)
+
+# gammaE_range = (0.15, 0.55)
+# gamma_range = (0.04, 0.2)
+# gamma2_range = (0.04, 0.2)
+# gamma3_range = (0.04, 0.2)
+
+gammaE_range = (0.15, 0.4)
+gamma_range = (0.1, 0.4)
+gamma2_range = (0.1, 0.4)
+gamma3_range = (0.1, 0.4)
+
 a1_range = (0.01, 0.5)
 a2_range = (0.001, 0.2)
 a3_range = (0.01, 0.2)
