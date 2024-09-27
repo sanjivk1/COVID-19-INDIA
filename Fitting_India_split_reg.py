@@ -3181,7 +3181,7 @@ def dl_plotter():
 
 
 def main():
-	# fit_all_split(fitting_enddate)
+	fit_all_split(fitting_enddate)
 
 	# compareVacRatesExtended()
 
