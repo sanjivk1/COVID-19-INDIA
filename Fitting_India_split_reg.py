@@ -34,7 +34,7 @@ I_0 = 5
 Om_Intital = 50
 
 # ranges of each parameter for the optimizer
-beta_range = (1, 25)  # --changes from 50 to 25
+beta_range = (0.1, 25)  # --changes from 50 to 25
 alpha_range = (0.1, 0.9)
 
 # gammaE_range = (0.15, 0.55)
@@ -260,7 +260,7 @@ def simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamm
         dS0 = -beta_t * S0[-1] * (I0[-1] + I1[-1] + I2[-1] + I3[-1] + A0[-1] + A1[-1] + A2[-1] + A3[-1]) / n_0
         dE0 = (beta_t * S0[-1] * (I0[-1] + I1[-1] + I2[-1] + I3[-1] + A0[-1] + A1[-1] + A2[-1] + A3[-1]) / n_0 -
                gammaE * \
-              E0[-1])
+               E0[-1])
         dI0 = (1 - alpha) * gammaE * E0[-1] - (gamma + gamma2) * I0[-1]
         dA0 = alpha * gammaE * E0[-1] - gamma3 * A0[-1]
         dIH0 = gamma * I0[-1] - (a1 + a2) * IH0[-1]
@@ -272,7 +272,7 @@ def simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamm
         dS1 = -beta_t * S1[-1] * (I0[-1] + I1[-1] + I2[-1] + I3[-1] + A0[-1] + A1[-1] + A2[-1] + A3[-1]) / n_0
         dE1 = (beta_t * S1[-1] * (I0[-1] + I1[-1] + I2[-1] + I3[-1] + A0[-1] + A1[-1] + A2[-1] + A3[-1]) / n_0 -
                gammaE * \
-              E1[-1])
+               E1[-1])
         dI1 = (1 - alpha) * gammaE * E1[-1] - (gamma + gamma2) * I1[-1]
         dA1 = alpha * gammaE * E1[-1] - gamma3 * A1[-1]
         dIH1 = gamma * I1[-1] - (a1 + a2) * IH1[-1]
@@ -810,60 +810,82 @@ def simulate_vac_Omicron(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alp
                     betas]
 
 
+# def para_bound_error(paraI, para_range):
+#     w_error = 1
+#     para_span = para_range[1] - para_range[0]
+#     errorU = paraI - (0.85 * para_span + para_range[0])
+#     errorL = para_range[0] + 0.15 * para_span - paraI
+#     error = max(errorU, errorL)
+#     para_error = 0
+#     if error > 0:
+#         para_error = w_error * error / para_span
+#     return para_error
+
+
 def para_bound_error(paraI, para_range):
+    """
+    percentage error for both ends 15%
+    """
     w_error = 1
-    para_span = para_range[1] - para_range[0]
-    errorU = paraI - (0.85 * para_span + para_range[0])
-    errorL = para_range[0] + 0.15 * para_span - paraI
-    error = max(errorU, errorL)
-    para_error = 0
-    if (error > 0):
-        para_error = w_error * error / para_span
-    return para_error
+    range_lower = para_range[0]
+    range_upper = para_range[1]
+    para_span = range_upper - range_lower
+    para_error = abs(paraI - (range_upper + range_lower) / 2) - para_span * 0.35
+    return w_error * para_error / para_span if para_error > 0 else 0
+
+
+def para_bound_error_inv(paraI, para_range):
+    """
+    inverse percentage error for both ends 15%
+    """
+    w_error = 1
+    paraI = 1 / paraI
+    range_lower = 1 / para_range[1]
+    range_upper = 1 / para_range[0]
+    para_span = range_upper - range_lower
+    para_error = abs(paraI - (range_upper + range_lower) / 2) - para_span * 0.35
+    return w_error * para_error / para_span if para_error > 0 else 0
 
 
 def bound_range(point):
+    """
+    parameter regularization errors for initial fitting
+    """
     beta = point[0]
     gammaE = point[1]
-    alpha = point[2]
+    # alpha = point[2]
     gamma = point[3]
     gamma2 = point[4]
     gamma3 = point[5]
-    a1 = point[6]
-    a2 = point[7]
-    a3 = point[8]
+    # a1 = point[6]
+    # a2 = point[7]
+    # a3 = point[8]
     eta = point[9]
-    E_initial = point[10]
-    I_initial = point[11]
-    h1 = point[12]
+    # E_initial = point[10]
+    # I_initial = point[11]
+    # h1 = point[12]
     Hiding_init1 = point[13]
-    # beta = sol[0]
-    # gamma = sol[1]
-    # gamma2 = sol[2]
-    # a1 = sol[3]
-    # a2 = sol[4]
-    # a3 = sol[5]
-    # eta = sol[6]
-    # h = sol[7]
-    # Hiding_init = sol[8]
-    # k = sol[9]
-    # k2 = sol[10]
-    para_error = (para_bound_error(beta, beta_range) + para_bound_error(gammaE, gammaE_range) + para_bound_error(eta,
-                                                                                                                 eta_range) \
-                  + para_bound_error(gamma, gamma_range) + para_bound_error(gamma2, gamma2_range) + para_bound_error(
-                gamma3, gamma3_range) \
-                  + para_bound_error(Hiding_init1, Hiding_init1_range)) / 7
-    hiding_error = 0
-    if ((Hiding_init1 + 1) * eta >= 1):
-        hiding_error = 10
+    para_error = (
+                         para_bound_error(beta, beta_range)
+                         + para_bound_error_inv(gammaE, gammaE_range)
+                         + para_bound_error(eta, eta_range)
+                         + para_bound_error_inv(gamma, gamma_range)
+                         + para_bound_error_inv(gamma2, gamma2_range)
+                         + para_bound_error_inv(gamma3, gamma3_range)
+                         + para_bound_error(Hiding_init1, Hiding_init1_range)
+                 ) / 7
+    hiding_error = 10 if (Hiding_init1 + 1) * eta >= 1 else 0
     return para_error + hiding_error
 
-def bound_range2(point):
 
-   h2 = point[0]
-   Hiding_init2 = point[1]
-   para_error = (para_bound_error(h2,h2_range))
-   return para_error
+def bound_range2(point):
+    """
+    parameter regularization errors for reopen fitting
+    """
+    h2 = point[0]
+    # Hiding_init2 = point[1]
+    para_error = (para_bound_error_inv(h2, h2_range))
+    return para_error
 
 
 def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
@@ -973,114 +995,114 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
 
 
 def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reopen_day2_gov, para_init):
-   """
-   Loss function for the reopen fitting
-   """
-   # unpack the parameters
-   size = len(confirmed)
-   h2 = point[0]
-   Hiding_init2 = point[1]
-   [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-    reopen_day1, metric_antibody] = para_init
+    """
+    Loss function for the reopen fitting
+    """
+    # unpack the parameters
+    size = len(confirmed)
+    h2 = point[0]
+    Hiding_init2 = point[1]
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+     reopen_day1, metric_antibody] = para_init
 
-   # prepare the initial conditions
-   S = [n_0 * eta]
-   E = [n_0 * eta * E_initial]
-   I = [n_0 * eta * I_initial * (1 - alpha)]
-   A = [n_0 * eta * I_initial * alpha]
-   IH = [0]
-   IN = [I[-1] * gamma2]
-   D = [death[0]]
-   R = [0]
-   G = [confirmed[0]]
-   H = [n_0 * eta * (Hiding_init1 + Hiding_init2)]
+    # prepare the initial conditions
+    S = [n_0 * eta]
+    E = [n_0 * eta * E_initial]
+    I = [n_0 * eta * I_initial * (1 - alpha)]
+    A = [n_0 * eta * I_initial * alpha]
+    IH = [0]
+    IN = [I[-1] * gamma2]
+    D = [death[0]]
+    R = [0]
+    G = [confirmed[0]]
+    H = [n_0 * eta * (Hiding_init1 + Hiding_init2)]
 
-   # prepare the release speeds
-   releases = [0] * size
-   H1_left = n_0 * eta * Hiding_init1
-   r = h1 * H1_left
-   release_days1 = math.ceil(1 / h1)
-   release1 = []
-   for i in range(release_days1):
-      release1.append(min(r, H1_left))
-      H1_left -= min(r, H1_left)
-   for i in range(len(release1)):
-      releases[reopen_day1 + i] = release1[i]
-   H2_left = n_0 * eta * Hiding_init2
-   r = h2 * H2_left
-   release_days2 = math.ceil(1 / h2)
-   release2 = []
-   for i in range(release_days2):
-      release2.append(min(r, H2_left))
-      H2_left -= min(r, H2_left)
-   for i in range(len(release2)):
-      if reopen_day2 + i < size:
-         releases[reopen_day2 + i] = release2[i]
+    # prepare the release speeds
+    releases = [0] * size
+    H1_left = n_0 * eta * Hiding_init1
+    r = h1 * H1_left
+    release_days1 = math.ceil(1 / h1)
+    release1 = []
+    for i in range(release_days1):
+        release1.append(min(r, H1_left))
+        H1_left -= min(r, H1_left)
+    for i in range(len(release1)):
+        releases[reopen_day1 + i] = release1[i]
+    H2_left = n_0 * eta * Hiding_init2
+    r = h2 * H2_left
+    release_days2 = math.ceil(1 / h2)
+    release2 = []
+    for i in range(release_days2):
+        release2.append(min(r, H2_left))
+        H2_left -= min(r, H2_left)
+    for i in range(len(release2)):
+        if reopen_day2 + i < size:
+            releases[reopen_day2 + i] = release2[i]
 
-   # simulate the infection
-   result, [S, E, I, A, IH, IN, D, R, G, H,
-          S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0, S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
-          S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2, S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3, betas] = \
-      simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta,
-                c1, n_0, vaccine_speeds, v_period1, v_period2, v_eff1, v_eff2, releases)
+    # simulate the infection
+    result, [S, E, I, A, IH, IN, D, R, G, H,
+             S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0, S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
+             S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2, S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3, betas] = \
+        simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta,
+                     c1, n_0, vaccine_speeds, v_period1, v_period2, v_eff1, v_eff2, releases)
 
-   if not result:
-      return 1000
+    if not result:
+        return 1000
 
-   # prepare the geometric weightings
-   size1 = reopen_day2_gov
-   size2 = size - size1
-   weights1 = [Geo ** n for n in range(size1)]
-   weights1.reverse()
-   weights2 = [Geo ** n for n in range(size2)]
-   weights2.reverse()
-   weights = weights1
-   weights.extend(weights2)
+    # prepare the geometric weightings
+    size1 = reopen_day2_gov
+    size2 = size - size1
+    weights1 = [Geo ** n for n in range(size1)]
+    weights1.reverse()
+    weights2 = [Geo ** n for n in range(size2)]
+    weights2.reverse()
+    weights = weights1
+    weights.extend(weights2)
 
-   # prepare the daily numbers
-   dG = [G[i] - G[i - 1] for i in range(1, len(G))]
-   dG.insert(0, 0)
-   dD = [D[i] - D[i - 1] for i in range(1, len(D))]
-   dD.insert(0, 0)
-   d_confirmed = [confirmed[i] - confirmed[i - 1] for i in range(1, len(confirmed))]
-   d_confirmed.insert(0, 0)
-   d_death = [death[i] - death[i - 1] for i in range(1, len(death))]
-   d_death.insert(0, 0)
+    # prepare the daily numbers
+    dG = [G[i] - G[i - 1] for i in range(1, len(G))]
+    dG.insert(0, 0)
+    dD = [D[i] - D[i - 1] for i in range(1, len(D))]
+    dD.insert(0, 0)
+    d_confirmed = [confirmed[i] - confirmed[i - 1] for i in range(1, len(confirmed))]
+    d_confirmed.insert(0, 0)
+    d_death = [death[i] - death[i - 1] for i in range(1, len(death))]
+    d_death.insert(0, 0)
 
-   # weight the series
-   weighted_d_confirmed = [d_confirmed[i] * weights[i] for i in range(size)]
-   weighted_d_G = [dG[i] * weights[i] for i in range(size)]
-   weighted_d_death = [d_death[i] * weights[i] for i in range(size)]
-   weighted_d_D = [dD[i] * weights[i] for i in range(size)]
+    # weight the series
+    weighted_d_confirmed = [d_confirmed[i] * weights[i] for i in range(size)]
+    weighted_d_G = [dG[i] * weights[i] for i in range(size)]
+    weighted_d_death = [d_death[i] * weights[i] for i in range(size)]
+    weighted_d_D = [dD[i] * weights[i] for i in range(size)]
 
-   weighted_confirmed = [confirmed[i] * weights[i] for i in range(size)]
-   weighted_G = [G[i] * weights[i] for i in range(size)]
-   weighted_death = [death[i] * weights[i] for i in range(size)]
-   weighted_D = [D[i] * weights[i] for i in range(size)]
+    weighted_confirmed = [confirmed[i] * weights[i] for i in range(size)]
+    weighted_G = [G[i] * weights[i] for i in range(size)]
+    weighted_death = [death[i] * weights[i] for i in range(size)]
+    weighted_D = [D[i] * weights[i] for i in range(size)]
 
-   weighted_confirmed = weighted_confirmed[-size2:]
-   weighted_G = weighted_G[-size2:]
-   weighted_death = weighted_death[-size2:]
-   weighted_D = weighted_D[-size2:]
+    weighted_confirmed = weighted_confirmed[-size2:]
+    weighted_G = weighted_G[-size2:]
+    weighted_death = weighted_death[-size2:]
+    weighted_D = weighted_D[-size2:]
 
-   weighted_d_confirmed = weighted_d_confirmed[-size2:]
-   weighted_d_G = weighted_d_G[-size2:]
-   weighted_d_death = weighted_d_death[-size2:]
-   weighted_d_D = weighted_d_D[-size2:]
+    weighted_d_confirmed = weighted_d_confirmed[-size2:]
+    weighted_d_G = weighted_d_G[-size2:]
+    weighted_d_death = weighted_d_death[-size2:]
+    weighted_d_D = weighted_d_D[-size2:]
 
-   # calculate the error metrics
-   metric0 = r2_score(weighted_confirmed, weighted_G)
-   metric1 = r2_score(weighted_death, weighted_D)
+    # calculate the error metrics
+    metric0 = r2_score(weighted_confirmed, weighted_G)
+    metric1 = r2_score(weighted_death, weighted_D)
 
-   metricd0 = r2_score(weighted_d_confirmed, weighted_d_G)
-   metricd1 = r2_score(weighted_d_death, weighted_d_D)
-   metricf0 = 0.50 * metric0 + 0.50 * metricd0
-   metricf1 = 0.50 * metric1 + 0.50 * metricd1
+    metricd0 = r2_score(weighted_d_confirmed, weighted_d_G)
+    metricd1 = r2_score(weighted_d_death, weighted_d_D)
+    metricf0 = 0.50 * metric0 + 0.50 * metricd0
+    metricf1 = 0.50 * metric1 + 0.50 * metricd1
 
-   para_er = 0
-   para_er = bound_range2(point)
-   # final value of the loss function
-   return -(0.97 * metricf0 + 0.03 * metricf1) + para_er
+    para_er = 0
+    para_er = bound_range2(point)
+    # final value of the loss function
+    return -(0.97 * metricf0 + 0.03 * metricf1) + para_er
 
 
 def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov, n_0):
@@ -3203,11 +3225,12 @@ def dl_plotter():
 
 
 def main():
+    # tmp()
+
     fit_all_split(fitting_enddate)
+    RMSE_all()
 
     # compareVacRatesExtended()
-
-    RMSE_all()
 
     # the following are routines related to plotting
     # grid_all(fitting_enddate)
@@ -3217,6 +3240,22 @@ def main():
     # heatmap_all2()
     # comparisonTable(fitting_enddate, reopen_date3)
     # IndiaCumulativeByVacGroup()
+    return
+
+
+def tmp():
+    lower, upper = 1 / 100, 1000
+    para_range = [lower, upper]
+    para = 1 / 95
+
+    # start = time.time()
+    # for _ in range(100000):
+    #     para_bound_error(para, para_range)
+    # end = time.time()
+    # print((end - start) * 1000)
+    # print(para_bound_error(para, para_range))
+    print(para_bound_error_inv(para, para_range))
+
     return
 
 
