@@ -993,7 +993,7 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     para_er = 0
     para_er = bound_range(point)
     # final value of the loss function
-    return -(0.88 * metricf0 + 0.02 * metricf1 + 0.10 * metric_antibody) + para_er
+    return -(0.8 * metricf0 + 0.1 * metricf1 + 0.10 * metric_antibody) + para_er
 
 
 def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reopen_day2_gov, para_init):
@@ -1107,7 +1107,7 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     # para_er = 0
     para_er = bound_range2(point)
     # final value of the loss function
-    return -(0.97 * metricf0 + 0.03 * metricf1) + para_er
+    return -(0.9 * metricf0 + 0.1 * metricf1) + para_er
 
 
 def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov, n_0):
