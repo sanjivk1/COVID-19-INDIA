@@ -26,7 +26,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.98
 
 # number of processes in multiprocessing
-num_threads = 20
+num_threads = 10
 
 # initial number of infection to start the simulation
 I_0 = 5
@@ -71,6 +71,9 @@ reopen_date2 = '2021-06-10'
 
 # ending date of the fitting
 fitting_enddate = '2021-12-15'
+
+# ending date of the initial fitting
+init_enddate = '2021-04-28'
 
 # the new reopening date in the forecast. this should not be earlier than the fitting ending date
 reopen_date3 = '2021-12-16'
@@ -259,8 +262,7 @@ def simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamm
         # calculate the daily changes from the infection in every compartment
         dS0 = -beta_t * S0[-1] * (I0[-1] + I1[-1] + I2[-1] + I3[-1] + A0[-1] + A1[-1] + A2[-1] + A3[-1]) / n_0
         dE0 = (beta_t * S0[-1] * (I0[-1] + I1[-1] + I2[-1] + I3[-1] + A0[-1] + A1[-1] + A2[-1] + A3[-1]) / n_0 -
-               gammaE * \
-               E0[-1])
+               gammaE * E0[-1])
         dI0 = (1 - alpha) * gammaE * E0[-1] - (gamma + gamma2) * I0[-1]
         dA0 = alpha * gammaE * E0[-1] - gamma3 * A0[-1]
         dIH0 = gamma * I0[-1] - (a1 + a2) * IH0[-1]
@@ -271,8 +273,7 @@ def simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamm
 
         dS1 = -beta_t * S1[-1] * (I0[-1] + I1[-1] + I2[-1] + I3[-1] + A0[-1] + A1[-1] + A2[-1] + A3[-1]) / n_0
         dE1 = (beta_t * S1[-1] * (I0[-1] + I1[-1] + I2[-1] + I3[-1] + A0[-1] + A1[-1] + A2[-1] + A3[-1]) / n_0 -
-               gammaE * \
-               E1[-1])
+               gammaE * E1[-1])
         dI1 = (1 - alpha) * gammaE * E1[-1] - (gamma + gamma2) * I1[-1]
         dA1 = alpha * gammaE * E1[-1] - gamma3 * A1[-1]
         dIH1 = gamma * I1[-1] - (a1 + a2) * IH1[-1]
@@ -1216,8 +1217,24 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
     # calculate the proportion of population carrying antibodies in the simulated results
     sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
 
+    # calculate error metrics
+    size1 = reopen_day1
+    size2 = size - size1
+    weights1 = [Geo ** n for n in range(size1)]
+    weights1.reverse()
+    weights2 = [Geo ** n for n in range(size2)]
+    weights2.reverse()
+    weights = weights1
+    weights.extend(weights2)
+
+    metric1 = weighted_relative_deviation(weights, confirmed, G, start_dev, num_para)
+    metric2 = weighted_relative_deviation(weights, death, D, start_dev, num_para)
+
+    r1 = r2_score(confirmed, G)
+    r2 = r2_score(death, D)
+
     return [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-            reopen_day1, sim_antibody_ratio], min_loss
+            reopen_day1, sim_antibody_ratio, metric1, metric2, r1, r2], min_loss
 
 
 def fit_reopen(state, thread, confirmed0, death0, vaccine_speeds, reopen_day2_gov, n_0, para_init):
@@ -3229,11 +3246,279 @@ def dl_plotter():
     return
 
 
+def fit_all_init(end_date):
+    """
+    fit the model for all states for the initial phase only in India with multiprocessing
+
+    end_date: Last date of confirmed data for the fitting
+    reopen_date1: Date of the 1st reopening
+    States are stored by abbreviation in the list "states"
+
+    Confirmed cases, confirmed deaths, population of each state are store in csv files under folder "/india/"
+    The reported numbers are up to 2022-02-28. If you want to add the latest data to the csv file, please make sure the
+    numbers are complete and consecutive and the dates in the first row follow the format "YYYY-mm-dd"
+
+    More parameters are defined as global variables at the beginning of the code. Be aware that the fitting will spawn
+    multiple processes for each state at the same time
+
+    The fitting results will be saved in separate folders for each state under the path specified by "path"
+    """
+
+    # the output path for the fitting results
+    path = f'india/T{num_threads}_fitting_init_{end_date}'
+    t1 = time.perf_counter()
+    matplotlib.use('Agg')
+
+    # multiprocessing for each state's fitting
+    with concurrent.futures.ProcessPoolExecutor() as executor:
+        [executor.submit(fit_state_init, state, 'india/indian_cases_confirmed_cases.csv',
+                         'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv', end_date, path) for
+         state in states]
+
+    # for state in states:
+    #     fit_state_init(state, 'india/indian_cases_confirmed_cases.csv', 'india/indian_cases_confirmed_deaths.csv',
+    #                    'india/state_population.csv', end_date, path)
+
+    t2 = time.perf_counter()
+    print(f'{round((t2 - t1) / 60, 3)} minutes for all states ending on {end_date}')
+
+    # combine the fitting results of each state into one file
+    save_para_all_init(path)
+    return
+
+
+def fit_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, path):
+    """
+    fit the model parameters for a state up to end_date
+    the fitting is split into 2 phases. the first phase fits the parameters related to the infection. the second phase
+    uses parameters obtained in phase 1 to fit parameters related to reopening
+    """
+    t1 = time.perf_counter()
+
+    # make the folder
+    state_path = f'{path}/{state}'
+    if not os.path.exists(state_path):
+        os.makedirs(state_path)
+
+    print(state)
+    print()
+
+    # read population
+    df = pd.read_csv(PopFile)
+    n_0 = df[df.iloc[:, 0] == state].iloc[0]['POP']
+
+    # select confirmed and death data
+    df = pd.read_csv(ConfirmFile)
+    confirmed = df[df.iloc[:, 0] == state]
+    df2 = pd.read_csv(DeathFile)
+    death = df2[df2.iloc[:, 0] == state]
+
+    # make the date lists for the plots
+    days = list(confirmed.columns)
+    days_full = days[days.index(start_date):days.index(end_date) + 1]
+    days_full = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in days_full]
+
+    # # select the confirmed data within the date range
+    # confirmed_full = confirmed.iloc[0].loc[start_date: end_date]
+    # death_full = death.iloc[0].loc[start_date: end_date]
+
+    # # change death from 0 to 0.01 in the initial period
+    # for i in range(len(death)):
+    #     if death_full.iloc[i] == 0:
+    #         death_full.iloc[i] = 0.01
+    # death_full = death_full.tolist()
+
+    confirmed_init = confirmed.iloc[0].loc[start_date: end_date]
+    confirmed_init = confirmed_init.tolist()
+    death_init = death.iloc[0].loc[start_date: end_date]
+    for i in range(len(death)):
+        if death_init.iloc[i] == 0:
+            death_init.iloc[i] = 0.01
+    death_init = death_init.tolist()
+
+    # get the indices for specific dates
+    reopen_day1_gov = days_full.index(datetime.datetime.strptime(reopen_date1, '%Y-%m-%d'))
+    # reopen_day2_gov = days_full.index(datetime.datetime.strptime(reopen_date2, '%Y-%m-%d'))
+    vaccine_day1 = days_full.index(datetime.datetime.strptime(vac_date1, '%Y-%m-%d'))
+    # vaccine_day2 = days_full.index(datetime.datetime.strptime(vac_date2, '%Y-%m-%d'))
+
+    # prepare a list of vaccination speeds for each vaccination period
+    vaccine_speeds = [0] * len(days_full)
+    for i in range(vaccine_day1, len(days_full)):
+        vaccine_speeds[i] = daily_vspeed1
+    # if vac3_On:
+    #     vaccine_day3 = days_full.index(datetime.datetime.strptime(vac_date3, '%Y-%m-%d'))
+    #     for i in range(vaccine_day2, vaccine_day3):
+    #         vaccine_speeds[i] = daily_vspeed2
+    #     for i in range(vaccine_day3, len(days_full)):
+    #         vaccine_speeds[i] = daily_vspeed3
+    # else:
+    #     for i in range(vaccine_day2, len(days_full)):
+    #         vaccine_speeds[i] = daily_vspeed2
+
+    # initial fitting with multiprocessing. the return parameters contain
+    # [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+    # reopen_day1, sim_antibody_ratio] which are related to the infection
+    para = MT_fitting_init(state, confirmed_init, death_init, n_0, vaccine_speeds, reopen_day1_gov)
+
+    # make different plots of the fitting results and return the time series
+    [S, E, I, A, IH, IN, D, R, G, H,
+     S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0,
+     S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
+     S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2,
+     S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
+     betas] = plot_init(state, confirmed_init, death_init, days_full, n_0, para, state_path, vaccine_speeds)
+
+    # save the time series
+    save_sim_vac([S, E, I, A, IH, IN, D, R, G, H,
+                  S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0,
+                  S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
+                  S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2,
+                  S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
+                  betas], days_full, state_path)
+
+    # extract the dates of reopen day 1
+    para[-6] = days_full[para[-6]]
+
+    # save all fitting parameters
+    save_para_init([para], state_path)
+
+    t2 = time.perf_counter()
+    print(f'{round((t2 - t1) / 60, 1)} minutes in total for {state}\n')
+
+    return
+
+
+def plot_init(state, confirmed, death, days, n_0, para, state_path, vaccine_speeds):
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+     reopen_day1, metric_antibody, metric1, metric2, r1, r2] = para
+    size = len(days)
+    S = [n_0 * eta]
+    E = [n_0 * eta * E_initial]
+    I = [n_0 * eta * I_initial * (1 - alpha)]
+    A = [n_0 * eta * I_initial * alpha]
+    IH = [0]
+    IN = [I[-1] * gamma2]
+    D = [death[0]]
+    R = [0]
+    G = [confirmed[0]]
+    H = [n_0 * eta * Hiding_init1]
+    releases = [0] * size
+    H1_left = n_0 * eta * Hiding_init1
+    r = h1 * H1_left
+    release_days1 = math.ceil(1 / h1)
+    release1 = []
+    for i in range(release_days1):
+        release1.append(min(r, H1_left))
+        H1_left -= min(r, H1_left)
+    for i in range(len(release1)):
+        releases[reopen_day1 + i] = release1[i]
+
+    # H = [0]
+    result, [S, E, I, A, IH, IN, D, R, G, H,
+             S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0,
+             S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
+             S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2,
+             S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
+             betas] = simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2, gamma3, a1,
+                                   a2, a3, eta, c1, n_0, vaccine_speeds, v_period1, v_period2, v_eff1, v_eff2, releases)
+
+    fig = plt.figure(figsize=(20, 16))
+    fig.suptitle(state)
+    ax = fig.add_subplot(421)
+    # ax.set_title(state)
+    ax2 = fig.add_subplot(422)
+    ax3 = fig.add_subplot(423)
+    ax4 = fig.add_subplot(424)
+    ax5 = fig.add_subplot(425)
+    ax6 = fig.add_subplot(426)
+    ax7 = fig.add_subplot(427)
+    ax.axvline(days[reopen_day1], linestyle='dashed', color='tab:grey')
+    ax2.axvline(days[reopen_day1], linestyle='dashed', color='tab:grey')
+    ax3.axvline(days[reopen_day1], linestyle='dashed', color='tab:grey')
+    ax4.axvline(days[reopen_day1], linestyle='dashed', color='tab:grey')
+    ax5.axvline(days[reopen_day1], linestyle='dashed', color='tab:grey', label=days[reopen_day1].strftime('%Y-%m-%d'))
+    ax6.axvline(days[reopen_day1], linestyle='dashed', color='tab:grey')
+    ax7.axvline(days[reopen_day1], linestyle='dashed', color='tab:grey')
+
+    ax.plot(days, [i / 1000 for i in confirmed], linewidth=5, linestyle=':', label="Cumulative\nCases")
+    ax2.plot(days, [i / 1000 for i in death], linewidth=5, linestyle=':', label="Cumulative\nDeaths")
+    ax.plot(days, [i / 1000 for i in G], label='G')
+    ax2.plot(days, [i / 1000 for i in D], label='D')
+
+    ax3.plot(days, [i / 1000 for i in S0], label='S0')
+    ax3.plot(days, [i / 1000 for i in S1], label='S1')
+    ax3.plot(days, [i / 1000 for i in S2], label='S2')
+    ax3.plot(days, [i / 1000 for i in S3], label='S3')
+
+    ax4.plot(days, [i / 1000 for i in H0], label='H0')
+    ax4.plot(days, [i / 1000 for i in H1], label='H1')
+    ax4.plot(days, [i / 1000 for i in H2], label='H2')
+    ax4.plot(days, [i / 1000 for i in H3], label='H3')
+
+    ax5.plot(days, betas, label='beta')
+
+    ax7.plot(days, [i / 1000 for i in S], label='S')
+    ax7.plot(days, [i / 1000 for i in H], label='H')
+
+    diff_G = pd.Series(np.diff(G))
+    diff_confirmed = pd.Series(np.diff(confirmed))
+    ax6.plot(days[-len(diff_confirmed):], [i / 1000 for i in diff_confirmed], label='daily new cases')
+    ax6.plot(days[-len(diff_G):], [i / 1000 for i in diff_G], label='dG')
+
+    ax.legend()
+    ax2.legend()
+    ax3.legend()
+    ax4.legend()
+    ax5.legend()
+    ax6.legend()
+    ax7.legend()
+    fig.autofmt_xdate()
+    fig.savefig(f'{state_path}/sim.png', bbox_inches="tight")
+    plt.close(fig)
+    return [S, E, I, A, IH, IN, D, R, G, H,
+            S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0,
+            S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
+            S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2,
+            S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
+            betas]
+
+
+def save_para_init(paras, state_path):
+    para_label = ['beta', 'gammaE', 'alpha', 'gamma', 'gamma2', 'gamma3', 'a1', 'a2', 'a3', 'eta', 'c1', 'E_initial',
+                  'I_initial', 'h1', 'Hiding_init1', 'reopen1', 'antibody ratio', 'metric1', 'metric2', 'r1', 'r2']
+    df = pd.DataFrame(paras, columns=para_label)
+    df.to_csv(f'{state_path}/para.csv', index=False, header=True)
+
+    # print('parameters saved\n')
+
+    return
+
+
+def save_para_all_init(fitting_folder):
+    # fitting_folder = f'india/ab_fitting_split2C_{end_date}_{reopen_date1}_{reopen_date2}'
+    out_table = []
+    for state in states:
+        df = pd.read_csv(f'{fitting_folder}/{state}/para.csv')
+        cols = df.columns
+        row = list(df.iloc[0])
+        row.insert(0, state)
+        row.insert(1, state_dict[state])
+        out_table.append(row)
+    cols = list(cols)
+    cols.insert(0, 'state')
+    cols.insert(1, 'state full')
+    out_df = pd.DataFrame(out_table, columns=cols)
+    out_df.to_csv(f'{fitting_folder}/paras.csv', index=False)
+    return
+
+
 def main():
+    fit_all_init(init_enddate)
     # tmp()
 
-    fit_all_split(fitting_enddate)
-    RMSE_all()
+    # fit_all_split(fitting_enddate)
+    # RMSE_all()
 
     # compareVacRatesExtended()
 

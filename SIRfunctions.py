@@ -8,14 +8,14 @@ expon = 1
 
 def weighted_relative_deviation(weights0, cases0, sim0, start_value, num_para):
 	for i in range(len(cases0)):
-		if cases0.iloc[i] >= start_value:
+		if cases0[i] >= start_value:
 			break
 	cases = cases0[i:]
 	sim = sim0[i:]
 	weights = weights0[i:]
 	size = len(cases)
 	sum_wt = sum(weights)
-	data = [(cases.iloc[i] - sim[i]) / sim[i] for i in range(size)]
+	data = [(cases[i] - sim[i]) / sim[i] for i in range(size)]
 	metric = math.sqrt(sum([data[i] ** 2 * weights[i] for i in range(size)])
 	                   /
 	                   ((size - num_para) * sum_wt / size)
