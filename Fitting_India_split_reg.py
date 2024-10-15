@@ -4,7 +4,7 @@ import pandas as pd
 import time
 import math
 import concurrent.futures
-import multiprocessing
+# import multiprocessing
 from scipy.optimize import minimize
 import matplotlib
 import seaborn as sns
@@ -73,7 +73,7 @@ reopen_date2 = '2021-06-10'
 fitting_enddate = '2021-12-15'
 
 # ending date of the initial fitting
-init_enddate = '2021-04-28'
+init_enddate = '2021-04-11'
 
 # the new reopening date in the forecast. this should not be earlier than the fitting ending date
 reopen_date3 = '2021-12-16'
@@ -175,6 +175,7 @@ state_dict = {'up': 'Uttar Pradesh',
               'la': 'Lakshdweep',
               'India': 'India'
               }
+# states = states[:5]
 
 # number of days to forecast
 size_ext = 150
@@ -934,7 +935,8 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
         release1.append(min(r, H1_left))
         H1_left -= min(r, H1_left)
     for i in range(len(release1)):
-        releases[reopen_day1 + i] = release1[i]
+        if reopen_day1 + i < len(releases):
+            releases[reopen_day1 + i] = release1[i]
 
     # simulate the infection
     result, [S, E, I, A, IH, IN, D, R, G, H,
@@ -1205,7 +1207,8 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
         release1.append(min(r, H1_left))
         H1_left -= min(r, H1_left)
     for i in range(len(release1)):
-        releases[reopen_day1 + i] = release1[i]
+        if reopen_day1 + i < len(releases):
+            releases[reopen_day1 + i] = release1[i]
 
     # reproduce the time series
     result, [S, E, I, A, IH, IN, D, R, G, H,
@@ -3296,9 +3299,6 @@ def fit_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, path):
     if not os.path.exists(state_path):
         os.makedirs(state_path)
 
-    print(state)
-    print()
-
     # read population
     df = pd.read_csv(PopFile)
     n_0 = df[df.iloc[:, 0] == state].iloc[0]['POP']
@@ -3408,7 +3408,8 @@ def plot_init(state, confirmed, death, days, n_0, para, state_path, vaccine_spee
         release1.append(min(r, H1_left))
         H1_left -= min(r, H1_left)
     for i in range(len(release1)):
-        releases[reopen_day1 + i] = release1[i]
+        if reopen_day1 + i < len(releases):
+            releases[reopen_day1 + i] = release1[i]
 
     # H = [0]
     result, [S, E, I, A, IH, IN, D, R, G, H,
