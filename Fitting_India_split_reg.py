@@ -3275,10 +3275,6 @@ def fit_all_init(end_date):
                          'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv', end_date, path) for
          state in states]
 
-    # for state in states:
-    #     fit_state_init(state, 'india/indian_cases_confirmed_cases.csv', 'india/indian_cases_confirmed_deaths.csv',
-    #                    'india/state_population.csv', end_date, path)
-
     t2 = time.perf_counter()
     print(f'{round((t2 - t1) / 60, 3)} minutes for all states ending on {end_date}')
 
