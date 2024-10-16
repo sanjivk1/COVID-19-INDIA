@@ -3511,8 +3511,10 @@ def save_para_all_init(fitting_folder):
 
 
 def main():
-    fit_all_init(init_enddate)
-    # tmp()
+    # fit_all_init(init_enddate)
+    fit_all_init('2021-04-18')
+    fit_all_init('2021-04-24')
+    fit_all_init('2021-04-30')
 
     # fit_all_split(fitting_enddate)
     # RMSE_all()
@@ -3527,22 +3529,6 @@ def main():
     # heatmap_all2()
     # comparisonTable(fitting_enddate, reopen_date3)
     # IndiaCumulativeByVacGroup()
-    return
-
-
-def tmp():
-    lower, upper = 1 / 100, 1000
-    para_range = [lower, upper]
-    para = 1 / 95
-
-    # start = time.time()
-    # for _ in range(100000):
-    #     para_bound_error(para, para_range)
-    # end = time.time()
-    # print((end - start) * 1000)
-    # print(para_bound_error(para, para_range))
-    print(para_bound_error_inv(para, para_range))
-
     return
 
 
