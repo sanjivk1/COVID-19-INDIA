@@ -3660,7 +3660,7 @@ def extend_all_init(end_date):
     dConfirmed, dDeath = [], []
 
     for state in states:
-        state_dG, state_dD, state_dConfirmed, state_dDeath \
+        state_dG, state_dD, state_dConfirmed, state_dDeath, days_full \
             = extend_state_init(state, 'india/indian_cases_confirmed_cases.csv',
                                 'india/indian_cases_confirmed_deaths.csv',
                                 'india/state_population.csv', end_date, sim_path)
@@ -3681,15 +3681,21 @@ def extend_all_init(end_date):
     #           abs(dD[-15] - dDeath[-15]) / dDeath[-15],
     #           abs(dD[-8] - dDeath[-8]) / dDeath[-8],
     #           abs(dD[-1] - dDeath[-1]) / dDeath[-1]]
-
+    fig = plt.figure()
+    ax1 = fig.add_subplot()
+    ax1.plot(days_full, dG)
+    ax1.plot(days_full, dConfirmed, linestyle=':')
+    ax1.set_title(end_date)
+    fig.autofmt_xdate()
+    plt.show()
     dG_err = [np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-21])]),
-              np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-14])]),
-              np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-7])]),
-              np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:])])]
+              np.mean([abs(x - y) / y for x, y in zip(dG[-21:-14], dConfirmed[-21:-14])]),
+              np.mean([abs(x - y) / y for x, y in zip(dG[-14:-7], dConfirmed[-14:-7])]),
+              np.mean([abs(x - y) / y for x, y in zip(dG[-7:], dConfirmed[-7:])])]
     dD_err = [np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:-21])]),
-              np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:-14])]),
-              np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:-7])]),
-              np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:])])]
+              np.mean([abs(x - y) / y for x, y in zip(dD[-21:-14], dDeath[-21:-14])]),
+              np.mean([abs(x - y) / y for x, y in zip(dD[-14:-7], dDeath[-14:-7])]),
+              np.mean([abs(x - y) / y for x, y in zip(dD[-7:], dDeath[-7:])])]
     return dG_err, dD_err
 
 
@@ -3719,13 +3725,13 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
     reopen_day1 = dates.index(reopen_day1)
 
     # select the confirmed numbers in the date range
-    confirmed = confirmed.iloc[0].loc[start_date: end_date]
+    confirmed = confirmed.iloc[0].loc[start_date: dates[-1]]
     confirmed = confirmed.tolist()
-    death = death.iloc[0].loc[start_date: end_date]
+    death = death.iloc[0].loc[start_date: dates[-1]]
     death = death.tolist()
     size = len(confirmed)
     days_full = [datetime.datetime.strptime(start_date, '%Y-%m-%d') + datetime.timedelta(days=i) for i in
-                 range(size + ext_days)]
+                 range(size)]
 
     # make the daily confirmed numbers
     d_confirmed = [confirmed[i] - confirmed[i - 1] for i in range(1, len(confirmed))]
@@ -3755,9 +3761,9 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
     for i in range(len(release1)):
         if reopen_day1 + i < len(releases):
             releases[reopen_day1 + i] = release1[i]
-    vaccine_day1 = days_full.index(datetime.datetime.strptime(vac_date1, '%Y-%m-%d'))
-    vaccine_speeds = [0] * len(days_full)
-    for i in range(vaccine_day1, len(days_full)):
+    vaccine_day1 = dates.index(vac_date1)
+    vaccine_speeds = [0] * len(dates)
+    for i in range(vaccine_day1, len(dates)):
         vaccine_speeds[i] = daily_vspeed1
 
     # simulate the infection
@@ -3772,7 +3778,7 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
     dD = [D[i] - D[i - 1] for i in range(1, len(D))]
     dD.insert(0, 0)
 
-    return dG, dD, d_confirmed, d_death
+    return dG, dD, d_confirmed, d_death, days_full
 
 
 def main():
