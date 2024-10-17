@@ -4,6 +4,8 @@ import pandas as pd
 import time
 import math
 import concurrent.futures
+
+# from cvxpy.atoms.affine.index import index
 # import multiprocessing
 from scipy.optimize import minimize
 import matplotlib
@@ -3633,15 +3635,156 @@ def save_para_all_init(fitting_folder):
     return
 
 
+def init_extension_error():
+    path = 'india/init_error'
+    if not os.path.exists(path):
+        os.makedirs(path)
+    cols = ['Fitting Date', '1 week', '2 weeks', '3 weeks', '4 weeks']
+    df_G = pd.DataFrame(columns=cols)
+    df_D = pd.DataFrame(columns=cols)
+
+    sim_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
+    for sim_date in sim_dates:
+        dG_err, dD_err = extend_all_init(sim_date)
+        df_G.loc[len(df_G)] = [sim_date] + dG_err
+        df_D.loc[len(df_D)] = [sim_date] + dD_err
+
+    df_G.to_csv(f'{path}/G_error.csv', index=False)
+    df_D.to_csv(f'{path}/D_error.csv', index=False)
+    return
+
+
+def extend_all_init(end_date):
+    sim_path = f'india/T{num_threads}_fitting_init_{end_date}'
+    dG, dD = [], []
+    dConfirmed, dDeath = [], []
+
+    for state in states:
+        state_dG, state_dD, state_dConfirmed, state_dDeath \
+            = extend_state_init(state, 'india/indian_cases_confirmed_cases.csv',
+                                'india/indian_cases_confirmed_deaths.csv',
+                                'india/state_population.csv', end_date, sim_path)
+        if not len(dG):
+            dG, dD = state_dG, state_dD
+            dConfirmed, dDeath = state_dConfirmed, state_dDeath
+        else:
+            dG = [x + y for x, y in zip(dG, state_dG)]
+            dD = [x + y for x, y in zip(dD, state_dD)]
+            dConfirmed = [x + y for x, y in zip(dConfirmed, state_dConfirmed)]
+            dDeath = [x + y for x, y in zip(dDeath, state_dDeath)]
+
+    # dG_err = [abs(dG[-22] - dConfirmed[-22]) / dConfirmed[-22],
+    #           abs(dG[-15] - dConfirmed[-15]) / dConfirmed[-15],
+    #           abs(dG[-8] - dConfirmed[-8]) / dConfirmed[-8],
+    #           abs(dG[-1] - dConfirmed[-1]) / dConfirmed[-1]]
+    # dD_err = [abs(dD[-22] - dDeath[-22]) / dDeath[-22],
+    #           abs(dD[-15] - dDeath[-15]) / dDeath[-15],
+    #           abs(dD[-8] - dDeath[-8]) / dDeath[-8],
+    #           abs(dD[-1] - dDeath[-1]) / dDeath[-1]]
+
+    dG_err = [np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-21])]),
+              np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-14])]),
+              np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-7])]),
+              np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:])])]
+    dD_err = [np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:-21])]),
+              np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:-14])]),
+              np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:-7])]),
+              np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:])])]
+    return dG_err, dD_err
+
+
+def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path):
+    dG, dD = [], []
+    dConfirmed, dDeath = [], []
+    ext_days = 28
+
+    # read the parameters from the fitting result
+    df = pd.read_csv(f'{sim_path}/{state}/para.csv')
+    beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1, \
+        reopen_day1, antibody_ratio, metric1, metric2, r1, r2 = df.iloc[0]
+
+    # read the state population
+    df = pd.read_csv(PopFile)
+    n_0 = df[df.iloc[:, 0] == state].iloc[0]['POP']
+
+    # read the confirmed numbers
+    df = pd.read_csv(ConfirmFile)
+    confirmed = df[df.iloc[:, 0] == state]
+    df2 = pd.read_csv(DeathFile)
+    death = df2[df2.iloc[:, 0] == state]
+
+    # prepare the date list
+    dates = list(confirmed.columns)
+    dates = dates[dates.index(start_date):dates.index(end_date) + 1 + ext_days]
+    reopen_day1 = dates.index(reopen_day1)
+
+    # select the confirmed numbers in the date range
+    confirmed = confirmed.iloc[0].loc[start_date: end_date]
+    confirmed = confirmed.tolist()
+    death = death.iloc[0].loc[start_date: end_date]
+    death = death.tolist()
+    size = len(confirmed)
+    days_full = [datetime.datetime.strptime(start_date, '%Y-%m-%d') + datetime.timedelta(days=i) for i in
+                 range(size + ext_days)]
+
+    # make the daily confirmed numbers
+    d_confirmed = [confirmed[i] - confirmed[i - 1] for i in range(1, len(confirmed))]
+    d_confirmed.insert(0, 0)
+    d_death = [death[i] - death[i - 1] for i in range(1, len(death))]
+    d_death.insert(0, 0)
+
+    # initial conditions for the simulation
+    S = [n_0 * eta]
+    E = [n_0 * eta * E_initial]
+    I = [n_0 * eta * I_initial * (1 - alpha)]
+    A = [n_0 * eta * I_initial * alpha]
+    IH = [0]
+    IN = [I[-1] * gamma2]
+    D = [death[0]]
+    R = [0]
+    G = [confirmed[0]]
+    H = [n_0 * eta * Hiding_init1]
+    releases = [0] * size
+    H1_left = n_0 * eta * Hiding_init1
+    r = h1 * H1_left
+    release_days1 = math.ceil(1 / h1)
+    release1 = []
+    for i in range(release_days1):
+        release1.append(min(r, H1_left))
+        H1_left -= min(r, H1_left)
+    for i in range(len(release1)):
+        if reopen_day1 + i < len(releases):
+            releases[reopen_day1 + i] = release1[i]
+    vaccine_day1 = days_full.index(datetime.datetime.strptime(vac_date1, '%Y-%m-%d'))
+    vaccine_speeds = [0] * len(days_full)
+    for i in range(vaccine_day1, len(days_full)):
+        vaccine_speeds[i] = daily_vspeed1
+
+    # simulate the infection
+    result, [S, E, I, A, IH, IN, D, R, G, H,
+             S0, E0, I0, A0, IH0, IN0, D0, R0, G0, H0, S1, E1, I1, A1, IH1, IN1, D1, R1, G1, H1,
+             S2, E2, I2, A2, IH2, IN2, D2, R2, G2, H2, S3, E3, I3, A3, IH3, IN3, D3, R3, G3, H3,
+             betas] = simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2, gamma3, a1,
+                                   a2, a3, eta, c1, n_0, vaccine_speeds, v_period1, v_period2, v_eff1,
+                                   v_eff2, releases)
+    dG = [G[i] - G[i - 1] for i in range(1, len(G))]
+    dG.insert(0, 0)
+    dD = [D[i] - D[i - 1] for i in range(1, len(D))]
+    dD.insert(0, 0)
+
+    return dG, dD, d_confirmed, d_death
+
+
 def main():
     # fit_all_init('2021-04-11')
     # fit_all_init('2021-04-18')
     # fit_all_init('2021-04-24')
     # fit_all_init('2021-04-30')
-    RMSE_all_init('2021-04-11')
-    RMSE_all_init('2021-04-18')
-    RMSE_all_init('2021-04-24')
-    RMSE_all_init('2021-04-30')
+    # RMSE_all_init('2021-04-11')
+    # RMSE_all_init('2021-04-18')
+    # RMSE_all_init('2021-04-24')
+    # RMSE_all_init('2021-04-30')
+    init_extension_error()
 
     # fit_all_split(fitting_enddate)
     # RMSE_all()
