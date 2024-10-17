@@ -4,9 +4,6 @@ import pandas as pd
 import time
 import math
 import concurrent.futures
-
-# from cvxpy.atoms.affine.index import index
-# import multiprocessing
 from scipy.optimize import minimize
 import matplotlib
 import seaborn as sns
@@ -3645,7 +3642,7 @@ def init_extension_error():
 
     sim_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
     for sim_date in sim_dates:
-        dG_err, dD_err = extend_all_init(sim_date)
+        dG_err, dD_err = extend_all_init(sim_date, path)
         df_G.loc[len(df_G)] = [sim_date] + dG_err
         df_D.loc[len(df_D)] = [sim_date] + dD_err
 
@@ -3654,7 +3651,7 @@ def init_extension_error():
     return
 
 
-def extend_all_init(end_date):
+def extend_all_init(end_date, path):
     sim_path = f'india/T{num_threads}_fitting_init_{end_date}'
     dG, dD = [], []
     dConfirmed, dDeath = [], []
@@ -3681,13 +3678,28 @@ def extend_all_init(end_date):
     #           abs(dD[-15] - dDeath[-15]) / dDeath[-15],
     #           abs(dD[-8] - dDeath[-8]) / dDeath[-8],
     #           abs(dD[-1] - dDeath[-1]) / dDeath[-1]]
-    fig = plt.figure()
-    ax1 = fig.add_subplot()
+    fig = plt.figure(figsize=(10, 14))
+    fig.suptitle(end_date)
+    ax1 = fig.add_subplot(211)
+    ax1.set_title('Confirmed')
     ax1.plot(days_full, dG)
     ax1.plot(days_full, dConfirmed, linestyle=':')
-    ax1.set_title(end_date)
+    ax1.axvline(days_full[-28], color='grey', linestyle=':')
+    ax1.axvline(days_full[-21], color='grey', linestyle=':')
+    ax1.axvline(days_full[-14], color='grey', linestyle=':')
+    ax1.axvline(days_full[-7], color='grey', linestyle=':')
+    ax1.set_xlim(days_full[0], days_full[-1])
+    ax2 = fig.add_subplot(212)
+    ax2.set_title('Death')
+    ax2.plot(days_full, dD)
+    ax2.plot(days_full, dDeath, linestyle=':')
+    ax2.axvline(days_full[-28], color='grey', linestyle=':')
+    ax2.axvline(days_full[-21], color='grey', linestyle=':')
+    ax2.axvline(days_full[-14], color='grey', linestyle=':')
+    ax2.axvline(days_full[-7], color='grey', linestyle=':')
+    ax2.set_xlim(days_full[0], days_full[-1])
     fig.autofmt_xdate()
-    plt.show()
+    fig.savefig(f'{path}/{end_date}.png', bbox_inches="tight")
     dG_err = [np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-21])]),
               np.mean([abs(x - y) / y for x, y in zip(dG[-21:-14], dConfirmed[-21:-14])]),
               np.mean([abs(x - y) / y for x, y in zip(dG[-14:-7], dConfirmed[-14:-7])]),
