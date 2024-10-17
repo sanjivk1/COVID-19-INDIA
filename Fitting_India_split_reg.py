@@ -3075,6 +3075,129 @@ def RMSE_all():
     return
 
 
+def RMSE_all_init(end_date):
+    def measure_stat(func, confirmed, G):
+        return func(confirmed, G)
+
+    sim_date = end_date
+    sim_folder = f'india/T{num_threads}_fitting_init_{sim_date}'
+    reopen_day1 = 0
+    ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
+    DeathFile = 'india/indian_cases_confirmed_deaths.csv'
+    PopFile = 'india/state_population.csv'
+
+    out_table = []
+    India_confirmed = []
+    India_death = []
+    India_G = []
+    India_D = []
+
+    for state in states:
+        out_table.append([state_dict[state]])
+        df = pd.read_csv(ConfirmFile)
+        confirmed = df[df['state'] == state]
+        df2 = pd.read_csv(DeathFile)
+        death = df2[df2['state'] == state]
+        dates = list(df.columns)
+        dates = dates[dates.index(start_date): dates.index(sim_date) + 1]
+        reopen_day1 = dates.index(reopen_date1)
+        confirmed = list(confirmed.iloc[0].loc[start_date: sim_date])
+        death = list(death.iloc[0].loc[start_date: sim_date])
+        df3 = pd.read_csv(f'{sim_folder}/{state}/sim.csv')
+        G = list(df3[df3['series'] == 'G'].iloc[0, 1:])
+        D = list(df3[df3['series'] == 'D'].iloc[0, 1:])
+        size = len(confirmed)
+
+        out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, confirmed, G)))
+        out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, confirmed[:reopen_day1], G[:reopen_day1])))
+        out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, confirmed[reopen_day1:], G[reopen_day1:])))
+        out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, death, D)))
+        out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, death[:reopen_day1], D[:reopen_day1])))
+        out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, death[reopen_day1:], D[reopen_day1:])))
+
+        out_table[-1].append(measure_stat(r2_score, confirmed, G))
+        out_table[-1].append(measure_stat(r2_score, confirmed[:reopen_day1], G[:reopen_day1]))
+        out_table[-1].append(measure_stat(r2_score, confirmed[reopen_day1:], G[reopen_day1:]))
+        out_table[-1].append(measure_stat(r2_score, death, D))
+        out_table[-1].append(measure_stat(r2_score, death[:reopen_day1], D[:reopen_day1]))
+        out_table[-1].append(measure_stat(r2_score, death[reopen_day1:], D[reopen_day1:]))
+
+        if not len(India_confirmed):
+            India_confirmed = confirmed.copy()
+            India_death = death.copy()
+            India_G = G.copy()
+            India_D = D.copy()
+        else:
+            India_confirmed = [India_confirmed[i] + confirmed[i] for i in range(size)]
+            India_death = [India_death[i] + death[i] for i in range(size)]
+            India_G = [India_G[i] + G[i] for i in range(size)]
+            India_D = [India_D[i] + D[i] for i in range(size)]
+
+    out_table.append(['India'])
+    out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, India_confirmed, India_G)))
+    out_table[-1].append(
+        math.sqrt(measure_stat(mean_squared_error, India_confirmed[:reopen_day1], India_G[:reopen_day1])))
+    out_table[-1].append(
+        math.sqrt(measure_stat(mean_squared_error, India_confirmed[reopen_day1:], India_G[reopen_day1:])))
+    out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, India_death, India_D)))
+    out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, India_death[:reopen_day1], India_D[:reopen_day1])))
+    out_table[-1].append(math.sqrt(measure_stat(mean_squared_error, India_death[reopen_day1:], India_D[reopen_day1:])))
+
+    out_table[-1].append(measure_stat(r2_score, India_confirmed, India_G))
+    out_table[-1].append(measure_stat(r2_score, India_confirmed[:reopen_day1], India_G[:reopen_day1]))
+    out_table[-1].append(measure_stat(r2_score, India_confirmed[reopen_day1:], India_G[reopen_day1:]))
+    out_table[-1].append(measure_stat(r2_score, India_death, India_D))
+    out_table[-1].append(measure_stat(r2_score, India_death[:reopen_day1], India_D[:reopen_day1]))
+    out_table[-1].append(measure_stat(r2_score, India_death[reopen_day1:], India_D[reopen_day1:]))
+
+    cols = ['state', 'RMSE_confirmed', 'RMSE_confirmed_phase1', 'RMSE_confirmed_phase2', 'RMSE_death',
+            'RMSE_death_phase1', 'RMSE_death_phase2', 'R2_confirmed', 'R2_confirmed_phase1', 'R2_confirmed_phase2',
+            'R2_death', 'R2_death_phase1', 'R2_death_phase2']
+    out_df = pd.DataFrame(out_table, columns=cols)
+    out_df.to_csv(f'{sim_folder}/RMSE.csv', index=False)
+
+    fig = plt.figure(figsize=(12, 8))
+    fig.suptitle('Fitting for India')
+    ax1 = fig.add_subplot(221)
+    ax2 = fig.add_subplot(222)
+    ax3 = fig.add_subplot(223)
+    ax4 = fig.add_subplot(224)
+    ax1.set_title('Cumulative Cases (Thousand)')
+    ax2.set_title('Cumulative Deaths (Thousand)')
+    ax3.set_title('Daily Cases (Thousand)')
+    ax4.set_title('Daily Deaths (Thousand)')
+    dates = [datetime.datetime.strptime(date, '%Y-%m-%d') for date in dates]
+
+    ax1.scatter(dates, [i / 1000 for i in India_confirmed], label='Reported', marker='.', linewidths=0)
+    ax1.plot(dates, [i / 1000 for i in India_G], label='Simulated', c='orange')
+    ax2.scatter(dates, [i / 1000 for i in India_death], label='Reported', marker='.', linewidths=0)
+    ax2.plot(dates, [i / 1000 for i in India_D], label='Simulated', c='orange')
+    # ax1.set_ylabel('Cases (Thousand)')
+    # ax2.set_ylabel('Cases (Thousand)')
+    ax1.legend()
+    ax2.legend()
+
+    India_dG = [India_G[i] - India_G[i - 1] for i in range(1, size)]
+    India_dConfirmed = [India_confirmed[i] - India_confirmed[i - 1] for i in range(1, size)]
+    India_dD = [India_D[i] - India_D[i - 1] for i in range(1, size)]
+    India_dDeath = [India_death[i] - India_death[i - 1] for i in range(1, size)]
+    ax3.scatter(dates[1:], [i / 1000 for i in India_dConfirmed], label='Reported', marker='.', linewidths=0)
+    ax3.plot(dates[1:], [i / 1000 for i in India_dG], label='Simulated', c='orange')
+    ax4.scatter(dates[1:], [i / 1000 for i in India_dDeath], label='Reported', marker='.', linewidths=0)
+    ax4.plot(dates[1:], [i / 1000 for i in India_dD], label='Simulated', c='orange')
+    ax3.set_ylim(bottom=0)
+    ax4.set_ylim(bottom=0)
+    # ax3.set_ylabel('Cases (Thousand)')
+    # ax4.set_ylabel('Cases (Thousand)')
+    ax3.legend()
+    ax4.legend()
+
+    fig.autofmt_xdate()
+    fig.savefig(f'{sim_folder}/IndiaFitting.png', bbox_inches="tight")
+    plt.close(fig)
+    return
+
+
 def box_all():
     sim_date = fitting_enddate
     sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
@@ -3511,10 +3634,14 @@ def save_para_all_init(fitting_folder):
 
 
 def main():
-    # fit_all_init(init_enddate)
-    fit_all_init('2021-04-18')
-    fit_all_init('2021-04-24')
-    fit_all_init('2021-04-30')
+    # fit_all_init('2021-04-11')
+    # fit_all_init('2021-04-18')
+    # fit_all_init('2021-04-24')
+    # fit_all_init('2021-04-30')
+    RMSE_all_init('2021-04-11')
+    RMSE_all_init('2021-04-18')
+    RMSE_all_init('2021-04-24')
+    RMSE_all_init('2021-04-30')
 
     # fit_all_split(fitting_enddate)
     # RMSE_all()
