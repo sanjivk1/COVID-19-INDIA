@@ -42,9 +42,9 @@ alpha_range = (0.1, 0.9)
 # gamma3_range = (0.04, 0.2)
 
 gammaE_range = (0.15, 0.4)
-gamma_range = (0.08, 0.4)
-gamma2_range = (0.08, 0.4)
-gamma3_range = (0.08, 0.4)
+gamma_range = (0.06, 0.4)
+gamma2_range = (0.06, 0.4)
+gamma3_range = (0.06, 0.4)
 
 a1_range = (0.01, 0.5)
 a2_range = (0.001, 0.2)
@@ -3794,15 +3794,16 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
 
 
 def main():
-    # fit_all_init('2021-04-11')
-    # fit_all_init('2021-04-18')
-    # fit_all_init('2021-04-24')
-    # fit_all_init('2021-04-30')
-    # RMSE_all_init('2021-04-11')
-    # RMSE_all_init('2021-04-18')
-    # RMSE_all_init('2021-04-24')
-    # RMSE_all_init('2021-04-30')
-    init_extension_error()
+    fit_all_init('2021-04-11')
+    fit_all_init('2021-04-18')
+    fit_all_init('2021-04-24')
+    fit_all_init('2021-04-30')
+    RMSE_all_init('2021-04-11')
+    RMSE_all_init('2021-04-18')
+    RMSE_all_init('2021-04-24')
+    RMSE_all_init('2021-04-30')
+
+    # init_extension_error()
 
     # fit_all_split(fitting_enddate)
     # RMSE_all()
