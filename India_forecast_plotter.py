@@ -552,8 +552,8 @@ def scenario_comparison():
 
 
 def main():
-	# plot_forecast()
-	# plot_forecast_V2()
+	plot_forecast()
+	plot_forecast_V2()
 	# make_gif()
 	# make_mp4()
 	# forecast_accuracy()
