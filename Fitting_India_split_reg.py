@@ -994,9 +994,10 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
     metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
     para_er = 0
-    para_er = bound_range(point)
+    # para_er = bound_range(point)
     # final value of the loss function
-    return -(0.8 * metricf0 + 0.1 * metricf1 + 0.10 * metric_antibody) + para_er
+    # return -(0.8 * metricf0 + 0.1 * metricf1 + 0.10 * metric_antibody) + para_er
+    return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
 
 
 def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reopen_day2_gov, para_init):
@@ -3391,7 +3392,8 @@ def fit_all_init(end_date):
     """
 
     # the output path for the fitting results
-    path = f'india/T{num_threads}_fitting_init_{end_date}'
+    # path = f'india/T{num_threads}_fitting_init_{end_date}'
+    path = f'india/T{num_threads}_noreg_init_{end_date}'
     t1 = time.perf_counter()
     matplotlib.use('Agg')
 
@@ -3795,16 +3797,16 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
 
 
 def main():
-    # fit_all_init('2021-04-11')
-    # fit_all_init('2021-04-18')
-    # fit_all_init('2021-04-24')
-    # fit_all_init('2021-04-30')
+    fit_all_init('2021-04-11')
+    fit_all_init('2021-04-18')
+    fit_all_init('2021-04-24')
+    fit_all_init('2021-04-30')
     # RMSE_all_init('2021-04-11')
     # RMSE_all_init('2021-04-18')
     # RMSE_all_init('2021-04-24')
     # RMSE_all_init('2021-04-30')
 
-    init_extension_error()
+    # init_extension_error()
 
     # fit_all_split(fitting_enddate)
     # RMSE_all()
