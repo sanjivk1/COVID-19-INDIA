@@ -22,7 +22,7 @@ import matplotlib.dates as mdates
 np.set_printoptions(threshold=sys.maxsize)
 
 # common ratio in the geometric weighting
-Geo = 0.98
+Geo = 0.97
 
 # number of processes in multiprocessing
 num_threads = 10
@@ -83,11 +83,11 @@ Om_start_date = '2021-12-15'
 
 # starting date and speed of the 1st vaccination period
 vac_date1 = '2021-02-01'
-daily_vspeed1 = 0.0015
+daily_vspeed1 = 0.0005
 
 # starting date and speed of the 2nd vaccination period
 vac_date2 = '2021-06-15'
-daily_vspeed2 = 0.00225
+daily_vspeed2 = 0.000225
 
 # if there is a 3rd vaccination period
 vac3_On = True
@@ -997,8 +997,8 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     # para_er = bound_range(point)
     # final value of the loss function
     # return -(0.8 * metricf0 + 0.1 * metricf1 + 0.10 * metric_antibody) + para_er
-    return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
-
+    # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
+    return -(0.97 * metricf0 + 0.03 * metricf1 )] #+ 0.03 * metric_antibody) + para_er
 
 def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reopen_day2_gov, para_init):
     """
@@ -3799,14 +3799,14 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
 
 
 def main():
-    # fit_all_init('2021-04-11')
-    # fit_all_init('2021-04-18')
-    # fit_all_init('2021-04-24')
-    # fit_all_init('2021-04-30')
-    RMSE_all_init('2021-04-11')
-    RMSE_all_init('2021-04-18')
-    RMSE_all_init('2021-04-24')
-    RMSE_all_init('2021-04-30')
+    fit_all_init('2021-04-11')
+    fit_all_init('2021-04-18')
+    fit_all_init('2021-04-24')
+    fit_all_init('2021-04-30')
+    # RMSE_all_init('2021-04-11')
+    # RMSE_all_init('2021-04-18')
+    # RMSE_all_init('2021-04-24')
+    # RMSE_all_init('2021-04-30')
 
     init_extension_error()
 
