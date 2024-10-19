@@ -3081,7 +3081,8 @@ def RMSE_all_init(end_date):
         return func(confirmed, G)
 
     sim_date = end_date
-    sim_folder = f'india/T{num_threads}_fitting_init_{sim_date}'
+    # sim_folder = f'india/T{num_threads}_fitting_init_{sim_date}'
+    sim_folder = f'india/T{num_threads}_noreg_init_{end_date}'
     reopen_day1 = 0
     ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
     DeathFile = 'india/indian_cases_confirmed_deaths.csv'
@@ -3655,7 +3656,8 @@ def init_extension_error():
 
 
 def extend_all_init(end_date, path):
-    sim_path = f'india/T{num_threads}_fitting_init_{end_date}'
+    # sim_path = f'india/T{num_threads}_fitting_init_{end_date}'
+    sim_path = f'india/T{num_threads}_noreg_init_{end_date}'
     dG, dD = [], []
     dConfirmed, dDeath = [], []
 
@@ -3797,16 +3799,16 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
 
 
 def main():
-    fit_all_init('2021-04-11')
-    fit_all_init('2021-04-18')
-    fit_all_init('2021-04-24')
-    fit_all_init('2021-04-30')
-    # RMSE_all_init('2021-04-11')
-    # RMSE_all_init('2021-04-18')
-    # RMSE_all_init('2021-04-24')
-    # RMSE_all_init('2021-04-30')
+    # fit_all_init('2021-04-11')
+    # fit_all_init('2021-04-18')
+    # fit_all_init('2021-04-24')
+    # fit_all_init('2021-04-30')
+    RMSE_all_init('2021-04-11')
+    RMSE_all_init('2021-04-18')
+    RMSE_all_init('2021-04-24')
+    RMSE_all_init('2021-04-30')
 
-    # init_extension_error()
+    init_extension_error()
 
     # fit_all_split(fitting_enddate)
     # RMSE_all()
