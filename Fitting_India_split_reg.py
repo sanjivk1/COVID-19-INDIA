@@ -3082,7 +3082,7 @@ def RMSE_all_init(end_date):
 
     sim_date = end_date
     # sim_folder = f'india/T{num_threads}_fitting_init_{sim_date}'
-    sim_folder = f'india/T{num_threads}_noreg_init_{end_date}'
+    sim_folder = f'india/T{num_threads}_noregNo_AsymNo_vac_init_{end_date}'
     reopen_day1 = 0
     ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
     DeathFile = 'india/indian_cases_confirmed_deaths.csv'
@@ -3394,7 +3394,7 @@ def fit_all_init(end_date):
 
     # the output path for the fitting results
     # path = f'india/T{num_threads}_fitting_init_{end_date}'
-    path = f'india/T{num_threads}_noreg_init_{end_date}'
+    path = f'india/T{num_threads}_noregNo_AsymNo_vacc_init_{end_date}'
     t1 = time.perf_counter()
     matplotlib.use('Agg')
 
@@ -3657,7 +3657,7 @@ def init_extension_error():
 
 def extend_all_init(end_date, path):
     # sim_path = f'india/T{num_threads}_fitting_init_{end_date}'
-    sim_path = f'india/T{num_threads}_noreg_init_{end_date}'
+    sim_path = f'india/T{num_threads}_noregNo_AsymNo_vac_init_{end_date}'
     dG, dD = [], []
     dConfirmed, dDeath = [], []
 
@@ -3803,10 +3803,10 @@ def main():
     fit_all_init('2021-04-18')
     fit_all_init('2021-04-24')
     fit_all_init('2021-04-30')
-    # RMSE_all_init('2021-04-11')
-    # RMSE_all_init('2021-04-18')
-    # RMSE_all_init('2021-04-24')
-    # RMSE_all_init('2021-04-30')
+    RMSE_all_init('2021-04-11')
+    RMSE_all_init('2021-04-18')
+    RMSE_all_init('2021-04-24')
+    RMSE_all_init('2021-04-30')
 
     init_extension_error()
 
