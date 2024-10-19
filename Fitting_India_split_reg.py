@@ -998,7 +998,7 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     # final value of the loss function
     # return -(0.8 * metricf0 + 0.1 * metricf1 + 0.10 * metric_antibody) + para_er
     # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
-    return -(0.97 * metricf0 + 0.03 * metricf1 )] #+ 0.03 * metric_antibody) + para_er
+    return -(0.97 * metricf0 + 0.03 * metricf1 ) #+ 0.03 * metric_antibody) + para_er
 
 def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reopen_day2_gov, para_init):
     """
