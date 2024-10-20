@@ -1,2109 +1,571 @@
 nohup: ignoring input
 MT fitting init tg
-MT fitting init dl
+MT fitting init pb
+MT fitting init hr
 MT fitting init kl
 MT fitting init mh
-MT fitting init pb
 MT fitting init rj
-MT fitting init hr
-MT fitting init py
-MT fitting init tn
+MT fitting init ch
 MT fitting init up
-MT fitting init wb
 MT fitting init la
+MT fitting init ka
+MT fitting init ut
+MT fitting init br
+MT fitting init or
+MT fitting init ap
 MT fitting init hp
+MT fitting init gj
+MT fitting init ga
+MT fitting init an
+MT fitting init mn
+MT fitting init ml
+MT fitting init nl
+MT fitting init sk
+MT fitting init dn_dd
+MT fitting init ld
+MT fitting init tn
+MT fitting init mz
+MT fitting init jk
+MT fitting init dl
+MT fitting init wb
 MT fitting init mp
 MT fitting init ct
-MT fitting init ap
-MT fitting init ch
-MT fitting init gj
-MT fitting init mn
-MT fitting init br
-MT fitting init mz
-MT fitting init an
-MT fitting init tr
-MT fitting init ar
-MT fitting init sk
-MT fitting init ml
-MT fitting init ld
-MT fitting init dn_dd
-MT fitting init or
-MT fitting init ut
-MT fitting init ka
-MT fitting init jk
+MT fitting init py
 MT fitting init as
-MT fitting init nl
-MT fitting init ga
 MT fitting init jh
-fit init # 4 dn_dd
-fit init # 6 dn_dd
+MT fitting init ar
+MT fitting init tr
+fit init # 1 dn_dd
 fit init # 2 dn_dd
+fit init # 9 dn_dd
 fit init # 3 dn_dd
 fit init # 7 dn_dd
-fit init # 8 dn_dd
-fit init # 0 dn_dd
-fit init # 1 dn_dd
+fit init # 4 dn_dd
 fit init # 5 dn_dd
-fit init # 9 dn_dd
-fit init # 5 an
-fit init # 3 an
-fit init # 8 an
-fit init # 6 an
-fit init # 0 an
-fit init # 2 an
-fit init # 7 an
-fit init # 4 an
-fit init # 1 an
-fit init # 9 an
+fit init # 0 dn_dd
+fit init # 6 dn_dd
+fit init # 8 dn_dd
 fit init # 0 ar
-fit init # 6 ar
 fit init # 1 ar
-fit init # 9 ar
-fit init # 5 ar
-fit init # 3 ar
-fit init # 8 ar
 fit init # 4 ar
+fit init # 5 ar
 fit init # 7 ar
 fit init # 2 ar
-fit init # 5 or
-fit init # 9 or
-fit init # 3 or
-fit init # 4 or
-fit init # 7 or
-fit init # 2 or
-fit init # 6 or
-fit init # 8 or
-fit init # 1 or
-fit init # 0 or
-fit init # 7 tr
-fit init # 9 tr
-fit init # 5 tr
-fit init # 4 tr
-fit init # 3 tr
-fit init # 1 tr
+fit init # 9 ar
+fit init # 3 ar
+fit init # 6 ar
+fit init # 8 ar
+fit init # 6 an
+fit init # 5 an
+fit init # 7 an
+fit init # 2 an
+fit init # 1 an
+fit init # 8 an
+fit init # 9 an
+fit init # 4 an
+fit init # 0 an
+fit init # 3 an
 fit init # 6 tr
-fit init # 0 tr
 fit init # 8 tr
+fit init # 3 tr
+fit init # 9 tr
+fit init # 4 tr
 fit init # 2 tr
-fit init # 8 jh
-fit init # 1 jh
-fit init # 0 jh
-fit init # 3 jh
-fit init # 5 jh
-fit init # 4 jh
-fit init # 7 jh
-fit init # 9 jh
-fit init # 6 jh
-fit init # 2 jh
-fit init # 2 ct
-fit init # 6 ct
-fit init # 3 ct
-fit init # 0 ct
-fit init # 9 ct
-fit init # 1 ct
-fit init # 8 ct
-fit init # 5 ct
-fit init # 4 ct
-fit init # 7 ct
-fit init # 0 nl
-fit init # 5 nl
-fit init # 7 nl
-fit init # 8 nl
-fit init # 4 nl
-fit init # 2 nl
-fit init # 6 nl
-fit init # 1 nl
-fit init # 3 nl
-fit init # 9 nl
-fit init # 2 ap
-fit init # 6 ap
-fit init # 3 ap
-fit init # 9 ap
-fit init # 4 ap
-fit init # 0 ap
-fit init # 7 ap
-fit init # 5 ap
-fit init # 8 ap
-fit init # 1 ap
-fit init # 9 mz
-fit init # 7 mz
-fit init # 5 mz
-fit init # 1 mz
-fit init # 3 mz
-fit init # 4 mz
-fit init # 6 mz
-fit init # 8 mz
-fit init # 2 mz
-fit init # 0 mz
-fit init # 2 ch
-fit init # 6 ch
-fit init # 8 ch
-fit init # 9 ch
-fit init # 7 ch
-fit init # 3 ch
-fit init # 5 ch
-fit init # 0 ch
-fit init # 1 ch
-fit init # 4 ch
-fit init # 9 ut
-fit init # 2 ut
-fit init # 8 ut
-fit init # 7 ut
-fit init # 1 ut
-fit init # 6 ut
-fit init # 4 ut
-fit init # 3 ut
-fit init # 0 ut
-fit init # 5 ut
-fit init # 6 br
-fit init # 1 br
-fit init # 7 br
-fit init # 4 br
-fit init # 8 br
-fit init # 2 br
-fit init # 3 br
-fit init # 5 br
-fit init # 0 br
-fit init # 9 br
-fit init # 4 wb
-fit init # 1 wb
-fit init # 9 wb
-fit init # 6 wb
-fit init # 5 wb
-fit init # 3 wb
-fit init # 7 wb
-fit init # 2 wb
-fit init # 8 wb
-fit init # 0 wb
-fit init # 9 sk
-fit init # 7 sk
-fit init # 5 sk
-fit init # 6 sk
-fit init # 2 sk
-fit init # 8 sk
-fit init # 3 sk
-fit init # 1 sk
-fit init # 0 sk
-fit init # 4 sk
-fit init # 9 hr
-fit init # 7 hr
-fit init # 8 hr
-fit init # 6 hr
-fit init # 3 hr
-fit init # 1 hr
-fit init # 2 hr
-fit init # 4 hr
-fit init # 5 hr
-fit init # 0 hr
+fit init # 0 tr
+fit init # 5 tr
+fit init # 1 tr
+fit init # 7 tr
 fit init # 7 as
-fit init # 0 as
+fit init # 3 as
+fit init # 9 as
 fit init # 1 as
 fit init # 4 as
-fit init # 5 as
-fit init # 9 as
 fit init # 2 as
-fit init # 3 as
 fit init # 6 as
+fit init # 0 as
+fit init # 5 as
 fit init # 8 as
-fit init # 9 ml
-fit init # 2 ml
-fit init # 6 ml
+fit init # 4 py
+fit init # 5 py
+fit init # 6 py
+fit init # 7 py
+fit init # 0 py
+fit init # 1 py
+fit init # 2 py
+fit init # 8 py
+fit init # 3 py
+fit init # 9 py
+fit init # 8 mh
+fit init # 0 mh
+fit init # 3 mh
+fit init # 9 mh
+fit init # 1 mh
+fit init # 7 mh
+fit init # 2 mh
+fit init # 5 mh
+fit init # 6 mh
+fit init # 4 mh
+fit init # 4 mz
+fit init # 9 mz
+fit init # 8 mz
+fit init # 1 mz
+fit init # 7 mz
+fit init # 5 mz
+fit init # 6 mz
+fit init # 3 mz
+fit init # 0 mz
+fit init # 2 mz
+fit init # 3 ct
+fit init # 4 ct
+fit init # 8 ct
+fit init # 2 ct
+fit init # 1 ct
+fit init # 7 ct
+fit init # 5 ct
+fit init # 6 ct
+fit init # 9 ct
+fit init # 0 ct
+fit init # 9 nl
+fit init # 0 nl
+fit init # 5 nl
+fit init # 1 nl
+fit init # 6 nl
+fit init # 2 nl
+fit init # 7 nl
+fit init # 4 nl
+fit init # 8 nl
+fit init # 3 nl
 fit init # 3 ml
-fit init # 5 ml
-fit init # 8 ml
+fit init # 4 ml
+fit init # 1 ml
+fit init # 6 ml
 fit init # 0 ml
 fit init # 7 ml
-fit init # 1 ml
-fit init # 4 ml
-fit init # 2 up
-fit init # 7 up
-fit init # 8 up
-fit init # 3 up
-fit init # 6 up
-fit init # 5 up
-fit init # 9 up
-fit init # 4 up
-fit init # 1 up
-fit init # 0 up
-fit init # 8 mh
-fit init # 3 mh
-fit init # 2 mh
-fit init # 4 mh
-fit init # 7 mh
-fit init # 6 mh
-fit init # 0 mh
-fit init # 5 mh
-fit init # 1 mh
-fit init # 9 mh
-fit init # 3 py
-fit init # 5 py
-fit init # 8 py
-fit init # 4 py
-fit init # 0 py
-fit init # 7 py
-fit init # 9 py
-fit init # 2 py
-fit init # 1 py
-fit init # 6 py
-fit init # 3 ka
-fit init # 8 ka
-fit init # 4 ka
-fit init # 1 ka
-fit init # 7 ka
+fit init # 9 ml
+fit init # 5 ml
+fit init # 2 ml
+fit init # 8 ml
+fit init # 1 jh
+fit init # 7 jh
+fit init # 9 jh
+fit init # 4 jh
+fit init # 6 jh
+fit init # 8 jh
+fit init # 2 jh
+fit init # 3 jh
+fit init # 5 jh
+fit init # 0 jh
+fit init # 9 rj
+fit init # 6 rj
+fit init # 7 rj
+fit init # 1 rj
+fit init # 8 rj
+fit init # 4 rj
+fit init # 3 rj
+fit init # 5 rj
+fit init # 2 rj
+fit init # 0 rj
+fit init # 1 dl
+fit init # 6 dl
+fit init # 9 dl
+fit init # 0 dl
+fit init # 5 dl
+fit init # 4 dl
+fit init # 8 dl
+fit init # 7 dl
+fit init # 2 dl
+fit init # 3 dl
+fit init # 8 jk
+fit init # 6 jk
+fit init # 9 jk
+fit init # 1 jk
+fit init # 3 jk
+fit init # 5 jk
+fit init # 0 jk
+fit init # 2 jk
+fit init # 4 jk
+fit init # 7 jk
+fit init # 4 br
+fit init # 5 br
+fit init # 6 br
+fit init # 9 br
+fit init # 7 br
+fit init # 2 br
+fit init # 8 br
+fit init # 0 br
+fit init # 3 br
+fit init # 1 br
+fit init # 0 tg
+fit init # 8 tg
+fit init # 6 tg
+fit init # 2 tg
+fit init # 9 tg
+fit init # 3 tg
+fit init # 4 tg
+fit init # 7 tg
+fit init # 1 tg
+fit init # 5 tg
+fit init # 8 sk
+fit init # 9 sk
+fit init # 2 sk
+fit init # 4 sk
+fit init # 7 sk
+fit init # 5 sk
+fit init # 0 sk
+fit init # 3 sk
+fit init # 1 sk
+fit init # 6 sk
 fit init # 9 ka
-fit init # 0 ka
+fit init # 3 ka
 fit init # 6 ka
 fit init # 5 ka
 fit init # 2 ka
-fit init # 5 rj
-fit init # 7 rj
-fit init # 9 rj
-fit init # 2 rj
-fit init # 1 rj
-fit init # 4 rj
-fit init # 6 rj
-fit init # 8 rj
-fit init # 3 rj
-fit init # 0 rj
-fit init # 2 dl
-fit init # 5 dl
-fit init # 0 dl
-fit init # 8 dl
-fit init # 1 dl
-fit init # 6 dl
-fit init # 3 dl
-fit init # 7 dl
-fit init # 4 dl
-fit init # 9 dl
-fit init # 5 tn
-fit init # 3 tn
-fit init # 9 tn
-fit init # 7 tn
-fit init # 4 tn
-fit init # 2 tn
-fit init # 8 tn
-fit init # 6 tn
-fit init # 0 tn
-fit init # 1 tn
-fit init # 1 hp
-fit init # 8 hp
-fit init # 6 hp
-fit init # 9 hp
-fit init # 2 hp
-fit init # 4 hp
-fit init # 3 hp
-fit init # 0 hp
-fit init # 7 hp
-fit init # 5 hp
-fit init # 0 jk
-fit init # 7 jk
-fit init # 4 jk
-fit init # 3 jk
-fit init # 9 jk
-fit init # 5 jk
-fit init # 1 jk
-fit init # 6 jk
-fit init # 2 jk
-fit init # 8 jk
-fit init # 8 la
-fit init # 6 la
-fit init # 7 la
+fit init # 8 ka
+fit init # 4 ka
+fit init # 0 ka
+fit init # 7 ka
+fit init # 1 ka
 fit init # 9 la
+fit init # 7 la
+fit init # 3 la
 fit init # 4 la
 fit init # 2 la
 fit init # 0 la
+fit init # 6 la
+fit init # 8 la
 fit init # 5 la
-fit init # 3 la
 fit init # 1 la
-fit init # 4 ga
-fit init # 0 ga
-fit init # 6 ga
-fit init # 9 ga
-fit init # 8 ga
-fit init # 1 ga
-fit init # 7 ga
-fit init # 3 ga
-fit init # 2 ga
-fit init # 5 ga
-fit init # 6 ld
-fit init # 9 ld
-fit init # 2 ld
-fit init # 5 ld
-fit init # 7 ld
-fit init # 8 ld
-fit init # 4 ld
-fit init # 3 ld
-fit init # 1 ld
-fit init # 0 ld
-fit init # 9 tg
-fit init # 5 tg
-fit init # 6 tg
-fit init # 1 tg
-fit init # 0 tg
-fit init # 8 tg
-fit init # 3 tg
-fit init # 4 tg
-fit init # 2 tg
-fit init # 7 tg
+fit init # 9 ch
+fit init # 2 ch
+fit init # 5 ch
+fit init # 8 ch
+fit init # 4 ch
+fit init # 3 ch
+fit init # 7 ch
+fit init # 6 ch
+fit init # 0 ch
+fit init # 1 ch
+fit init # 3 ut
+fit init # 6 ut
+fit init # 2 ut
+fit init # 8 ut
+fit init # 4 ut
+fit init # 5 ut
+fit init # 7 ut
+fit init # 1 ut
+fit init # 9 ut
+fit init # 0 ut
+fit init # 4 ap
+fit init # 1 ap
+fit init # 8 ap
+fit init # 7 ap
+fit init # 0 ap
+fit init # 3 ap
+fit init # 2 ap
+fit init # 5 ap
+fit init # 9 ap
+fit init # 6 ap
+fit init # 7 mp
 fit init # 6 mp
 fit init # 5 mp
-fit init # 9 mp
-fit init # 0 mp
-fit init # 3 mp
 fit init # 8 mp
-fit init # 7 mp
 fit init # 4 mp
-fit init # 1 mp
 fit init # 2 mp
-fit init # 3 gj
-fit init # 6 gj
-fit init # 4 gj
-fit init # 8 gj
-fit init # 7 gj
-fit init # 0 gj
-fit init # 1 gj
-fit init # 9 gj
-fit init # 2 gj
-fit init # 5 gj
+fit init # 3 mp
+fit init # 9 mp
+fit init # 1 mp
+fit init # 0 mp
+fit init # 2 tn
+fit init # 5 tn
+fit init # 8 tn
+fit init # 0 tn
+fit init # 4 tn
+fit init # 7 tn
+fit init # 6 tn
+fit init # 9 tn
+fit init # 3 tn
+fit init # 1 tn
+fit init # 7 up
+fit init # 4 up
+fit init # 9 up
+fit init # 5 up
+fit init # 3 up
+fit init # 1 up
+fit init # 8 up
+fit init # 6 up
+fit init # 2 up
+fit init # 0 up
+fit init # 7 wb
+fit init # 2 wb
+fit init # 8 wb
+fit init # 5 wb
+fit init # 4 wb
+fit init # 1 wb
+fit init # 9 wb
+fit init # 3 wb
+fit init # 0 wb
+fit init # 6 wb
+fit init # 7 kl
+fit init # 9 kl
+fit init # 6 kl
+fit init # 0 kl
+fit init # 2 kl
+fit init # 8 kl
+fit init # 5 kl
+fit init # 1 kl
 fit init # 3 kl
 fit init # 4 kl
-fit init # 0 kl
-fit init # 6 kl
-fit init # 1 kl
-fit init # 8 kl
-fit init # 2 kl
-fit init # 5 kl
-fit init # 9 kl
-fit init # 7 kl
+fit init # 1 ga
+fit init # 8 ga
+fit init # 7 ga
+fit init # 9 ga
+fit init # 3 ga
+fit init # 2 ga
+fit init # 4 ga
+fit init # 5 ga
+fit init # 6 ga
+fit init # 0 ga
+fit init # 8 hr
+fit init # 5 hr
+fit init # 7 hr
+fit init # 6 hr
+fit init # 9 hr
+fit init # 0 hr
+fit init # 4 hr
+fit init # 3 hr
+fit init # 1 hr
+fit init # 2 hr
+fit init # 6 gj
+fit init # 1 gj
+fit init # 3 gj
+fit init # 5 gj
+fit init # 2 gj
+fit init # 4 gj
+fit init # 7 gj
+fit init # 8 gj
+fit init # 9 gj
+fit init # 0 gj
+fit init # 4 pb
+fit init # 5 pb
 fit init # 8 pb
 fit init # 9 pb
-fit init # 5 pb
+fit init # 3 pb
+fit init # 6 pb
+fit init # 1 pb
 fit init # 2 pb
 fit init # 7 pb
-fit init # 6 pb
 fit init # 0 pb
-fit init # 4 pb
-fit init # 1 pb
-fit init # 3 pb
-fit init # 9 mn
-fit init # 5 mn
-fit init # 7 mn
-fit init # 0 mn
-fit init # 6 mn
-fit init # 3 mn
 fit init # 1 mn
-fit init # 8 mn
+fit init # 5 mn
 fit init # 4 mn
+fit init # 7 mn
+fit init # 8 mn
+fit init # 3 mn
+fit init # 9 mn
 fit init # 2 mn
-an initial #1 loss=-0.7758459708770671
-an initial #2
-an initial #3 loss=-0.77805275559747
-an initial #4
-an initial #5
-an initial #6 loss=-0.7791917749223172
-an initial #7
-an initial #8
-an initial #9
-an initial #10 loss=-0.7799732861238298
-56.9 minutes in total for an
-
-ar initial #1 loss=-0.7326195651161598
-ar initial #2
+fit init # 6 mn
+fit init # 0 mn
+fit init # 3 hp
+fit init # 5 hp
+fit init # 8 hp
+fit init # 4 hp
+fit init # 1 hp
+fit init # 2 hp
+fit init # 6 hp
+fit init # 9 hp
+fit init # 0 hp
+fit init # 7 hp
+fit init # 5 or
+fit init # 4 or
+fit init # 7 or
+fit init # 2 or
+fit init # 0 or
+fit init # 9 or
+fit init # 8 or
+fit init # 6 or
+fit init # 1 or
+fit init # 3 or
+fit init # 1 ld
+fit init # 3 ld
+fit init # 7 ld
+fit init # 2 ld
+fit init # 4 ld
+fit init # 0 ld
+fit init # 5 ld
+fit init # 6 ld
+fit init # 8 ld
+fit init # 9 ld
+ar initial #1 loss=-0.7406854072529437
+ar initial #2 loss=-0.74496158005128
 ar initial #3
-ar initial #4 loss=-0.7344817691562425
+ar initial #4
 ar initial #5
 ar initial #6
 ar initial #7
 ar initial #8
 ar initial #9
 ar initial #10
-57.9 minutes in total for ar
+38.8 minutes in total for ar
 
-dn_dd initial #1 loss=-0.39254736034528315
-dn_dd initial #2 loss=-0.40297528057377463
+dn_dd initial #1 loss=-0.4126289960775499
+dn_dd initial #2
 dn_dd initial #3
-dn_dd initial #4 loss=-0.8430158908028896
+dn_dd initial #4
 dn_dd initial #5
-dn_dd initial #6
-dn_dd initial #7
-dn_dd initial #8 loss=-0.8515377954165653
+dn_dd initial #6 loss=-0.828914960040865
+dn_dd initial #7 loss=-0.873816861135862
+dn_dd initial #8
 dn_dd initial #9
-dn_dd initial #10 loss=-0.8526525053288251
-19.7 minutes in total for dn_dd
+dn_dd initial #10 loss=-0.8818665870447948
+15.3 minutes in total for dn_dd
 
-tr initial #1 loss=-0.9082355363817138
-tr initial #2
-tr initial #3
-tr initial #4
-tr initial #5 loss=-0.909874867635559
-tr initial #6
-tr initial #7 loss=-0.9099968445727599
-tr initial #8 loss=-0.9104733540694827
-tr initial #9
-tr initial #10 loss=-0.9128728362900224
-95.3 minutes in total for tr
+an initial #1 loss=-0.7946736695263481
+an initial #2 loss=-0.7953938820141339
+an initial #3 loss=-0.7964363432975045
+an initial #4
+an initial #5
+an initial #6
+an initial #7
+an initial #8 loss=-0.7967055002338668
+an initial #9
+an initial #10 loss=-0.7967404424954131
+74.1 minutes in total for an
 
-or initial #1 loss=-0.9661945470170545
-or initial #2 loss=-0.9672609048161177
-or initial #3
-or initial #4
-or initial #5
-or initial #6 loss=-0.9675478586613399
-or initial #7
-or initial #8 loss=-0.967759012592692
-or initial #9
-or initial #10
-94.6 minutes in total for or
+as initial #1 loss=-0.9755219534289932
+as initial #2
+as initial #3 loss=-0.976879724296515
+as initial #4
+as initial #5
+as initial #6
+as initial #7
+as initial #8 loss=-0.9777308817064662
+as initial #9
+as initial #10
+88.0 minutes in total for as
 
-jh initial #1 loss=-0.9788656681852805
-jh initial #2 loss=-0.9831354871838226
-jh initial #3
-jh initial #4
-jh initial #5
-jh initial #6
-jh initial #7
-jh initial #8
-jh initial #9
-jh initial #10
-97.6 minutes in total for jh
+mh initial #1 loss=-0.9893459866632518
+mh initial #2 loss=-0.9895059179326908
+mh initial #3
+mh initial #4
+mh initial #5
+mh initial #6 loss=-0.9896144291017427
+mh initial #7
+mh initial #8
+mh initial #9 loss=-0.9896923562874221
+mh initial #10
+89.8 minutes in total for mh
 
-ct initial #1 loss=-0.9878444198285141
+mz initial #1 loss=-0.9169998897392501
+mz initial #2
+mz initial #3 loss=-0.9192612626736703
+mz initial #4
+mz initial #5 loss=-0.9196951068736239
+mz initial #6
+mz initial #7
+mz initial #8
+mz initial #9
+mz initial #10
+92.2 minutes in total for mz
+
+ct initial #1 loss=-0.9930734672780068
 ct initial #2
-ct initial #3 loss=-0.9880143941239927
+ct initial #3 loss=-0.9931332604304428
 ct initial #4
-ct initial #5
+ct initial #5 loss=-0.9934014307351902
 ct initial #6
 ct initial #7
 ct initial #8
 ct initial #9
 ct initial #10
-98.0 minutes in total for ct
+92.6 minutes in total for ct
 
-nl initial #1 loss=-0.5588450297388466
-nl initial #2 loss=-0.5590529631415576
-nl initial #3
-nl initial #4 loss=-0.5591474245028419
-nl initial #5
+tr initial #1 loss=-0.9371243828942698
+tr initial #2 loss=-0.9392103497100186
+tr initial #3
+tr initial #4
+tr initial #5
+tr initial #6
+tr initial #7
+tr initial #8 loss=-0.9394552109901447
+tr initial #9
+tr initial #10
+87.4 minutes in total for tr
+
+py initial #1 loss=-0.9561484795423361
+py initial #2 loss=-0.9576951649272487
+py initial #3
+py initial #4 loss=-0.9579657394162496
+py initial #5
+py initial #6
+py initial #7
+py initial #8
+py initial #9
+py initial #10
+88.5 minutes in total for py
+
+nl initial #1 loss=-0.547024224540134
+nl initial #2
+nl initial #3 loss=-0.5488253102178781
+nl initial #4
+nl initial #5 loss=-0.5490912242589874
 nl initial #6
 nl initial #7
-nl initial #8 loss=-0.5595581896955039
-nl initial #9
-nl initial #10 loss=-0.5597455008698142
-98.6 minutes in total for nl
+nl initial #8
+nl initial #9 loss=-0.5512105120160727
+nl initial #10
+93.3 minutes in total for nl
 
-mz initial #1 loss=-0.9019775187137469
-mz initial #2
-mz initial #3
-mz initial #4
-mz initial #5
-mz initial #6
-mz initial #7 loss=-0.9021493864028889
-mz initial #8
-mz initial #9
-mz initial #10
-99.9 minutes in total for mz
-
-ch initial #1 loss=-0.9748020538212409
-ch initial #2 loss=-0.9748529158743731
-ch initial #3
-ch initial #4
-ch initial #5 loss=-0.975343813268646
-ch initial #6
-ch initial #7
-ch initial #8
-ch initial #9
-ch initial #10
-99.9 minutes in total for ch
-
-ut initial #1 loss=-0.9495609457645059
-ut initial #2 loss=-0.9562756111487708
-ut initial #3
-ut initial #4
-ut initial #5
-ut initial #6
-ut initial #7
-ut initial #8
-ut initial #9
-ut initial #10
-100.0 minutes in total for ut
-
-br initial #1 loss=-0.967551638378687
-br initial #2
-br initial #3 loss=-0.9686846036086185
+br initial #1 loss=-0.9886869804016847
+br initial #2 loss=-0.989396751191795
+br initial #3
 br initial #4
 br initial #5
 br initial #6
 br initial #7
 br initial #8
-br initial #9
+br initial #9 loss=-0.9894221024515103
 br initial #10
-100.1 minutes in total for br
+96.2 minutes in total for br
 
-wb initial #1 loss=-0.9771765909129332
-wb initial #2
-wb initial #3 loss=-0.978888029683638
-wb initial #4
-wb initial #5
-wb initial #6
-wb initial #7 loss=-0.9791338158270741
-wb initial #8
-wb initial #9
-wb initial #10
-100.3 minutes in total for wb
-
-ap initial #1 loss=-0.9804685451842619
-ap initial #2
-ap initial #3 loss=-0.9828513891634983
-ap initial #4
-ap initial #5 loss=-0.9829944094436234
-ap initial #6
-ap initial #7
-ap initial #8
-ap initial #9
-ap initial #10 loss=-0.9832862147149419
-99.3 minutes in total for ap
-
-sk initial #1 loss=-0.7602144704672351
-sk initial #2 loss=-0.7612126975296776
-sk initial #3 loss=-0.7623040657056411
-sk initial #4
-sk initial #5 loss=-0.7645851358637026
-sk initial #6
-sk initial #7
-sk initial #8
-sk initial #9
-sk initial #10 loss=-0.7668206531509189
-100.6 minutes in total for sk
-
-hr initial #1 loss=-0.9854707242573463
-hr initial #2 loss=-0.9854917122285087
-hr initial #3
-hr initial #4 loss=-0.9859266598193945
-hr initial #5
-hr initial #6 loss=-0.9863196041174216
-hr initial #7
-hr initial #8
-hr initial #9
-hr initial #10 loss=-0.9864726318638833
-101.1 minutes in total for hr
-
-as initial #1 loss=-0.9501234106041986
-as initial #2
-as initial #3 loss=-0.9509539979772688
-as initial #4 loss=-0.9521761199248125
-as initial #5 loss=-0.9550169629238467
-as initial #6
-as initial #7
-as initial #8
-as initial #9
-as initial #10
-101.2 minutes in total for as
-
-ml initial #1 loss=-0.8284676076625179
-ml initial #2 loss=-0.8327855783554691
-ml initial #3
-ml initial #4
-ml initial #5
-ml initial #6 loss=-0.8330951343128316
-ml initial #7
-ml initial #8
-ml initial #9
-ml initial #10
-101.2 minutes in total for ml
-
-py initial #1 loss=-0.9484490710285365
-py initial #2
-py initial #3 loss=-0.9484567079875597
-py initial #4 loss=-0.9488039211460708
-py initial #5
-py initial #6
-py initial #7
-py initial #8
-py initial #9
-py initial #10
-102.8 minutes in total for py
-
-ka initial #1 loss=-0.9891814398222029
-ka initial #2
-ka initial #3
-ka initial #4
-ka initial #5 loss=-0.989246554916925
-ka initial #6
-ka initial #7
-ka initial #8
-ka initial #9 loss=-0.9894719541162272
-ka initial #10
-102.8 minutes in total for ka
-
-up initial #1 loss=-0.98082755734934
-up initial #2 loss=-0.9816980531367283
-up initial #3
-up initial #4
-up initial #5
-up initial #6
-up initial #7
-up initial #8
-up initial #9
-up initial #10
-101.4 minutes in total for up
-
-rj initial #1 loss=-0.973050915169244
-rj initial #2 loss=-0.9807360864119985
-rj initial #3 loss=-0.9819977235588804
-rj initial #4
-rj initial #5 loss=-0.9820000354195546
-rj initial #6
-rj initial #7
-rj initial #8
-rj initial #9
-rj initial #10
-102.8 minutes in total for rj
-
-mh initial #1 loss=-0.9829299153801828
-mh initial #2 loss=-0.9846725167288217
-mh initial #3
-mh initial #4
-mh initial #5
-mh initial #6
-mh initial #7 loss=-0.9849720625441832
-mh initial #8
-mh initial #9
-mh initial #10
-102.4 minutes in total for mh
-
-dl initial #1 loss=-0.9853176980074854
-dl initial #2 loss=-0.9866536954028873
+dl initial #1 loss=-0.9913980300355849
+dl initial #2
 dl initial #3
-dl initial #4
-dl initial #5 loss=-0.9866888483703742
-dl initial #6
+dl initial #4 loss=-0.9914075830344105
+dl initial #5
+dl initial #6 loss=-0.9914535532406206
 dl initial #7
 dl initial #8
 dl initial #9
 dl initial #10
-103.1 minutes in total for dl
+95.5 minutes in total for dl
 
-tn initial #1 loss=-0.9825224824729077
-tn initial #2
-tn initial #3
-tn initial #4
-tn initial #5
-tn initial #6
-tn initial #7 loss=-0.982551857104411
-tn initial #8
-tn initial #9 loss=-0.9830270353888676
-tn initial #10 loss=-0.9831840424031209
-103.3 minutes in total for tn
-
-hp initial #1 loss=-0.9656218352309578
-hp initial #2 loss=-0.9675411158713887
-hp initial #3
-hp initial #4 loss=-0.9682833641880899
-hp initial #5
-hp initial #6
-hp initial #7
-hp initial #8
-hp initial #9
-hp initial #10
-103.4 minutes in total for hp
-
-jk initial #1 loss=-0.9765939174422339
-jk initial #2
-jk initial #3
-jk initial #4 loss=-0.9781971550797193
-jk initial #5
-jk initial #6
-jk initial #7 loss=-0.9786812142766883
-jk initial #8
-jk initial #9
-jk initial #10 loss=-0.9791024945508716
-103.4 minutes in total for jk
-
-ga initial #1 loss=-0.9520364546917995
-ga initial #2 loss=-0.9527384544886336
-ga initial #3
-ga initial #4
-ga initial #5
-ga initial #6
-ga initial #7
-ga initial #8 loss=-0.9529958540348171
-ga initial #9
-ga initial #10
-103.4 minutes in total for ga
-
-la initial #1 loss=-0.9017590964010527
-la initial #2 loss=-0.9026833765240562
-la initial #3
-la initial #4 loss=-0.9040439858716908
-la initial #5 loss=-0.9054811605322385
-la initial #6
-la initial #7
-la initial #8
-la initial #9
-la initial #10
-103.4 minutes in total for la
-
-ld initial #1 loss=-0.6200305199535207
-ld initial #2
-ld initial #3 loss=-0.620635978822393
-ld initial #4
-ld initial #5
-ld initial #6
-ld initial #7
-ld initial #8 loss=-0.6206692240110127
-ld initial #9
-ld initial #10
-103.5 minutes in total for ld
-
-tg initial #1 loss=-0.9818196412009652
-tg initial #2 loss=-0.9836484127284846
-tg initial #3
-tg initial #4
-tg initial #5
-tg initial #6
-tg initial #7 loss=-0.9837438434796472
-tg initial #8
-tg initial #9
-tg initial #10 loss=-0.9841329021820364
-103.9 minutes in total for tg
-
-mp initial #1 loss=-0.9893871891941698
-mp initial #2
-mp initial #3
-mp initial #4 loss=-0.9899426015802462
-mp initial #5
-mp initial #6 loss=-0.9901853364198583
-mp initial #7 loss=-0.990541242764728
-mp initial #8
-mp initial #9
-mp initial #10
-104.0 minutes in total for mp
-
-gj initial #1 loss=-0.981794617340623
-gj initial #2
-gj initial #3
-gj initial #4 loss=-0.9829651489706868
-gj initial #5
-gj initial #6
-gj initial #7
-gj initial #8
-gj initial #9 loss=-0.9831388123732034
-gj initial #10
-104.2 minutes in total for gj
-
-kl initial #1 loss=-0.8936747819175911
-kl initial #2
-kl initial #3
-kl initial #4
-kl initial #5
-kl initial #6
-kl initial #7
-kl initial #8
-kl initial #9
-kl initial #10
-104.5 minutes in total for kl
-
-pb initial #1 loss=-0.9855241228746883
-pb initial #2
-pb initial #3
-pb initial #4
-pb initial #5 loss=-0.9858163994729747
-pb initial #6
-pb initial #7
-pb initial #8
-pb initial #9
-pb initial #10
-105.0 minutes in total for pb
-
-mn initial #1 loss=-0.7387924044478408
-mn initial #2
-mn initial #3
-mn initial #4
-mn initial #5
-mn initial #6
-mn initial #7
-mn initial #8 loss=-0.7392773014614761
-mn initial #9
-mn initial #10 loss=-0.7393230910542639
-106.9 minutes in total for mn
-
-106.9 minutes for all states ending on 2021-04-11
-MT fitting init kl
-MT fitting init dl
-MT fitting init hr
-MT fitting init mh
-MT fitting init tg
-MT fitting init tn
-MT fitting init or
-MT fitting init ap
-MT fitting init up
-MT fitting init jk
-MT fitting init ka
-MT fitting init la
-MT fitting init pb
-MT fitting init ut
-MT fitting init py
-MT fitting init ch
-MT fitting init wb
-MT fitting init rj
-MT fitting init gj
-MT fitting init ct
-MT fitting init hp
-MT fitting init mp
-MT fitting init br
-MT fitting init mz
-MT fitting init an
-MT fitting init as
-MT fitting init ar
-MT fitting init tr
-MT fitting init jh
-MT fitting init ml
-MT fitting init dn_dd
-MT fitting init ld
-MT fitting init sk
-MT fitting init nl
-MT fitting init mn
-MT fitting init ga
-fit init # 7 ar
-fit init # 6 ar
-fit init # 8 ar
-fit init # 9 ar
-fit init # 0 ar
-fit init # 5 ar
-fit init # 3 ar
-fit init # 1 ar
-fit init # 2 ar
-fit init # 4 ar
-fit init # 3 sk
-fit init # 5 sk
-fit init # 8 sk
-fit init # 2 sk
-fit init # 1 sk
-fit init # 6 sk
-fit init # 9 sk
-fit init # 0 sk
-fit init # 7 sk
-fit init # 4 sk
-fit init # 2 as
-fit init # 7 as
-fit init # 9 as
-fit init # 8 as
-fit init # 5 as
-fit init # 3 as
-fit init # 1 as
-fit init # 4 as
-fit init # 6 as
-fit init # 0 as
-fit init # 1 mz
-fit init # 8 mz
-fit init # 4 mz
-fit init # 2 mz
-fit init # 0 mz
-fit init # 5 mz
-fit init # 7 mz
-fit init # 9 mz
-fit init # 6 mz
-fit init # 3 mz
-fit init # 2 mn
-fit init # 6 mn
-fit init # 8 mn
-fit init # 5 mn
-fit init # 9 mn
-fit init # 1 mn
-fit init # 3 mn
-fit init # 4 mn
-fit init # 7 mn
-fit init # 0 mn
-fit init # 0 tr
-fit init # 6 tr
-fit init # 8 tr
-fit init # 3 tr
-fit init # 1 tr
-fit init # 7 tr
-fit init # 9 tr
-fit init # 2 tr
-fit init # 4 tr
-fit init # 5 tr
-fit init # 3 ml
-fit init # 2 ml
-fit init # 4 ml
-fit init # 0 ml
-fit init # 6 ml
-fit init # 7 ml
-fit init # 5 ml
-fit init # 9 ml
-fit init # 8 ml
-fit init # 1 ml
-fit init # 5 br
-fit init # 7 br
-fit init # 1 br
-fit init # 3 br
-fit init # 4 br
-fit init # 6 br
-fit init # 9 br
-fit init # 0 br
-fit init # 2 br
-fit init # 8 br
-fit init # 2 nl
-fit init # 3 nl
-fit init # 8 nl
-fit init # 5 nl
-fit init # 0 nl
-fit init # 6 nl
-fit init # 4 nl
-fit init # 7 nl
-fit init # 1 nl
-fit init # 9 nl
-fit init # 9 ka
-fit init # 2 ka
-fit init # 6 ka
-fit init # 5 ka
-fit init # 0 ka
-fit init # 7 ka
-fit init # 4 ka
-fit init # 3 ka
-fit init # 1 ka
-fit init # 8 ka
-fit init # 8 ap
-fit init # 5 ap
-fit init # 9 ap
-fit init # 7 ap
-fit init # 1 ap
-fit init # 0 ap
-fit init # 3 ap
-fit init # 6 ap
-fit init # 2 ap
-fit init # 4 ap
-fit init # 2 jh
-fit init # 5 jh
-fit init # 9 jh
-fit init # 7 jh
-fit init # 1 jh
-fit init # 8 jh
-fit init # 6 jh
-fit init # 3 jh
-fit init # 4 jh
-fit init # 0 jh
-fit init # 6 hr
-fit init # 7 hr
-fit init # 8 hr
-fit init # 5 hr
-fit init # 0 hr
-fit init # 4 hr
-fit init # 9 hr
-fit init # 2 hr
-fit init # 1 hr
-fit init # 3 hr
-fit init # 2 an
-fit init # 4 an
-fit init # 1 an
-fit init # 6 an
-fit init # 9 an
-fit init # 3 an
-fit init # 7 an
-fit init # 8 an
-fit init # 5 an
-fit init # 0 an
-fit init # 2 gj
-fit init # 7 gj
-fit init # 5 gj
-fit init # 4 gj
-fit init # 9 gj
-fit init # 0 gj
-fit init # 1 gj
-fit init # 8 gj
-fit init # 6 gj
-fit init # 3 gj
-fit init # 4 ct
-fit init # 8 ct
-fit init # 3 ct
-fit init # 9 ct
-fit init # 1 ct
-fit init # 7 ct
-fit init # 5 ct
-fit init # 6 ct
-fit init # 2 ct
-fit init # 0 ct
-fit init # 8 mp
-fit init # 9 mp
-fit init # 6 mp
-fit init # 5 mp
-fit init # 2 mp
-fit init # 3 mp
-fit init # 1 mp
-fit init # 7 mp
-fit init # 4 mp
-fit init # 0 mp
-fit init # 6 dn_dd
-fit init # 8 dn_dd
-fit init # 7 dn_dd
-fit init # 4 dn_dd
-fit init # 5 dn_dd
-fit init # 3 dn_dd
-fit init # 9 dn_dd
-fit init # 0 dn_dd
-fit init # 2 dn_dd
-fit init # 1 dn_dd
-fit init # 6 ch
-fit init # 5 ch
-fit init # 4 ch
-fit init # 9 ch
-fit init # 3 ch
-fit init # 1 ch
-fit init # 0 ch
-fit init # 2 ch
-fit init # 8 ch
-fit init # 7 ch
-fit init # 9 rj
-fit init # 5 rj
-fit init # 1 rj
-fit init # 8 rj
-fit init # 4 rj
-fit init # 3 rj
-fit init # 2 rj
-fit init # 6 rj
-fit init # 7 rj
-fit init # 0 rj
-fit init # 5 ut
-fit init # 6 ut
-fit init # 1 ut
-fit init # 7 ut
-fit init # 9 ut
-fit init # 3 ut
-fit init # 4 ut
-fit init # 8 ut
-fit init # 2 ut
-fit init # 0 ut
-fit init # 9 up
-fit init # 7 up
-fit init # 3 up
-fit init # 5 up
-fit init # 1 up
-fit init # 4 up
-fit init # 6 up
-fit init # 2 up
-fit init # 0 up
-fit init # 8 up
-fit init # 3 or
-fit init # 9 or
-fit init # 1 or
-fit init # 2 or
-fit init # 6 or
-fit init # 8 or
-fit init # 7 or
-fit init # 0 or
-fit init # 5 or
-fit init # 4 or
-fit init # 5 pb
-fit init # 9 pb
-fit init # 7 pb
-fit init # 3 pb
-fit init # 1 pb
-fit init # 6 pb
-fit init # 2 pb
-fit init # 4 pb
-fit init # 0 pb
-fit init # 8 pb
-fit init # 1 ga
-fit init # 6 ga
-fit init # 5 ga
-fit init # 2 ga
-fit init # 4 ga
-fit init # 0 ga
-fit init # 8 ga
-fit init # 7 ga
-fit init # 9 ga
-fit init # 3 ga
-fit init # 9 tn
-fit init # 8 tn
-fit init # 6 tn
-fit init # 4 tn
-fit init # 0 tn
-fit init # 5 tn
-fit init # 1 tn
-fit init # 3 tn
-fit init # 7 tn
-fit init # 2 tn
-fit init # 2 tg
-fit init # 7 tg
-fit init # 8 tg
-fit init # 9 tg
-fit init # 5 tg
-fit init # 3 tg
-fit init # 1 tg
-fit init # 6 tg
-fit init # 0 tg
-fit init # 4 tg
-fit init # 0 dl
-fit init # 2 dl
-fit init # 8 dl
-fit init # 4 dl
-fit init # 5 dl
-fit init # 9 dl
-fit init # 6 dl
-fit init # 3 dl
-fit init # 7 dl
-fit init # 1 dl
-fit init # 5 mh
-fit init # 0 mh
-fit init # 2 mh
-fit init # 8 mh
-fit init # 9 mh
-fit init # 7 mh
-fit init # 6 mh
-fit init # 4 mh
-fit init # 1 mh
-fit init # 3 mh
-fit init # 6 la
-fit init # 9 la
-fit init # 4 la
-fit init # 3 la
-fit init # 8 la
-fit init # 5 la
-fit init # 7 la
-fit init # 0 la
-fit init # 1 la
-fit init # 2 la
-fit init # 9 jk
-fit init # 6 jk
-fit init # 1 jk
-fit init # 2 jk
-fit init # 5 jk
-fit init # 8 jk
-fit init # 3 jk
-fit init # 4 jk
-fit init # 7 jk
-fit init # 0 jk
-fit init # 9 hp
-fit init # 3 hp
-fit init # 5 hp
-fit init # 8 hp
-fit init # 4 hp
-fit init # 6 hp
-fit init # 1 hp
-fit init # 7 hp
-fit init # 0 hp
-fit init # 2 hp
-fit init # 6 py
-fit init # 1 py
-fit init # 4 py
-fit init # 0 py
-fit init # 9 py
-fit init # 5 py
-fit init # 8 py
-fit init # 3 py
-fit init # 7 py
-fit init # 2 py
-fit init # 8 wb
-fit init # 7 wb
-fit init # 1 wb
-fit init # 5 wb
-fit init # 9 wb
-fit init # 0 wb
-fit init # 4 wb
-fit init # 3 wb
-fit init # 2 wb
-fit init # 6 wb
-fit init # 7 ld
-fit init # 5 ld
-fit init # 0 ld
-fit init # 3 ld
-fit init # 9 ld
-fit init # 1 ld
-fit init # 6 ld
-fit init # 8 ld
-fit init # 4 ld
-fit init # 2 ld
-fit init # 7 kl
-fit init # 8 kl
-fit init # 6 kl
-fit init # 1 kl
-fit init # 9 kl
-fit init # 3 kl
-fit init # 5 kl
-fit init # 0 kl
-fit init # 2 kl
-fit init # 4 kl
-sk initial #1 loss=-0.8337921224305024
-sk initial #2 loss=-0.8376916827688918
-sk initial #3
-sk initial #4
-sk initial #5
-sk initial #6
-sk initial #7
-sk initial #8
-sk initial #9 loss=-0.8382789440131908
-sk initial #10 loss=-0.8385936227385765
-98.2 minutes in total for sk
-
-ar initial #1 loss=-0.8816983425324081
-ar initial #2 loss=-0.8830136010192392
-ar initial #3 loss=-0.8851689233517871
-ar initial #4
-ar initial #5
-ar initial #6
-ar initial #7
-ar initial #8
-ar initial #9
-ar initial #10 loss=-0.8856536262422323
-41.7 minutes in total for ar
-
-mz initial #1 loss=-0.917575699848552
-mz initial #2 loss=-0.9176236718248701
-mz initial #3 loss=-0.91812951449473
-mz initial #4 loss=-0.919631745564353
-mz initial #5
-mz initial #6 loss=-0.9197978213101287
-mz initial #7
-mz initial #8
-mz initial #9
-mz initial #10 loss=-0.9205066985155583
-101.9 minutes in total for mz
-
-tr initial #1 loss=-0.8443223257486169
-tr initial #2
-tr initial #3
-tr initial #4
-tr initial #5
-tr initial #6 loss=-0.8447963228965182
-tr initial #7
-tr initial #8
-tr initial #9
-tr initial #10
-103.9 minutes in total for tr
-
-as initial #1 loss=-0.9536639474946551
-as initial #2
-as initial #3
-as initial #4
-as initial #5
-as initial #6
-as initial #7
-as initial #8 loss=-0.9538810875405834
-as initial #9
-as initial #10
-101.0 minutes in total for as
-
-ml initial #1 loss=-0.9440902505784432
-ml initial #2
-ml initial #3
-ml initial #4
-ml initial #5
-ml initial #6
-ml initial #7
-ml initial #8
-ml initial #9
-ml initial #10 loss=-0.9441374822603592
-104.6 minutes in total for ml
-
-mn initial #1 loss=-0.9061652582338539
-mn initial #2 loss=-0.9072382581565387
-mn initial #3
-mn initial #4 loss=-0.9101416489874581
-mn initial #5
-mn initial #6
-mn initial #7
-mn initial #8 loss=-0.9103449103579648
-mn initial #9
-mn initial #10
-102.4 minutes in total for mn
-
-br initial #1 loss=-0.9818612397765735
-br initial #2 loss=-0.9828516607288235
-br initial #3
-br initial #4 loss=-0.9830216689745845
-br initial #5 loss=-0.9836209137962528
-br initial #6
-br initial #7
-br initial #8
-br initial #9
-br initial #10
-104.8 minutes in total for br
-
-nl initial #1 loss=-0.6392433964200143
-nl initial #2
-nl initial #3
-nl initial #4 loss=-0.6397126192599656
-nl initial #5
-nl initial #6
-nl initial #7
-nl initial #8
-nl initial #9 loss=-0.6398526475341507
-nl initial #10
-105.2 minutes in total for nl
-
-ka initial #1 loss=-0.9845685224447175
-ka initial #2 loss=-0.9848526810327882
-ka initial #3
-ka initial #4
-ka initial #5
-ka initial #6
-ka initial #7
-ka initial #8
-ka initial #9
-ka initial #10
-106.6 minutes in total for ka
-
-ap initial #1 loss=-0.980245476484566
-ap initial #2 loss=-0.9853743743948259
-ap initial #3
-ap initial #4
-ap initial #5
-ap initial #6
-ap initial #7
-ap initial #8
-ap initial #9
-ap initial #10
-106.9 minutes in total for ap
-
-jh initial #1 loss=-0.9935659167443243
-jh initial #2
-jh initial #3
-jh initial #4
-jh initial #5
-jh initial #6
-jh initial #7
-jh initial #8
-jh initial #9
-jh initial #10
-107.1 minutes in total for jh
-
-hr initial #1 loss=-0.9832245753550611
-hr initial #2
-hr initial #3
-hr initial #4
-hr initial #5
-hr initial #6 loss=-0.9839940942093354
-hr initial #7
-hr initial #8
-hr initial #9
-hr initial #10
-107.2 minutes in total for hr
-
-an initial #1 loss=-0.8701208726541969
-an initial #2 loss=-0.8710126737292017
-an initial #3
-an initial #4
-an initial #5
-an initial #6
-an initial #7 loss=-0.8721039072182148
-an initial #8
-an initial #9
-an initial #10
-107.3 minutes in total for an
-
-gj initial #1 loss=-0.9894803960727164
-gj initial #2
-gj initial #3 loss=-0.9901734609905718
-gj initial #4
-gj initial #5 loss=-0.9901789518396554
-gj initial #6
-gj initial #7
-gj initial #8
-gj initial #9
-gj initial #10
-107.5 minutes in total for gj
-
-ct initial #1 loss=-0.9935296718300775
-ct initial #2 loss=-0.9935843821198661
-ct initial #3
-ct initial #4 loss=-0.993694068494243
-ct initial #5 loss=-0.9938082365229292
-ct initial #6
-ct initial #7
-ct initial #8
-ct initial #9
-ct initial #10
-107.7 minutes in total for ct
-
-mp initial #1 loss=-0.9871261217557055
-mp initial #2 loss=-0.9895439669901511
-mp initial #3
-mp initial #4
-mp initial #5
-mp initial #6
-mp initial #7
-mp initial #8
-mp initial #9
-mp initial #10
-108.1 minutes in total for mp
-
-dn_dd initial #1 loss=-0.923885166095518
-dn_dd initial #2
-dn_dd initial #3
-dn_dd initial #4
-dn_dd initial #5
-dn_dd initial #6
-dn_dd initial #7
-dn_dd initial #8
-dn_dd initial #9
-dn_dd initial #10
-108.3 minutes in total for dn_dd
-
-ch initial #1 loss=-0.9811761511189195
-ch initial #2
-ch initial #3
-ch initial #4
-ch initial #5 loss=-0.9812746112213475
-ch initial #6 loss=-0.981379160609457
-ch initial #7
-ch initial #8 loss=-0.9815184854462715
-ch initial #9
-ch initial #10 loss=-0.9817613271391151
-108.7 minutes in total for ch
-
-rj initial #1 loss=-0.9878442009371126
-rj initial #2 loss=-0.992044365936145
-rj initial #3
-rj initial #4
-rj initial #5 loss=-0.9921244491176789
-rj initial #6
-rj initial #7
-rj initial #8
-rj initial #9
-rj initial #10 loss=-0.9925882817051074
-109.1 minutes in total for rj
-
-ut initial #1 loss=-0.9854615632976848
-ut initial #2
-ut initial #3 loss=-0.985811676648087
-ut initial #4
-ut initial #5
-ut initial #6 loss=-0.9861711603883374
-ut initial #7
-ut initial #8 loss=-0.9871785113254345
-ut initial #9
-ut initial #10
-109.2 minutes in total for ut
-
-up initial #1 loss=-0.9890083345881046
-up initial #2 loss=-0.9922105907635015
-up initial #3
-up initial #4
-up initial #5
-up initial #6
-up initial #7
-up initial #8
-up initial #9
-up initial #10
-109.4 minutes in total for up
-
-or initial #1 loss=-0.9831372653751395
-or initial #2 loss=-0.9857993011538814
-or initial #3
-or initial #4
-or initial #5
-or initial #6
-or initial #7
-or initial #8 loss=-0.9870217985277389
-or initial #9
-or initial #10
-110.1 minutes in total for or
-
-pb initial #1 loss=-0.9811850083966579
-pb initial #2
-pb initial #3 loss=-0.9815136416274332
-pb initial #4
-pb initial #5
-pb initial #6
-pb initial #7
-pb initial #8
-pb initial #9
-pb initial #10
-110.2 minutes in total for pb
-
-ga initial #1 loss=-0.9680214182720404
-ga initial #2
-ga initial #3 loss=-0.9680415700698636
-ga initial #4
-ga initial #5
-ga initial #6
-ga initial #7
-ga initial #8 loss=-0.9682333141026171
-ga initial #9 loss=-0.9682595798094527
-ga initial #10
-110.3 minutes in total for ga
-
-tn initial #1 loss=-0.9923668628727552
-tn initial #2
-tn initial #3 loss=-0.9927553091597091
-tn initial #4
-tn initial #5 loss=-0.9927812645227413
-tn initial #6
-tn initial #7 loss=-0.9932269017866908
-tn initial #8
-tn initial #9 loss=-0.9932709106104683
-tn initial #10
-110.4 minutes in total for tn
-
-tg initial #1 loss=-0.9779248390494807
-tg initial #2 loss=-0.9787383781670108
-tg initial #3 loss=-0.9788399407886131
-tg initial #4 loss=-0.9791305112886896
-tg initial #5
+tg initial #1 loss=-0.9917861306629037
+tg initial #2
+tg initial #3 loss=-0.9918002490610517
+tg initial #4 loss=-0.9922851918101496
+tg initial #5 loss=-0.9926608499201374
 tg initial #6
 tg initial #7
 tg initial #8
 tg initial #9
 tg initial #10
-110.4 minutes in total for tg
+96.3 minutes in total for tg
 
-dl initial #1 loss=-0.9894442901339474
-dl initial #2
-dl initial #3
-dl initial #4
-dl initial #5
-dl initial #6
-dl initial #7
-dl initial #8 loss=-0.9896647876975945
-dl initial #9
-dl initial #10
-110.6 minutes in total for dl
+rj initial #1 loss=-0.9912181426301061
+rj initial #2 loss=-0.991277470890672
+rj initial #3
+rj initial #4
+rj initial #5
+rj initial #6
+rj initial #7
+rj initial #8
+rj initial #9
+rj initial #10
+94.7 minutes in total for rj
 
-mh initial #1 loss=-0.9875790933349186
-mh initial #2 loss=-0.988563701081164
-mh initial #3
-mh initial #4
-mh initial #5
-mh initial #6
-mh initial #7 loss=-0.9888348553825921
-mh initial #8
-mh initial #9
-mh initial #10
-110.9 minutes in total for mh
-
-la initial #1 loss=-0.9384309534606873
-la initial #2 loss=-0.9422204826217013
-la initial #3
-la initial #4
-la initial #5
-la initial #6 loss=-0.9427103615216512
-la initial #7
-la initial #8
-la initial #9
-la initial #10
-111.0 minutes in total for la
-
-jk initial #1 loss=-0.9830881187260384
-jk initial #2 loss=-0.9836665513014491
-jk initial #3
-jk initial #4
-jk initial #5
-jk initial #6 loss=-0.9843208988712274
-jk initial #7 loss=-0.9848291555614442
-jk initial #8
-jk initial #9
-jk initial #10 loss=-0.9852202072230662
-111.0 minutes in total for jk
-
-hp initial #1 loss=-0.9622871821252192
-hp initial #2 loss=-0.9639190857124929
-hp initial #3
-hp initial #4 loss=-0.9639310927995743
-hp initial #5 loss=-0.9643255793825269
-hp initial #6 loss=-0.9643281139836396
-hp initial #7
-hp initial #8 loss=-0.9644130628957664
-hp initial #9
-hp initial #10
-111.2 minutes in total for hp
-
-py initial #1 loss=-0.9634214095558106
-py initial #2
-py initial #3
-py initial #4
-py initial #5
-py initial #6
-py initial #7
-py initial #8
-py initial #9
-py initial #10
-111.5 minutes in total for py
-
-wb initial #1 loss=-0.9933748928512027
-wb initial #2
-wb initial #3 loss=-0.9934687399702038
-wb initial #4
-wb initial #5
-wb initial #6
-wb initial #7
-wb initial #8
-wb initial #9 loss=-0.9936044128496754
-wb initial #10
-111.5 minutes in total for wb
-
-kl initial #1 loss=-0.9605821580317738
-kl initial #2
-kl initial #3
-kl initial #4
-kl initial #5
-kl initial #6
-kl initial #7
-kl initial #8
-kl initial #9
-kl initial #10
-112.5 minutes in total for kl
-
-ld initial #1 loss=-0.7735497128008403
-ld initial #2 loss=-0.7767988643457736
-ld initial #3
-ld initial #4 loss=-0.7829291263209419
-ld initial #5
-ld initial #6
-ld initial #7
-ld initial #8 loss=-0.7834407100111603
-ld initial #9
-ld initial #10
-111.9 minutes in total for ld
-
-112.539 minutes for all states ending on 2021-04-18
-MT fitting init hr
-MT fitting init tg
-MT fitting init kl
-MT fitting init rj
-MT fitting init dl
-MT fitting init up
-MT fitting init wb
-MT fitting init ut
-MT fitting init ap
-MT fitting init pb
-MT fitting init py
-MT fitting init gj
-MT fitting init ch
-MT fitting init br
-MT fitting init ct
-MT fitting init mp
-MT fitting init an
-MT fitting init jh
-MT fitting init ar
-MT fitting init as
-MT fitting init mz
-MT fitting init ga
-MT fitting init tr
-MT fitting init ml
-MT fitting init nl
-MT fitting init sk
-MT fitting init dn_dd
-MT fitting init ld
-MT fitting init ka
-MT fitting init jk
-MT fitting init mh
-MT fitting init la
-MT fitting init or
-MT fitting init tn
-MT fitting init mn
-MT fitting init hp
-fit init # 8 ar
-fit init # 5 ar
-fit init # 7 ar
-fit init # 0 ar
-fit init # 9 ar
-fit init # 4 ar
-fit init # 1 ar
-fit init # 3 ar
-fit init # 2 ar
-fit init # 6 ar
-fit init # 7 mn
-fit init # 2 mn
-fit init # 9 mn
-fit init # 1 mn
-fit init # 6 mn
-fit init # 0 mn
-fit init # 3 mn
-fit init # 4 mn
-fit init # 5 mn
-fit init # 8 mn
-fit init # 7 or
-fit init # 5 or
-fit init # 9 or
-fit init # 1 or
-fit init # 0 or
-fit init # 4 or
-fit init # 2 or
-fit init # 8 or
-fit init # 6 or
-fit init # 3 or
-fit init # 6 mh
-fit init # 1 mh
-fit init # 2 mh
-fit init # 8 mh
-fit init # 7 mh
-fit init # 9 mh
-fit init # 3 mh
-fit init # 5 mh
-fit init # 0 mh
-fit init # 4 mh
-fit init # 7 ml
-fit init # 5 ml
-fit init # 3 ml
-fit init # 4 ml
-fit init # 2 ml
-fit init # 8 ml
-fit init # 6 ml
-fit init # 1 ml
-fit init # 0 ml
-fit init # 9 ml
-fit init # 9 la
-fit init # 2 la
-fit init # 7 la
-fit init # 5 la
-fit init # 8 la
-fit init # 3 la
-fit init # 6 la
-fit init # 4 la
-fit init # 0 la
-fit init # 1 la
-fit init # 4 ct
-fit init # 7 ct
-fit init # 3 ct
-fit init # 8 ct
-fit init # 2 ct
-fit init # 1 ct
-fit init # 5 ct
-fit init # 9 ct
-fit init # 6 ct
-fit init # 0 ct
-fit init # 9 ld
-fit init # 1 ld
-fit init # 5 ld
-fit init # 4 ld
-fit init # 0 ld
-fit init # 2 ld
-fit init # 7 ld
-fit init # 6 ld
-fit init # 8 ld
-fit init # 3 ld
-fit init # 3 up
-fit init # 9 up
-fit init # 6 up
-fit init # 2 up
-fit init # 5 up
-fit init # 7 up
-fit init # 1 up
-fit init # 4 up
-fit init # 8 up
-fit init # 0 up
-fit init # 7 jk
-fit init # 2 jk
-fit init # 6 jk
-fit init # 9 jk
-fit init # 8 jk
-fit init # 4 jk
-fit init # 5 jk
-fit init # 3 jk
-fit init # 1 jk
-fit init # 0 jk
-fit init # 3 dn_dd
-fit init # 5 dn_dd
-fit init # 7 dn_dd
-fit init # 9 dn_dd
-fit init # 2 dn_dd
-fit init # 8 dn_dd
-fit init # 1 dn_dd
-fit init # 0 dn_dd
-fit init # 6 dn_dd
-fit init # 4 dn_dd
-fit init # 4 mz
-fit init # 0 mz
-fit init # 2 mz
-fit init # 1 mz
-fit init # 7 mz
-fit init # 8 mz
-fit init # 5 mz
-fit init # 3 mz
-fit init # 9 mz
-fit init # 6 mz
-fit init # 9 jh
-fit init # 1 jh
-fit init # 0 jh
-fit init # 5 jh
-fit init # 8 jh
-fit init # 4 jh
-fit init # 6 jh
-fit init # 3 jh
-fit init # 7 jh
-fit init # 2 jh
-fit init # 7 dl
-fit init # 6 dl
-fit init # 8 dl
-fit init # 9 dl
-fit init # 4 dl
-fit init # 3 dl
-fit init # 1 dl
-fit init # 2 dl
-fit init # 0 dl
-fit init # 5 dl
-fit init # 5 ka
-fit init # 4 ka
-fit init # 6 ka
-fit init # 8 ka
-fit init # 0 ka
-fit init # 1 ka
-fit init # 9 ka
-fit init # 2 ka
-fit init # 7 ka
-fit init # 3 ka
-fit init # 4 tr
-fit init # 9 tr
-fit init # 3 tr
-fit init # 6 tr
-fit init # 7 tr
-fit init # 8 tr
-fit init # 5 tr
-fit init # 0 tr
-fit init # 1 tr
-fit init # 2 tr
-fit init # 7 nl
-fit init # 0 nl
-fit init # 8 nl
-fit init # 4 nl
-fit init # 3 nl
-fit init # 2 nl
-fit init # 9 nl
-fit init # 1 nl
-fit init # 6 nl
-fit init # 5 nl
-fit init # 4 sk
-fit init # 7 sk
-fit init # 9 sk
-fit init # 2 sk
-fit init # 1 sk
-fit init # 3 sk
-fit init # 6 sk
-fit init # 0 sk
-fit init # 5 sk
-fit init # 8 sk
-fit init # 5 wb
-fit init # 7 wb
-fit init # 0 wb
-fit init # 2 wb
-fit init # 8 wb
-fit init # 6 wb
-fit init # 3 wb
-fit init # 4 wb
-fit init # 9 wb
-fit init # 1 wb
-fit init # 3 ap
-fit init # 8 ap
-fit init # 7 ap
-fit init # 6 ap
-fit init # 9 ap
-fit init # 5 ap
-fit init # 4 ap
-fit init # 1 ap
-fit init # 0 ap
-fit init # 2 ap
-fit init # 8 ut
-fit init # 6 ut
-fit init # 7 ut
-fit init # 0 ut
-fit init # 5 ut
-fit init # 4 ut
-fit init # 9 ut
-fit init # 3 ut
-fit init # 1 ut
-fit init # 2 ut
-fit init # 3 ch
-fit init # 7 ch
-fit init # 6 ch
-fit init # 5 ch
-fit init # 1 ch
-fit init # 0 ch
-fit init # 2 ch
-fit init # 4 ch
-fit init # 9 ch
-fit init # 8 ch
-fit init # 3 gj
-fit init # 9 gj
-fit init # 2 gj
-fit init # 6 gj
-fit init # 1 gj
-fit init # 5 gj
-fit init # 0 gj
-fit init # 7 gj
-fit init # 4 gj
-fit init # 8 gj
-fit init # 6 an
-fit init # 1 an
-fit init # 9 an
-fit init # 3 an
-fit init # 4 an
-fit init # 5 an
-fit init # 7 an
-fit init # 8 an
-fit init # 0 an
-fit init # 2 an
-fit init # 4 tn
-fit init # 6 tn
-fit init # 8 tn
-fit init # 2 tn
-fit init # 3 tn
-fit init # 9 tn
-fit init # 1 tn
-fit init # 7 tn
-fit init # 0 tn
-fit init # 5 tn
-fit init # 8 br
-fit init # 7 br
-fit init # 9 br
-fit init # 1 br
-fit init # 3 br
-fit init # 6 br
-fit init # 5 br
-fit init # 0 br
-fit init # 4 br
-fit init # 2 br
-fit init # 3 mp
-fit init # 8 mp
-fit init # 0 mp
-fit init # 4 mp
-fit init # 7 mp
-fit init # 9 mp
-fit init # 5 mp
-fit init # 2 mp
-fit init # 1 mp
-fit init # 6 mp
-fit init # 8 hp
-fit init # 5 hp
-fit init # 7 hp
-fit init # 9 hp
-fit init # 6 hp
-fit init # 0 hp
-fit init # 2 hp
-fit init # 4 hp
-fit init # 3 hp
-fit init # 1 hp
-fit init # 5 pb
-fit init # 0 pb
-fit init # 8 pb
-fit init # 1 pb
-fit init # 4 pb
-fit init # 9 pb
-fit init # 3 pb
-fit init # 6 pb
-fit init # 7 pb
-fit init # 2 pb
-fit init # 1 as
-fit init # 9 as
-fit init # 2 as
-fit init # 8 as
-fit init # 6 as
-fit init # 7 as
-fit init # 5 as
-fit init # 4 as
-fit init # 3 as
-fit init # 0 as
-fit init # 7 rj
-fit init # 9 rj
-fit init # 8 rj
-fit init # 3 rj
-fit init # 6 rj
-fit init # 0 rj
-fit init # 2 rj
-fit init # 1 rj
-fit init # 5 rj
-fit init # 4 rj
-fit init # 9 py
-fit init # 4 py
-fit init # 5 py
-fit init # 8 py
-fit init # 6 py
-fit init # 3 py
-fit init # 7 py
-fit init # 2 py
-fit init # 0 py
-fit init # 1 py
-fit init # 2 hr
-fit init # 8 hr
-fit init # 9 hr
-fit init # 1 hr
-fit init # 6 hr
-fit init # 0 hr
-fit init # 7 hr
-fit init # 4 hr
-fit init # 5 hr
-fit init # 3 hr
-fit init # 9 kl
-fit init # 1 kl
-fit init # 0 kl
-fit init # 4 kl
-fit init # 3 kl
-fit init # 5 kl
-fit init # 6 kl
-fit init # 8 kl
-fit init # 2 kl
-fit init # 7 kl
-fit init # 8 ga
-fit init # 7 ga
-fit init # 4 ga
-fit init # 9 ga
-fit init # 6 ga
-fit init # 1 ga
-fit init # 3 ga
-fit init # 2 ga
-fit init # 5 ga
-fit init # 0 ga
-fit init # 9 tg
-fit init # 5 tg
-fit init # 0 tg
-fit init # 8 tg
-fit init # 7 tg
-fit init # 2 tg
-fit init # 3 tg
-fit init # 6 tg
-fit init # 1 tg
-fit init # 4 tg
-ar initial #1 loss=-0.46739340031519233
-ar initial #2 loss=-0.9342583530733622
-ar initial #3
-ar initial #4
-ar initial #5 loss=-0.9395278242145801
-ar initial #6 loss=-0.9615507190223352
-ar initial #7
-ar initial #8
-ar initial #9 loss=-0.9617256803892598
-ar initial #10
-51.1 minutes in total for ar
-
-or initial #1 loss=-0.9894850848346556
-or initial #2 loss=-0.9906323856280562
-or initial #3
-or initial #4
-or initial #5
-or initial #6 loss=-0.9929948746080193
-or initial #7
-or initial #8
-or initial #9
-or initial #10
-118.2 minutes in total for or
-
-mn initial #1 loss=-0.9651501650866255
-mn initial #2
-mn initial #3
-mn initial #4
-mn initial #5
-mn initial #6
-mn initial #7
-mn initial #8
-mn initial #9
-mn initial #10
-116.2 minutes in total for mn
-
-sk initial #1 loss=-0.8675239401828452
-sk initial #2
-sk initial #3
-sk initial #4
-sk initial #5
-sk initial #6
-sk initial #7
-sk initial #8
-sk initial #9
-sk initial #10
-126.6 minutes in total for sk
-
-jk initial #1 loss=-0.9835650063641913
+jk initial #1 loss=-0.9851027516534601
 jk initial #2
-jk initial #3 loss=-0.9838555015650046
+jk initial #3
 jk initial #4
 jk initial #5
 jk initial #6
@@ -2111,130 +573,839 @@ jk initial #7
 jk initial #8
 jk initial #9
 jk initial #10
-124.2 minutes in total for jk
+95.7 minutes in total for jk
 
-up initial #1 loss=-0.996372480951321
-up initial #2
-up initial #3
-up initial #4 loss=-0.99667608004601
+sk initial #1 loss=-0.776572227268568
+sk initial #2
+sk initial #3 loss=-0.7773192088782784
+sk initial #4
+sk initial #5
+sk initial #6
+sk initial #7
+sk initial #8
+sk initial #9 loss=-0.7777187528716961
+sk initial #10
+96.4 minutes in total for sk
+
+ch initial #1 loss=-0.9808233172326964
+ch initial #2 loss=-0.9810474951428949
+ch initial #3 loss=-0.9814052155355676
+ch initial #4
+ch initial #5
+ch initial #6
+ch initial #7 loss=-0.9814161968683875
+ch initial #8
+ch initial #9
+ch initial #10 loss=-0.9816143478646984
+97.0 minutes in total for ch
+
+ut initial #1 loss=-0.964541013898806
+ut initial #2
+ut initial #3
+ut initial #4
+ut initial #5
+ut initial #6
+ut initial #7
+ut initial #8
+ut initial #9
+ut initial #10 loss=-0.9647794049443036
+97.3 minutes in total for ut
+
+jh initial #1 loss=-0.9932280148582243
+jh initial #2 loss=-0.9934199060642492
+jh initial #3
+jh initial #4
+jh initial #5
+jh initial #6
+jh initial #7
+jh initial #8 loss=-0.9934378589619923
+jh initial #9
+jh initial #10
+94.4 minutes in total for jh
+
+ap initial #1 loss=-0.9915498580817871
+ap initial #2 loss=-0.9920860227176852
+ap initial #3
+ap initial #4 loss=-0.9921690875252452
+ap initial #5 loss=-0.9922300523928991
+ap initial #6
+ap initial #7
+ap initial #8 loss=-0.9924611245934459
+ap initial #9
+ap initial #10
+97.5 minutes in total for ap
+
+ml initial #1 loss=-0.8572912604924595
+ml initial #2 loss=-0.8588980373492595
+ml initial #3
+ml initial #4
+ml initial #5 loss=-0.8589470814985903
+ml initial #6
+ml initial #7 loss=-0.8600626900906879
+ml initial #8
+ml initial #9
+ml initial #10
+93.9 minutes in total for ml
+
+mp initial #1 loss=-0.9961931633094295
+mp initial #2 loss=-0.9965629987513488
+mp initial #3 loss=-0.9966026714506623
+mp initial #4
+mp initial #5
+mp initial #6 loss=-0.9966029586253767
+mp initial #7
+mp initial #8
+mp initial #9 loss=-0.9966276857400316
+mp initial #10 loss=-0.9966334018819435
+97.6 minutes in total for mp
+
+up initial #1 loss=-0.9959167328623542
+up initial #2 loss=-0.9959167395230539
+up initial #3 loss=-0.9961897244306784
+up initial #4
 up initial #5
 up initial #6
 up initial #7
 up initial #8
 up initial #9
 up initial #10
-123.8 minutes in total for up
+97.7 minutes in total for up
 
-dn_dd initial #1 loss=-0.9152028784453912
-dn_dd initial #2 loss=-0.9159606617434466
-dn_dd initial #3
-dn_dd initial #4 loss=-0.9167518154398362
-dn_dd initial #5 loss=-0.9189802702202167
-dn_dd initial #6
-dn_dd initial #7
-dn_dd initial #8
-dn_dd initial #9
-dn_dd initial #10
-124.6 minutes in total for dn_dd
+tn initial #1 loss=-0.9922852625274848
+tn initial #2 loss=-0.9929947957094668
+tn initial #3
+tn initial #4
+tn initial #5
+tn initial #6
+tn initial #7
+tn initial #8 loss=-0.9931731224957966
+tn initial #9
+tn initial #10
+97.6 minutes in total for tn
 
-dl initial #1 loss=-0.9960198291836657
-dl initial #2 loss=-0.9964076297156049
-dl initial #3
-dl initial #4 loss=-0.9965032703736129
-dl initial #5
-dl initial #6 loss=-0.9965304094309914
-dl initial #7
-dl initial #8
-dl initial #9
-dl initial #10
-125.3 minutes in total for dl
-
-ut initial #1 loss=-0.975127002285712
-ut initial #2
-ut initial #3 loss=-0.9789665341073504
-ut initial #4
-ut initial #5
-ut initial #6
-ut initial #7
-ut initial #8 loss=-0.9796084128089576
-ut initial #9
-ut initial #10
-126.8 minutes in total for ut
-
-wb initial #1 loss=-0.9941015507662504
-wb initial #2
-wb initial #3 loss=-0.9942257935446687
+wb initial #1 loss=-0.9925079590304813
+wb initial #2 loss=-0.9925793278783803
+wb initial #3
 wb initial #4
 wb initial #5
 wb initial #6
 wb initial #7
 wb initial #8
 wb initial #9
-wb initial #10 loss=-0.9951733153563572
-126.7 minutes in total for wb
+wb initial #10
+98.1 minutes in total for wb
 
-ka initial #1 loss=-0.987425545846622
-ka initial #2 loss=-0.9890306921301414
+kl initial #1 loss=-0.9333232197542158
+kl initial #2
+kl initial #3
+kl initial #4
+kl initial #5 loss=-0.9337363593757622
+kl initial #6
+kl initial #7
+kl initial #8
+kl initial #9
+kl initial #10
+98.2 minutes in total for kl
+
+la initial #1 loss=-0.9291840348840346
+la initial #2
+la initial #3
+la initial #4
+la initial #5 loss=-0.9294493797373115
+la initial #6
+la initial #7
+la initial #8
+la initial #9
+la initial #10 loss=-0.9297212542309836
+96.8 minutes in total for la
+
+ga initial #1 loss=-0.9640836063979246
+ga initial #2 loss=-0.9645475959474832
+ga initial #3
+ga initial #4
+ga initial #5
+ga initial #6
+ga initial #7 loss=-0.9653122013312587
+ga initial #8
+ga initial #9
+ga initial #10
+98.3 minutes in total for ga
+
+hr initial #1 loss=-0.9912480300200934
+hr initial #2
+hr initial #3
+hr initial #4
+hr initial #5 loss=-0.9913110538602864
+hr initial #6
+hr initial #7
+hr initial #8 loss=-0.9913957362938588
+hr initial #9
+hr initial #10
+98.3 minutes in total for hr
+
+ka initial #1 loss=-0.9925339957040544
+ka initial #2
 ka initial #3
-ka initial #4 loss=-0.9898173279925613
-ka initial #5 loss=-0.9898862858856744
-ka initial #6
-ka initial #7
+ka initial #4
+ka initial #5
+ka initial #6 loss=-0.9926413941465136
+ka initial #7 loss=-0.9926446471633087
 ka initial #8
-ka initial #9 loss=-0.9899530485007962
+ka initial #9
 ka initial #10
-126.1 minutes in total for ka
+96.4 minutes in total for ka
 
-gj initial #1 loss=-0.9953664503206309
+gj initial #1 loss=-0.9917579603756436
 gj initial #2
-gj initial #3 loss=-0.9958571215164168
+gj initial #3 loss=-0.9918654239523549
 gj initial #4
-gj initial #5
+gj initial #5 loss=-0.9918713765711523
 gj initial #6
 gj initial #7
-gj initial #8 loss=-0.9961572825347853
+gj initial #8
 gj initial #9
 gj initial #10
-127.4 minutes in total for gj
+98.4 minutes in total for gj
 
-nl initial #1 loss=-0.8368651055939925
-nl initial #2 loss=-0.8401036301168678
-nl initial #3 loss=-0.8429026295350164
-nl initial #4
-nl initial #5
-nl initial #6
-nl initial #7
-nl initial #8 loss=-0.8436636272753083
-nl initial #9
-nl initial #10 loss=-0.8437720982449721
-126.5 minutes in total for nl
+pb initial #1 loss=-0.9903187777359582
+pb initial #2
+pb initial #3
+pb initial #4 loss=-0.9904097022163438
+pb initial #5
+pb initial #6 loss=-0.9904103767091809
+pb initial #7
+pb initial #8
+pb initial #9 loss=-0.9904263595252306
+pb initial #10
+98.4 minutes in total for pb
 
-an initial #1 loss=-0.9165361557099678
-an initial #2
-an initial #3
-an initial #4 loss=-0.9170171567496432
-an initial #5
-an initial #6
-an initial #7
-an initial #8 loss=-0.9174535675668221
-an initial #9
-an initial #10
-127.4 minutes in total for an
+mn initial #1 loss=-0.7744937023514031
+mn initial #2 loss=-0.7745895619775992
+mn initial #3 loss=-0.7764635285273926
+mn initial #4
+mn initial #5
+mn initial #6
+mn initial #7
+mn initial #8
+mn initial #9
+mn initial #10
+98.5 minutes in total for mn
 
-tn initial #1 loss=-0.9953666581522401
-tn initial #2
-tn initial #3
-tn initial #4 loss=-0.9955290099779046
-tn initial #5
-tn initial #6
-tn initial #7
-tn initial #8
-tn initial #9
-tn initial #10
-127.4 minutes in total for tn
+or initial #1 loss=-0.9834793203995024
+or initial #2 loss=-0.9836403319515422
+or initial #3
+or initial #4
+or initial #5 loss=-0.9836609065277421
+or initial #6 loss=-0.9836835922332157
+or initial #7 loss=-0.983692875321898
+or initial #8
+or initial #9 loss=-0.9837051064135974
+or initial #10
+98.6 minutes in total for or
 
-ap initial #1 loss=-0.98411390395704
-ap initial #2 loss=-0.9862421017674281
+hp initial #1 loss=-0.9789015998130124
+hp initial #2 loss=-0.9789548748363908
+hp initial #3
+hp initial #4
+hp initial #5
+hp initial #6 loss=-0.9789951820071061
+hp initial #7
+hp initial #8
+hp initial #9 loss=-0.9793788058456999
+hp initial #10
+98.6 minutes in total for hp
+
+ld initial #1 loss=-0.634248703242968
+ld initial #2 loss=-0.6432468826628837
+ld initial #3
+ld initial #4
+ld initial #5 loss=-0.6433021412168533
+ld initial #6
+ld initial #7
+ld initial #8 loss=-0.6438284929351374
+ld initial #9
+ld initial #10
+99.4 minutes in total for ld
+
+99.38 minutes for all states ending on 2021-04-11
+MT fitting init kl
+MT fitting init dl
+MT fitting init tg
+MT fitting init hr
+MT fitting init jk
+MT fitting init rj
+MT fitting init ka
+MT fitting init up
+MT fitting init py
+MT fitting init or
+MT fitting init wb
+MT fitting init mh
+MT fitting init ch
+MT fitting init tn
+MT fitting init la
+MT fitting init ct
+MT fitting init ut
+MT fitting init gj
+MT fitting init hp
+MT fitting init mn
+MT fitting init mp
+MT fitting init br
+MT fitting init as
+MT fitting init jh
+MT fitting init ga
+MT fitting init an
+MT fitting init mz
+MT fitting init ar
+MT fitting init dn_dd
+MT fitting init sk
+MT fitting init tr
+MT fitting init ml
+MT fitting init nl
+MT fitting init ld
+MT fitting init ap
+MT fitting init pb
+fit init # 3 ar
+fit init # 4 ar
+fit init # 9 ar
+fit init # 0 ar
+fit init # 5 ar
+fit init # 7 ar
+fit init # 2 ar
+fit init # 1 ar
+fit init # 6 ar
+fit init # 8 ar
+fit init # 3 tr
+fit init # 9 tr
+fit init # 1 tr
+fit init # 0 tr
+fit init # 7 tr
+fit init # 4 tr
+fit init # 2 tr
+fit init # 6 tr
+fit init # 5 tr
+fit init # 8 tr
+fit init # 5 jh
+fit init # 4 jh
+fit init # 3 jh
+fit init # 7 jh
+fit init # 8 jh
+fit init # 0 jh
+fit init # 6 jh
+fit init # 9 jh
+fit init # 1 jh
+fit init # 2 jh
+fit init # 6 mz
+fit init # 7 mz
+fit init # 8 mz
+fit init # 3 mz
+fit init # 4 mz
+fit init # 9 mz
+fit init # 2 mz
+fit init # 0 mz
+fit init # 5 mz
+fit init # 1 mz
+fit init # 0 ct
+fit init # 2 ct
+fit init # 6 ct
+fit init # 3 ct
+fit init # 5 ct
+fit init # 9 ct
+fit init # 7 ct
+fit init # 4 ct
+fit init # 1 ct
+fit init # 8 ct
+fit init # 5 ml
+fit init # 9 ml
+fit init # 2 ml
+fit init # 6 ml
+fit init # 7 ml
+fit init # 1 ml
+fit init # 4 ml
+fit init # 8 ml
+fit init # 0 ml
+fit init # 3 ml
+fit init # 3 as
+fit init # 8 as
+fit init # 1 as
+fit init # 9 as
+fit init # 6 as
+fit init # 7 as
+fit init # 2 as
+fit init # 0 as
+fit init # 5 as
+fit init # 4 as
+fit init # 6 dn_dd
+fit init # 8 dn_dd
+fit init # 2 dn_dd
+fit init # 9 dn_dd
+fit init # 5 dn_dd
+fit init # 4 dn_dd
+fit init # 3 dn_dd
+fit init # 1 dn_dd
+fit init # 0 dn_dd
+fit init # 7 dn_dd
+fit init # 9 rj
+fit init # 3 rj
+fit init # 0 rj
+fit init # 1 rj
+fit init # 2 rj
+fit init # 8 rj
+fit init # 6 rj
+fit init # 5 rj
+fit init # 7 rj
+fit init # 4 rj
+fit init # 3 br
+fit init # 4 br
+fit init # 2 br
+fit init # 5 br
+fit init # 7 br
+fit init # 1 br
+fit init # 6 br
+fit init # 0 br
+fit init # 9 br
+fit init # 8 br
+fit init # 8 mh
+fit init # 0 mh
+fit init # 3 mh
+fit init # 4 mh
+fit init # 1 mh
+fit init # 7 mh
+fit init # 5 mh
+fit init # 6 mh
+fit init # 9 mh
+fit init # 2 mh
+fit init # 3 ut
+fit init # 2 ut
+fit init # 9 ut
+fit init # 6 ut
+fit init # 4 ut
+fit init # 0 ut
+fit init # 5 ut
+fit init # 8 ut
+fit init # 1 ut
+fit init # 7 ut
+fit init # 3 up
+fit init # 2 up
+fit init # 5 up
+fit init # 9 up
+fit init # 0 up
+fit init # 6 up
+fit init # 1 up
+fit init # 7 up
+fit init # 4 up
+fit init # 8 up
+fit init # 1 ap
+fit init # 5 ap
+fit init # 2 ap
+fit init # 6 ap
+fit init # 7 ap
+fit init # 4 ap
+fit init # 9 ap
+fit init # 3 ap
+fit init # 8 ap
+fit init # 0 ap
+fit init # 6 py
+fit init # 3 py
+fit init # 7 py
+fit init # 0 py
+fit init # 9 py
+fit init # 1 py
+fit init # 5 py
+fit init # 8 py
+fit init # 2 py
+fit init # 4 py
+fit init # 8 or
+fit init # 3 or
+fit init # 0 or
+fit init # 7 or
+fit init # 1 or
+fit init # 4 or
+fit init # 6 or
+fit init # 9 or
+fit init # 2 or
+fit init # 5 or
+fit init # 7 ch
+fit init # 4 ch
+fit init # 8 ch
+fit init # 5 ch
+fit init # 1 ch
+fit init # 2 ch
+fit init # 9 ch
+fit init # 0 ch
+fit init # 6 ch
+fit init # 3 ch
+fit init # 0 sk
+fit init # 2 sk
+fit init # 5 sk
+fit init # 8 sk
+fit init # 7 sk
+fit init # 9 sk
+fit init # 6 sk
+fit init # 1 sk
+fit init # 3 sk
+fit init # 4 sk
+fit init # 9 pb
+fit init # 4 pb
+fit init # 3 pb
+fit init # 7 pb
+fit init # 6 pb
+fit init # 5 pb
+fit init # 8 pb
+fit init # 0 pb
+fit init # 2 pb
+fit init # 1 pb
+fit init # 4 mp
+fit init # 8 mp
+fit init # 5 mp
+fit init # 6 mp
+fit init # 1 mp
+fit init # 7 mp
+fit init # 2 mp
+fit init # 9 mp
+fit init # 3 mp
+fit init # 0 mp
+fit init # 8 dl
+fit init # 6 dl
+fit init # 1 dl
+fit init # 9 dl
+fit init # 5 dl
+fit init # 4 dl
+fit init # 3 dl
+fit init # 7 dl
+fit init # 2 dl
+fit init # 0 dl
+fit init # 8 ka
+fit init # 0 ka
+fit init # 7 ka
+fit init # 9 ka
+fit init # 5 ka
+fit init # 6 ka
+fit init # 4 ka
+fit init # 1 ka
+fit init # 2 ka
+fit init # 3 ka
+fit init # 9 tn
+fit init # 7 tn
+fit init # 3 tn
+fit init # 8 tn
+fit init # 6 tn
+fit init # 2 tn
+fit init # 1 tn
+fit init # 0 tn
+fit init # 5 tn
+fit init # 4 tn
+fit init # 5 kl
+fit init # 3 kl
+fit init # 8 kl
+fit init # 6 kl
+fit init # 9 kl
+fit init # 1 kl
+fit init # 4 kl
+fit init # 2 kl
+fit init # 0 kl
+fit init # 7 kl
+fit init # 5 wb
+fit init # 9 wb
+fit init # 7 wb
+fit init # 8 wb
+fit init # 6 wb
+fit init # 2 wb
+fit init # 1 wb
+fit init # 4 wb
+fit init # 3 wb
+fit init # 0 wb
+fit init # 9 jk
+fit init # 3 jk
+fit init # 6 jk
+fit init # 8 jk
+fit init # 5 jk
+fit init # 1 jk
+fit init # 2 jk
+fit init # 0 jk
+fit init # 7 jk
+fit init # 4 jk
+fit init # 4 mn
+fit init # 6 mn
+fit init # 5 mn
+fit init # 9 mn
+fit init # 7 mn
+fit init # 3 mn
+fit init # 0 mn
+fit init # 1 mn
+fit init # 2 mn
+fit init # 8 mn
+fit init # 7 an
+fit init # 8 an
+fit init # 6 an
+fit init # 4 an
+fit init # 9 an
+fit init # 5 an
+fit init # 2 an
+fit init # 1 an
+fit init # 3 an
+fit init # 0 an
+fit init # 7 ga
+fit init # 8 ga
+fit init # 9 ga
+fit init # 0 ga
+fit init # 3 ga
+fit init # 4 ga
+fit init # 6 ga
+fit init # 5 ga
+fit init # 2 ga
+fit init # 1 ga
+fit init # 8 hp
+fit init # 7 hp
+fit init # 5 hp
+fit init # 9 hp
+fit init # 3 hp
+fit init # 4 hp
+fit init # 6 hp
+fit init # 2 hp
+fit init # 1 hp
+fit init # 0 hp
+fit init # 6 tg
+fit init # 7 tg
+fit init # 2 tg
+fit init # 9 tg
+fit init # 5 tg
+fit init # 0 tg
+fit init # 4 tg
+fit init # 3 tg
+fit init # 1 tg
+fit init # 8 tg
+fit init # 8 nl
+fit init # 9 nl
+fit init # 5 nl
+fit init # 2 nl
+fit init # 0 nl
+fit init # 1 nl
+fit init # 3 nl
+fit init # 7 nl
+fit init # 4 nl
+fit init # 6 nl
+fit init # 8 gj
+fit init # 2 gj
+fit init # 3 gj
+fit init # 4 gj
+fit init # 5 gj
+fit init # 6 gj
+fit init # 1 gj
+fit init # 0 gj
+fit init # 9 gj
+fit init # 7 gj
+fit init # 3 hr
+fit init # 7 hr
+fit init # 6 hr
+fit init # 9 hr
+fit init # 8 hr
+fit init # 5 hr
+fit init # 4 hr
+fit init # 2 hr
+fit init # 0 hr
+fit init # 1 hr
+fit init # 5 la
+fit init # 9 la
+fit init # 4 la
+fit init # 6 la
+fit init # 8 la
+fit init # 2 la
+fit init # 7 la
+fit init # 1 la
+fit init # 3 la
+fit init # 0 la
+fit init # 4 ld
+fit init # 2 ld
+fit init # 3 ld
+fit init # 1 ld
+fit init # 5 ld
+fit init # 9 ld
+fit init # 7 ld
+fit init # 0 ld
+fit init # 6 ld
+fit init # 8 ld
+mz initial #1 loss=-0.928673770195704
+mz initial #2
+mz initial #3
+mz initial #4
+mz initial #5
+mz initial #6
+mz initial #7
+mz initial #8
+mz initial #9
+mz initial #10 loss=-0.9288813904566564
+114.4 minutes in total for mz
+
+ar initial #1 loss=-0.9018856178202312
+ar initial #2 loss=-0.9023417643036163
+ar initial #3
+ar initial #4 loss=-0.9032999222853343
+ar initial #5
+ar initial #6
+ar initial #7
+ar initial #8
+ar initial #9
+ar initial #10
+55.5 minutes in total for ar
+
+rj initial #1 loss=-0.9959609351072827
+rj initial #2
+rj initial #3
+rj initial #4
+rj initial #5
+rj initial #6 loss=-0.9959985654730197
+rj initial #7 loss=-0.9960088050073441
+rj initial #8
+rj initial #9
+rj initial #10
+116.9 minutes in total for rj
+
+ut initial #1 loss=-0.99237596678633
+ut initial #2 loss=-0.9924483376964222
+ut initial #3
+ut initial #4
+ut initial #5
+ut initial #6
+ut initial #7
+ut initial #8
+ut initial #9
+ut initial #10 loss=-0.9925116946963949
+117.2 minutes in total for ut
+
+br initial #1 loss=-0.9938974102424148
+br initial #2
+br initial #3
+br initial #4 loss=-0.9939402146578041
+br initial #5
+br initial #6
+br initial #7
+br initial #8
+br initial #9
+br initial #10
+117.2 minutes in total for br
+
+jh initial #1 loss=-0.9967374678221392
+jh initial #2
+jh initial #3
+jh initial #4
+jh initial #5
+jh initial #6 loss=-0.9967935145455871
+jh initial #7
+jh initial #8
+jh initial #9
+jh initial #10
+112.3 minutes in total for jh
+
+ct initial #1 loss=-0.994844536993764
+ct initial #2
+ct initial #3 loss=-0.9949272348453155
+ct initial #4
+ct initial #5
+ct initial #6
+ct initial #7
+ct initial #8
+ct initial #9 loss=-0.9949300054350716
+ct initial #10 loss=-0.9949367772857802
+115.1 minutes in total for ct
+
+tr initial #1 loss=-0.8538239680560368
+tr initial #2 loss=-0.8542960832252819
+tr initial #3 loss=-0.854352466134382
+tr initial #4
+tr initial #5
+tr initial #6
+tr initial #7
+tr initial #8
+tr initial #9
+tr initial #10
+107.6 minutes in total for tr
+
+ml initial #1 loss=-0.9515657226951684
+ml initial #2
+ml initial #3 loss=-0.9521229629053651
+ml initial #4
+ml initial #5
+ml initial #6
+ml initial #7
+ml initial #8
+ml initial #9
+ml initial #10
+115.2 minutes in total for ml
+
+as initial #1 loss=-0.9668439262440373
+as initial #2
+as initial #3
+as initial #4
+as initial #5
+as initial #6
+as initial #7
+as initial #8
+as initial #9 loss=-0.9669569491876304
+as initial #10
+115.9 minutes in total for as
+
+dn_dd initial #1 loss=-0.9233822290009353
+dn_dd initial #2
+dn_dd initial #3
+dn_dd initial #4
+dn_dd initial #5 loss=-0.9246908718004431
+dn_dd initial #6 loss=-0.9257039964604875
+dn_dd initial #7
+dn_dd initial #8
+dn_dd initial #9
+dn_dd initial #10
+116.1 minutes in total for dn_dd
+
+mh initial #1 loss=-0.9922840528220636
+mh initial #2 loss=-0.9924136675625027
+mh initial #3 loss=-0.9926344495754472
+mh initial #4
+mh initial #5
+mh initial #6
+mh initial #7
+mh initial #8
+mh initial #9
+mh initial #10
+117.2 minutes in total for mh
+
+py initial #1 loss=-0.9743961566803627
+py initial #2 loss=-0.9744088252006271
+py initial #3
+py initial #4 loss=-0.9745440961206556
+py initial #5
+py initial #6 loss=-0.9746604888618129
+py initial #7
+py initial #8
+py initial #9
+py initial #10
+119.1 minutes in total for py
+
+or initial #1 loss=-0.993792995124265
+or initial #2 loss=-0.9938922472761841
+or initial #3 loss=-0.9939087765121613
+or initial #4 loss=-0.9939187365965755
+or initial #5
+or initial #6
+or initial #7
+or initial #8
+or initial #9
+or initial #10 loss=-0.993942424598978
+119.2 minutes in total for or
+
+sk initial #1 loss=-0.8550521244289218
+sk initial #2
+sk initial #3 loss=-0.8558452430724368
+sk initial #4
+sk initial #5
+sk initial #6
+sk initial #7 loss=-0.8563346635104252
+sk initial #8 loss=-0.8563461829348741
+sk initial #9
+sk initial #10 loss=-0.8564145310099606
+120.2 minutes in total for sk
+
+ap initial #1 loss=-0.9945587240244356
+ap initial #2 loss=-0.9948554613833588
 ap initial #3
 ap initial #4
 ap initial #5
@@ -2242,144 +1413,48 @@ ap initial #6
 ap initial #7
 ap initial #8
 ap initial #9
-ap initial #10 loss=-0.987977970581627
-126.7 minutes in total for ap
+ap initial #10
+118.9 minutes in total for ap
 
-ml initial #1 loss=-0.9572998302309598
-ml initial #2 loss=-0.9575046347184674
-ml initial #3
-ml initial #4
-ml initial #5
-ml initial #6 loss=-0.9576845713818973
-ml initial #7
-ml initial #8
-ml initial #9
-ml initial #10 loss=-0.957792013842838
-120.5 minutes in total for ml
+up initial #1 loss=-0.9973868675541295
+up initial #2 loss=-0.9974288454108312
+up initial #3 loss=-0.9974294883939631
+up initial #4
+up initial #5 loss=-0.9974760475615327
+up initial #6
+up initial #7
+up initial #8
+up initial #9 loss=-0.9974781466278383
+up initial #10 loss=-0.9975138851030072
+117.9 minutes in total for up
 
-la initial #1 loss=-0.9141222295074807
-la initial #2
-la initial #3
-la initial #4
-la initial #5 loss=-0.914322996583509
-la initial #6 loss=-0.9145082153126798
-la initial #7
-la initial #8
-la initial #9
-la initial #10
-121.1 minutes in total for la
-
-br initial #1 loss=-0.9881940070796429
-br initial #2 loss=-0.9895991408104402
-br initial #3
-br initial #4 loss=-0.991076299578996
-br initial #5
-br initial #6
-br initial #7
-br initial #8
-br initial #9 loss=-0.9918519758811899
-br initial #10
-127.5 minutes in total for br
-
-mp initial #1 loss=-0.9961696193676277
+mp initial #1 loss=-0.9955715567002031
 mp initial #2
 mp initial #3
-mp initial #4
-mp initial #5 loss=-0.9963290997092761
+mp initial #4 loss=-0.9956212952632275
+mp initial #5
 mp initial #6
 mp initial #7
 mp initial #8
 mp initial #9
 mp initial #10
-127.5 minutes in total for mp
+121.1 minutes in total for mp
 
-mz initial #1 loss=-0.9433001715881504
-mz initial #2 loss=-0.9444784822585162
-mz initial #3
-mz initial #4 loss=-0.9445237198434294
-mz initial #5
-mz initial #6 loss=-0.9449393226694516
-mz initial #7
-mz initial #8
-mz initial #9 loss=-0.9458623893353505
-mz initial #10
-124.7 minutes in total for mz
+pb initial #1 loss=-0.9837116013805297
+pb initial #2 loss=-0.9837292834540633
+pb initial #3 loss=-0.9844873100430693
+pb initial #4
+pb initial #5
+pb initial #6
+pb initial #7
+pb initial #8
+pb initial #9
+pb initial #10
+120.4 minutes in total for pb
 
-jh initial #1 loss=-0.9808025146433719
-jh initial #2 loss=-0.9844628795920832
-jh initial #3
-jh initial #4
-jh initial #5
-jh initial #6
-jh initial #7
-jh initial #8
-jh initial #9
-jh initial #10
-125.3 minutes in total for jh
-
-ld initial #1 loss=-0.8943273334828437
-ld initial #2
-ld initial #3 loss=-0.8954223275509837
-ld initial #4 loss=-0.8965731925546172
-ld initial #5 loss=-0.9002237971817435
-ld initial #6
-ld initial #7 loss=-0.9007771509813348
-ld initial #8
-ld initial #9
-ld initial #10
-123.6 minutes in total for ld
-
-as initial #1 loss=-0.9744347357849102
-as initial #2 loss=-0.9753236106475908
-as initial #3 loss=-0.976590975412416
-as initial #4
-as initial #5 loss=-0.9772332819143884
-as initial #6
-as initial #7
-as initial #8
-as initial #9
-as initial #10
-127.8 minutes in total for as
-
-ct initial #1 loss=-0.9906687476402655
-ct initial #2 loss=-0.9907791181242273
-ct initial #3
-ct initial #4
-ct initial #5
-ct initial #6
-ct initial #7
-ct initial #8
-ct initial #9 loss=-0.99089887365859
-ct initial #10
-122.5 minutes in total for ct
-
-mh initial #1 loss=-0.9894964789788178
-mh initial #2 loss=-0.9903771322811881
-mh initial #3
-mh initial #4
-mh initial #5 loss=-0.9908313714569117
-mh initial #6
-mh initial #7
-mh initial #8
-mh initial #9
-mh initial #10
-120.4 minutes in total for mh
-
-rj initial #1 loss=-0.9902292834454367
-rj initial #2
-rj initial #3 loss=-0.9904898159919173
-rj initial #4 loss=-0.9929667157627009
-rj initial #5
-rj initial #6 loss=-0.9932342120143457
-rj initial #7 loss=-0.9941153770682801
-rj initial #8 loss=-0.9941198148853383
-rj initial #9
-rj initial #10
-127.9 minutes in total for rj
-
-ch initial #1 loss=-0.9777780258552226
-ch initial #2 loss=-0.9780352696825505
-ch initial #3
+ch initial #1 loss=-0.9854299114191851
+ch initial #2 loss=-0.9855570181447952
+ch initial #3 loss=-0.9857942830566437
 ch initial #4
 ch initial #5
 ch initial #6
@@ -2387,70 +1462,827 @@ ch initial #7
 ch initial #8
 ch initial #9
 ch initial #10
-127.3 minutes in total for ch
+119.3 minutes in total for ch
 
-pb initial #1 loss=-0.9769795218437872
-pb initial #2 loss=-0.977346634634275
-pb initial #3
-pb initial #4 loss=-0.9781823961260643
-pb initial #5
-pb initial #6 loss=-0.9782221287259257
-pb initial #7
-pb initial #8
-pb initial #9 loss=-0.9783013750171955
-pb initial #10
-127.6 minutes in total for pb
+dl initial #1 loss=-0.9959908088947481
+dl initial #2 loss=-0.9967828486797862
+dl initial #3 loss=-0.9969527291926181
+dl initial #4 loss=-0.9970479300141255
+dl initial #5
+dl initial #6
+dl initial #7
+dl initial #8
+dl initial #9
+dl initial #10
+121.1 minutes in total for dl
 
-hr initial #1 loss=-0.9880839917867514
-hr initial #2 loss=-0.9886585502893911
-hr initial #3
-hr initial #4
-hr initial #5
-hr initial #6
-hr initial #7
-hr initial #8
-hr initial #9
-hr initial #10
-128.2 minutes in total for hr
+ka initial #1 loss=-0.9931970235025445
+ka initial #2
+ka initial #3
+ka initial #4
+ka initial #5 loss=-0.9932137520928149
+ka initial #6
+ka initial #7 loss=-0.9932303198228553
+ka initial #8
+ka initial #9
+ka initial #10
+121.3 minutes in total for ka
 
-tr initial #1 loss=-0.8795715505261714
-tr initial #2 loss=-0.884582468286338
-tr initial #3
-tr initial #4
-tr initial #5
-tr initial #6 loss=-0.8850346175435403
-tr initial #7
-tr initial #8
-tr initial #9
-tr initial #10
-126.2 minutes in total for tr
+tn initial #1 loss=-0.9972314050627934
+tn initial #2
+tn initial #3
+tn initial #4 loss=-0.9972873569746381
+tn initial #5
+tn initial #6
+tn initial #7
+tn initial #8
+tn initial #9
+tn initial #10
+121.4 minutes in total for tn
 
-kl initial #1 loss=-0.9780003140732877
-kl initial #2 loss=-0.9791869899102431
-kl initial #3
+kl initial #1 loss=-0.9773602940448862
+kl initial #2 loss=-0.9780647249757086
+kl initial #3 loss=-0.9782806980227299
 kl initial #4
 kl initial #5
-kl initial #6 loss=-0.9800302049361221
+kl initial #6
 kl initial #7
 kl initial #8
 kl initial #9
-kl initial #10
-128.5 minutes in total for kl
+kl initial #10 loss=-0.9783171108990628
+121.8 minutes in total for kl
 
-ga initial #1 loss=-0.978953263611679
-ga initial #2 loss=-0.9814640018103543
-ga initial #3 loss=-0.9815484899807869
+wb initial #1 loss=-0.9977883544813589
+wb initial #2
+wb initial #3
+wb initial #4
+wb initial #5
+wb initial #6 loss=-0.9978159834290758
+wb initial #7
+wb initial #8 loss=-0.9978295196447649
+wb initial #9
+wb initial #10
+121.8 minutes in total for wb
+
+jk initial #1 loss=-0.9859871282050618
+jk initial #2
+jk initial #3
+jk initial #4
+jk initial #5
+jk initial #6 loss=-0.9869270340572555
+jk initial #7
+jk initial #8
+jk initial #9
+jk initial #10
+121.9 minutes in total for jk
+
+mn initial #1 loss=-0.9311440424012083
+mn initial #2 loss=-0.9320478204602326
+mn initial #3 loss=-0.9335342613872047
+mn initial #4
+mn initial #5 loss=-0.9342021601150917
+mn initial #6
+mn initial #7
+mn initial #8 loss=-0.934289992874913
+mn initial #9
+mn initial #10 loss=-0.9343585789404883
+121.9 minutes in total for mn
+
+an initial #1 loss=-0.8936013144600542
+an initial #2 loss=-0.8936208424883226
+an initial #3
+an initial #4 loss=-0.8939287456764061
+an initial #5 loss=-0.8939880382739342
+an initial #6
+an initial #7
+an initial #8
+an initial #9
+an initial #10
+122.0 minutes in total for an
+
+ga initial #1 loss=-0.9743017722299365
+ga initial #2
+ga initial #3
 ga initial #4
 ga initial #5
 ga initial #6
 ga initial #7
 ga initial #8
 ga initial #9
-ga initial #10
-128.7 minutes in total for ga
+ga initial #10 loss=-0.9746060628737703
+122.3 minutes in total for ga
 
-tg initial #1 loss=-0.9840864249154161
-tg initial #2 loss=-0.9860069731911636
+hp initial #1 loss=-0.9696273421772419
+hp initial #2 loss=-0.9696893725748272
+hp initial #3
+hp initial #4 loss=-0.9698161904956062
+hp initial #5 loss=-0.9698534418575662
+hp initial #6
+hp initial #7
+hp initial #8
+hp initial #9 loss=-0.9699076238494783
+hp initial #10
+122.5 minutes in total for hp
+
+tg initial #1 loss=-0.9841592627986165
+tg initial #2
+tg initial #3 loss=-0.9843450457359272
+tg initial #4
+tg initial #5 loss=-0.9846619053233686
+tg initial #6 loss=-0.9848399326128288
+tg initial #7
+tg initial #8
+tg initial #9
+tg initial #10
+122.5 minutes in total for tg
+
+nl initial #1 loss=-0.6668103563215998
+nl initial #2
+nl initial #3
+nl initial #4
+nl initial #5
+nl initial #6 loss=-0.6668373686912393
+nl initial #7
+nl initial #8
+nl initial #9
+nl initial #10 loss=-0.6669561478738621
+122.6 minutes in total for nl
+
+gj initial #1 loss=-0.9971230780160241
+gj initial #2 loss=-0.9971976138122229
+gj initial #3
+gj initial #4
+gj initial #5
+gj initial #6
+gj initial #7
+gj initial #8
+gj initial #9
+gj initial #10 loss=-0.9972306580170356
+122.9 minutes in total for gj
+
+la initial #1 loss=-0.9589468756056896
+la initial #2 loss=-0.9600154061755597
+la initial #3
+la initial #4
+la initial #5
+la initial #6
+la initial #7
+la initial #8
+la initial #9
+la initial #10
+123.5 minutes in total for la
+
+hr initial #1 loss=-0.9932155350579968
+hr initial #2 loss=-0.9941459954757751
+hr initial #3 loss=-0.9945313156885864
+hr initial #4
+hr initial #5
+hr initial #6 loss=-0.9946398372507023
+hr initial #7 loss=-0.9949018373341476
+hr initial #8
+hr initial #9
+hr initial #10
+123.1 minutes in total for hr
+
+ld initial #1 loss=-0.8007317302860255
+ld initial #2 loss=-0.8076112155187302
+ld initial #3
+ld initial #4 loss=-0.8115598030040062
+ld initial #5
+ld initial #6
+ld initial #7 loss=-0.8170348203019666
+ld initial #8
+ld initial #9
+ld initial #10 loss=-0.8178133825122054
+124.3 minutes in total for ld
+
+124.324 minutes for all states ending on 2021-04-18
+MT fitting init tg
+MT fitting init dl
+MT fitting init kl
+MT fitting init jk
+MT fitting init ka
+MT fitting init la
+MT fitting init or
+MT fitting init tn
+MT fitting init rj
+MT fitting init hr
+MT fitting init pb
+MT fitting init py
+MT fitting init wb
+MT fitting init br
+MT fitting init mp
+MT fitting init mn
+MT fitting init ct
+MT fitting init gj
+MT fitting init ga
+MT fitting init ch
+MT fitting init mz
+MT fitting init hp
+MT fitting init an
+MT fitting init nl
+MT fitting init ml
+MT fitting init ld
+MT fitting init sk
+MT fitting init dn_dd
+MT fitting init mh
+MT fitting init ap
+MT fitting init ut
+MT fitting init up
+MT fitting init as
+MT fitting init jh
+MT fitting init tr
+MT fitting init ar
+fit init # 6 ar
+fit init # 9 ar
+fit init # 1 ar
+fit init # 0 ar
+fit init # 4 ar
+fit init # 5 ar
+fit init # 8 ar
+fit init # 3 ar
+fit init # 2 ar
+fit init # 7 ar
+fit init # 6 ct
+fit init # 5 ct
+fit init # 3 ct
+fit init # 9 ct
+fit init # 1 ct
+fit init # 0 ct
+fit init # 7 ct
+fit init # 8 ct
+fit init # 2 ct
+fit init # 4 ct
+fit init # 4 ml
+fit init # 2 ml
+fit init # 7 ml
+fit init # 1 ml
+fit init # 0 ml
+fit init # 6 ml
+fit init # 8 ml
+fit init # 9 ml
+fit init # 5 ml
+fit init # 3 ml
+fit init # 5 up
+fit init # 2 up
+fit init # 1 up
+fit init # 4 up
+fit init # 8 up
+fit init # 0 up
+fit init # 6 up
+fit init # 7 up
+fit init # 9 up
+fit init # 3 up
+fit init # 9 tr
+fit init # 8 tr
+fit init # 1 tr
+fit init # 4 tr
+fit init # 3 tr
+fit init # 7 tr
+fit init # 2 tr
+fit init # 5 tr
+fit init # 6 tr
+fit init # 0 tr
+fit init # 8 dn_dd
+fit init # 5 dn_dd
+fit init # 6 dn_dd
+fit init # 4 dn_dd
+fit init # 1 dn_dd
+fit init # 7 dn_dd
+fit init # 2 dn_dd
+fit init # 0 dn_dd
+fit init # 3 dn_dd
+fit init # 9 dn_dd
+fit init # 1 ut
+fit init # 3 ut
+fit init # 0 ut
+fit init # 8 ut
+fit init # 7 ut
+fit init # 9 ut
+fit init # 4 ut
+fit init # 5 ut
+fit init # 6 ut
+fit init # 2 ut
+fit init # 1 mz
+fit init # 7 mz
+fit init # 5 mz
+fit init # 3 mz
+fit init # 6 mz
+fit init # 9 mz
+fit init # 2 mz
+fit init # 8 mz
+fit init # 0 mz
+fit init # 4 mz
+fit init # 1 br
+fit init # 5 br
+fit init # 3 br
+fit init # 0 br
+fit init # 4 br
+fit init # 7 br
+fit init # 8 br
+fit init # 6 br
+fit init # 9 br
+fit init # 2 br
+fit init # 8 dl
+fit init # 6 dl
+fit init # 0 dl
+fit init # 5 dl
+fit init # 7 dl
+fit init # 1 dl
+fit init # 3 dl
+fit init # 9 dl
+fit init # 2 dl
+fit init # 4 dl
+fit init # 2 ap
+fit init # 4 ap
+fit init # 6 ap
+fit init # 8 ap
+fit init # 7 ap
+fit init # 9 ap
+fit init # 1 ap
+fit init # 3 ap
+fit init # 0 ap
+fit init # 5 ap
+fit init # 9 nl
+fit init # 2 nl
+fit init # 0 nl
+fit init # 4 nl
+fit init # 7 nl
+fit init # 6 nl
+fit init # 5 nl
+fit init # 8 nl
+fit init # 3 nl
+fit init # 1 nl
+fit init # 2 la
+fit init # 9 la
+fit init # 0 la
+fit init # 4 la
+fit init # 3 la
+fit init # 8 la
+fit init # 5 la
+fit init # 1 la
+fit init # 7 la
+fit init # 6 la
+fit init # 0 an
+fit init # 1 an
+fit init # 2 an
+fit init # 7 an
+fit init # 9 an
+fit init # 4 an
+fit init # 6 an
+fit init # 3 an
+fit init # 5 an
+fit init # 8 an
+fit init # 6 mp
+fit init # 1 mp
+fit init # 4 mp
+fit init # 9 mp
+fit init # 3 mp
+fit init # 2 mp
+fit init # 7 mp
+fit init # 5 mp
+fit init # 8 mp
+fit init # 0 mp
+fit init # 9 sk
+fit init # 4 sk
+fit init # 7 sk
+fit init # 6 sk
+fit init # 3 sk
+fit init # 5 sk
+fit init # 2 sk
+fit init # 8 sk
+fit init # 1 sk
+fit init # 0 sk
+fit init # 4 or
+fit init # 3 or
+fit init # 8 or
+fit init # 1 or
+fit init # 9 or
+fit init # 6 or
+fit init # 2 or
+fit init # 0 or
+fit init # 5 or
+fit init # 7 or
+fit init # 5 rj
+fit init # 3 rj
+fit init # 6 rj
+fit init # 8 rj
+fit init # 0 rj
+fit init # 4 rj
+fit init # 2 rj
+fit init # 9 rj
+fit init # 7 rj
+fit init # 1 rj
+fit init # 8 mh
+fit init # 0 mh
+fit init # 1 mh
+fit init # 5 mh
+fit init # 6 mh
+fit init # 2 mh
+fit init # 4 mh
+fit init # 9 mh
+fit init # 3 mh
+fit init # 7 mh
+fit init # 9 as
+fit init # 4 as
+fit init # 5 as
+fit init # 7 as
+fit init # 3 as
+fit init # 2 as
+fit init # 8 as
+fit init # 1 as
+fit init # 0 as
+fit init # 6 as
+fit init # 1 ch
+fit init # 7 ch
+fit init # 4 ch
+fit init # 2 ch
+fit init # 0 ch
+fit init # 9 ch
+fit init # 5 ch
+fit init # 8 ch
+fit init # 3 ch
+fit init # 6 ch
+fit init # 8 jh
+fit init # 9 jh
+fit init # 1 jh
+fit init # 6 jh
+fit init # 4 jh
+fit init # 2 jh
+fit init # 3 jh
+fit init # 7 jh
+fit init # 0 jh
+fit init # 5 jh
+fit init # 2 ld
+fit init # 8 ld
+fit init # 3 ld
+fit init # 7 ld
+fit init # 9 ld
+fit init # 5 ld
+fit init # 6 ld
+fit init # 1 ld
+fit init # 4 ld
+fit init # 0 ld
+fit init # 9 wb
+fit init # 6 wb
+fit init # 8 wb
+fit init # 4 wb
+fit init # 0 wb
+fit init # 2 wb
+fit init # 1 wb
+fit init # 7 wb
+fit init # 5 wb
+fit init # 3 wb
+fit init # 3 tg
+fit init # 7 tg
+fit init # 0 tg
+fit init # 6 tg
+fit init # 2 tg
+fit init # 9 tg
+fit init # 8 tg
+fit init # 5 tg
+fit init # 1 tg
+fit init # 4 tg
+fit init # 1 hr
+fit init # 5 hr
+fit init # 7 hr
+fit init # 9 hr
+fit init # 4 hr
+fit init # 3 hr
+fit init # 0 hr
+fit init # 8 hr
+fit init # 2 hr
+fit init # 6 hr
+fit init # 5 gj
+fit init # 9 gj
+fit init # 0 gj
+fit init # 8 gj
+fit init # 3 gj
+fit init # 7 gj
+fit init # 2 gj
+fit init # 6 gj
+fit init # 4 gj
+fit init # 1 gj
+fit init # 9 mn
+fit init # 2 mn
+fit init # 6 mn
+fit init # 8 mn
+fit init # 7 mn
+fit init # 4 mn
+fit init # 5 mn
+fit init # 0 mn
+fit init # 1 mn
+fit init # 3 mn
+fit init # 6 ka
+fit init # 9 ka
+fit init # 4 ka
+fit init # 0 ka
+fit init # 2 ka
+fit init # 1 ka
+fit init # 5 ka
+fit init # 8 ka
+fit init # 3 ka
+fit init # 7 ka
+fit init # 9 hp
+fit init # 3 hp
+fit init # 0 hp
+fit init # 4 hp
+fit init # 7 hp
+fit init # 1 hp
+fit init # 6 hp
+fit init # 8 hp
+fit init # 5 hp
+fit init # 2 hp
+fit init # 6 jk
+fit init # 2 jk
+fit init # 3 jk
+fit init # 7 jk
+fit init # 8 jk
+fit init # 5 jk
+fit init # 9 jk
+fit init # 0 jk
+fit init # 4 jk
+fit init # 1 jk
+fit init # 7 pb
+fit init # 5 pb
+fit init # 3 pb
+fit init # 9 pb
+fit init # 8 pb
+fit init # 4 pb
+fit init # 6 pb
+fit init # 2 pb
+fit init # 1 pb
+fit init # 0 pb
+fit init # 8 tn
+fit init # 3 tn
+fit init # 7 tn
+fit init # 2 tn
+fit init # 5 tn
+fit init # 9 tn
+fit init # 4 tn
+fit init # 6 tn
+fit init # 0 tn
+fit init # 1 tn
+fit init # 7 ga
+fit init # 4 ga
+fit init # 8 ga
+fit init # 3 ga
+fit init # 0 ga
+fit init # 1 ga
+fit init # 9 ga
+fit init # 5 ga
+fit init # 2 ga
+fit init # 6 ga
+fit init # 9 py
+fit init # 7 py
+fit init # 8 py
+fit init # 2 py
+fit init # 4 py
+fit init # 6 py
+fit init # 5 py
+fit init # 1 py
+fit init # 0 py
+fit init # 3 py
+fit init # 9 kl
+fit init # 7 kl
+fit init # 6 kl
+fit init # 8 kl
+fit init # 1 kl
+fit init # 4 kl
+fit init # 2 kl
+fit init # 5 kl
+fit init # 3 kl
+fit init # 0 kl
+ct initial #1 loss=-0.9929497166972513
+ct initial #2 loss=-0.9932647302436445
+ct initial #3
+ct initial #4
+ct initial #5
+ct initial #6
+ct initial #7
+ct initial #8
+ct initial #9
+ct initial #10
+87.9 minutes in total for ct
+
+ml initial #1 loss=-0.9610773082771825
+ml initial #2
+ml initial #3
+ml initial #4
+ml initial #5
+ml initial #6 loss=-0.9611352819555061
+ml initial #7
+ml initial #8
+ml initial #9
+ml initial #10
+88.9 minutes in total for ml
+
+tr initial #1 loss=-0.8972236164284454
+tr initial #2
+tr initial #3
+tr initial #4
+tr initial #5
+tr initial #6 loss=-0.8975563854451513
+tr initial #7
+tr initial #8
+tr initial #9
+tr initial #10
+93.8 minutes in total for tr
+
+up initial #1 loss=-0.9980027248498129
+up initial #2 loss=-0.9980382776763418
+up initial #3
+up initial #4 loss=-0.9981075292167152
+up initial #5
+up initial #6
+up initial #7
+up initial #8
+up initial #9
+up initial #10
+91.9 minutes in total for up
+
+ut initial #1 loss=-0.9841760581990247
+ut initial #2
+ut initial #3 loss=-0.9842889775992818
+ut initial #4 loss=-0.9843264606158684
+ut initial #5 loss=-0.9843310604406248
+ut initial #6
+ut initial #7
+ut initial #8
+ut initial #9
+ut initial #10
+94.6 minutes in total for ut
+
+ar initial #1 loss=-0.47054878168751735
+ar initial #2 loss=-0.9760488262691907
+ar initial #3
+ar initial #4
+ar initial #5
+ar initial #6
+ar initial #7
+ar initial #8
+ar initial #9 loss=-0.9760895430433818
+ar initial #10
+31.4 minutes in total for ar
+
+mz initial #1 loss=-0.9468961488263316
+mz initial #2 loss=-0.9476953988413183
+mz initial #3
+mz initial #4
+mz initial #5
+mz initial #6
+mz initial #7 loss=-0.9484812739282008
+mz initial #8
+mz initial #9 loss=-0.9485905878189199
+mz initial #10 loss=-0.9492036922411258
+95.6 minutes in total for mz
+
+br initial #1 loss=-0.9954492675278532
+br initial #2 loss=-0.9955825263984328
+br initial #3 loss=-0.9956175156892043
+br initial #4
+br initial #5
+br initial #6
+br initial #7
+br initial #8 loss=-0.9957308389744589
+br initial #9
+br initial #10
+95.7 minutes in total for br
+
+dl initial #1 loss=-0.9970111409980765
+dl initial #2
+dl initial #3
+dl initial #4
+dl initial #5
+dl initial #6
+dl initial #7
+dl initial #8
+dl initial #9
+dl initial #10
+96.4 minutes in total for dl
+
+ap initial #1 loss=-0.9949878172837375
+ap initial #2 loss=-0.9949929475133703
+ap initial #3 loss=-0.9950759548152451
+ap initial #4 loss=-0.9951847109115513
+ap initial #5 loss=-0.9952031046819577
+ap initial #6
+ap initial #7
+ap initial #8
+ap initial #9
+ap initial #10
+96.4 minutes in total for ap
+
+la initial #1 loss=-0.9157742647675702
+la initial #2 loss=-0.9160153458766517
+la initial #3 loss=-0.9161003767009004
+la initial #4
+la initial #5
+la initial #6
+la initial #7 loss=-0.9161246467111397
+la initial #8
+la initial #9
+la initial #10
+96.5 minutes in total for la
+
+an initial #1 loss=-0.921296412488755
+an initial #2 loss=-0.9223718464064654
+an initial #3
+an initial #4
+an initial #5
+an initial #6
+an initial #7 loss=-0.9224134054644179
+an initial #8
+an initial #9
+an initial #10 loss=-0.9225988989670018
+96.7 minutes in total for an
+
+or initial #1 loss=-0.9973081491313726
+or initial #2
+or initial #3
+or initial #4
+or initial #5
+or initial #6 loss=-0.9973148292409978
+or initial #7
+or initial #8
+or initial #9
+or initial #10
+96.9 minutes in total for or
+
+mh initial #1 loss=-0.9941767795239125
+mh initial #2
+mh initial #3
+mh initial #4
+mh initial #5
+mh initial #6
+mh initial #7
+mh initial #8
+mh initial #9
+mh initial #10
+97.9 minutes in total for mh
+
+as initial #1 loss=-0.9892480209776239
+as initial #2 loss=-0.989647527658774
+as initial #3
+as initial #4
+as initial #5 loss=-0.9900152522296887
+as initial #6 loss=-0.9900429336228231
+as initial #7
+as initial #8 loss=-0.9901156189596224
+as initial #9
+as initial #10
+97.9 minutes in total for as
+
+ch initial #1 loss=-0.9827020359077295
+ch initial #2 loss=-0.9831587194866861
+ch initial #3
+ch initial #4
+ch initial #5
+ch initial #6
+ch initial #7 loss=-0.9833156956082751
+ch initial #8
+ch initial #9
+ch initial #10
+98.0 minutes in total for ch
+
+jh initial #1 loss=-0.9878834594798128
+jh initial #2 loss=-0.9879359474466323
+jh initial #3 loss=-0.9880943692141577
+jh initial #4
+jh initial #5
+jh initial #6
+jh initial #7
+jh initial #8
+jh initial #9
+jh initial #10
+98.2 minutes in total for jh
+
+ld initial #1 loss=-0.9047119355106045
+ld initial #2 loss=-0.9048436833110085
+ld initial #3 loss=-0.9050034718586272
+ld initial #4 loss=-0.9088339866907658
+ld initial #5
+ld initial #6
+ld initial #7
+ld initial #8
+ld initial #9
+ld initial #10
+98.7 minutes in total for ld
+
+wb initial #1 loss=-0.9984334036023029
+wb initial #2 loss=-0.9988387543635617
+wb initial #3 loss=-0.9988596295983844
+wb initial #4
+wb initial #5 loss=-0.9988922395321281
+wb initial #6
+wb initial #7
+wb initial #8 loss=-0.998905870014372
+wb initial #9
+wb initial #10 loss=-0.998927331289853
+98.7 minutes in total for wb
+
+tg initial #1 loss=-0.9895399063561333
+tg initial #2 loss=-0.9899504279336523
 tg initial #3
 tg initial #4
 tg initial #5
@@ -2459,504 +2291,143 @@ tg initial #7
 tg initial #8
 tg initial #9
 tg initial #10
-128.7 minutes in total for tg
+98.7 minutes in total for tg
 
-py initial #1 loss=-0.974463340090961
-py initial #2
-py initial #3
-py initial #4
-py initial #5 loss=-0.9747390999747731
-py initial #6
-py initial #7 loss=-0.9748075800319165
-py initial #8
-py initial #9
-py initial #10
-128.1 minutes in total for py
+hr initial #1 loss=-0.9951997027570498
+hr initial #2
+hr initial #3 loss=-0.9952499791758149
+hr initial #4 loss=-0.9952751156956811
+hr initial #5
+hr initial #6
+hr initial #7
+hr initial #8 loss=-0.9953128737568061
+hr initial #9
+hr initial #10
+99.1 minutes in total for hr
 
-hp initial #1 loss=-0.9667003308353351
-hp initial #2
+mp initial #1 loss=-0.9967752367164943
+mp initial #2 loss=-0.9971276391209669
+mp initial #3
+mp initial #4 loss=-0.9974238776073029
+mp initial #5
+mp initial #6
+mp initial #7
+mp initial #8
+mp initial #9
+mp initial #10
+96.8 minutes in total for mp
+
+gj initial #1 loss=-0.9986113016421745
+gj initial #2
+gj initial #3
+gj initial #4
+gj initial #5
+gj initial #6 loss=-0.9986301290047125
+gj initial #7
+gj initial #8 loss=-0.9986618954580857
+gj initial #9
+gj initial #10 loss=-0.9986620704919539
+99.1 minutes in total for gj
+
+dn_dd initial #1 loss=-0.9232042125776485
+dn_dd initial #2 loss=-0.9236725090189183
+dn_dd initial #3
+dn_dd initial #4 loss=-0.9239266621295634
+dn_dd initial #5
+dn_dd initial #6 loss=-0.923932839724764
+dn_dd initial #7 loss=-0.9242023359733579
+dn_dd initial #8
+dn_dd initial #9
+dn_dd initial #10
+94.4 minutes in total for dn_dd
+
+nl initial #1 loss=-0.8679460611679531
+nl initial #2
+nl initial #3
+nl initial #4
+nl initial #5
+nl initial #6
+nl initial #7
+nl initial #8 loss=-0.8679925534672348
+nl initial #9
+nl initial #10
+96.5 minutes in total for nl
+
+sk initial #1 loss=-0.8716712825837541
+sk initial #2 loss=-0.8720075950627388
+sk initial #3
+sk initial #4
+sk initial #5
+sk initial #6
+sk initial #7
+sk initial #8
+sk initial #9
+sk initial #10
+96.8 minutes in total for sk
+
+mn initial #1 loss=-0.9730039216738365
+mn initial #2
+mn initial #3
+mn initial #4 loss=-0.9737853567226796
+mn initial #5
+mn initial #6
+mn initial #7
+mn initial #8 loss=-0.9738433902796367
+mn initial #9
+mn initial #10
+99.2 minutes in total for mn
+
+rj initial #1 loss=-0.9979481554708566
+rj initial #2
+rj initial #3
+rj initial #4
+rj initial #5
+rj initial #6 loss=-0.9979504650769402
+rj initial #7
+rj initial #8
+rj initial #9
+rj initial #10 loss=-0.997951900869089
+97.7 minutes in total for rj
+
+ka initial #1 loss=-0.9954662905879195
+ka initial #2
+ka initial #3 loss=-0.9955202935370827
+ka initial #4
+ka initial #5
+ka initial #6
+ka initial #7
+ka initial #8
+ka initial #9 loss=-0.9955457373295544
+ka initial #10
+99.7 minutes in total for ka
+
+hp initial #1 loss=-0.9687166958683388
+hp initial #2 loss=-0.968735015080703
 hp initial #3
-hp initial #4 loss=-0.9669227625873026
+hp initial #4 loss=-0.9688887613094846
 hp initial #5
 hp initial #6
 hp initial #7
 hp initial #8
 hp initial #9
 hp initial #10
-127.6 minutes in total for hp
+99.8 minutes in total for hp
 
-128.732 minutes for all states ending on 2021-04-24
-MT fitting init kl
-MT fitting init jk
-MT fitting init up
-MT fitting init ka
-MT fitting init ct
-MT fitting init ch
-MT fitting init py
-MT fitting init wb
-MT fitting init or
-MT fitting init ut
-MT fitting init mz
-MT fitting init gj
-MT fitting init mp
-MT fitting init ap
-MT fitting init an
-MT fitting init as
-MT fitting init tr
-MT fitting init ml
-MT fitting init dn_dd
-MT fitting init nl
-MT fitting init ld
-MT fitting init sk
-MT fitting init mh
-MT fitting init tn
-MT fitting init pb
-MT fitting init tg
-MT fitting init dl
-MT fitting init la
-MT fitting init br
-MT fitting init rj
-MT fitting init hr
-MT fitting init mn
-MT fitting init hp
-MT fitting init ga
-MT fitting init ar
-MT fitting init jh
-fit init # 2 ar
-fit init # 3 ar
-fit init # 5 ar
-fit init # 7 ar
-fit init # 4 ar
-fit init # 6 ar
-fit init # 1 ar
-fit init # 9 ar
-fit init # 0 ar
-fit init # 8 ar
-fit init # 8 tn
-fit init # 4 tn
-fit init # 6 tn
-fit init # 2 tn
-fit init # 0 tn
-fit init # 9 tn
-fit init # 5 tn
-fit init # 3 tn
-fit init # 7 tn
-fit init # 1 tn
-fit init # 6 tr
-fit init # 2 tr
-fit init # 3 tr
-fit init # 7 tr
-fit init # 8 tr
-fit init # 0 tr
-fit init # 5 tr
-fit init # 4 tr
-fit init # 9 tr
-fit init # 1 tr
-fit init # 7 br
-fit init # 6 br
-fit init # 2 br
-fit init # 0 br
-fit init # 8 br
-fit init # 5 br
-fit init # 3 br
-fit init # 9 br
-fit init # 4 br
-fit init # 1 br
-fit init # 2 jh
-fit init # 4 jh
-fit init # 8 jh
-fit init # 5 jh
-fit init # 6 jh
-fit init # 9 jh
-fit init # 0 jh
-fit init # 1 jh
-fit init # 3 jh
-fit init # 7 jh
-fit init # 4 nl
-fit init # 0 nl
-fit init # 5 nl
-fit init # 1 nl
-fit init # 9 nl
-fit init # 6 nl
-fit init # 3 nl
-fit init # 8 nl
-fit init # 7 nl
-fit init # 2 nl
-fit init # 3 mn
-fit init # 6 mn
-fit init # 5 mn
-fit init # 9 mn
-fit init # 4 mn
-fit init # 2 mn
-fit init # 1 mn
-fit init # 0 mn
-fit init # 7 mn
-fit init # 8 mn
-fit init # 8 an
-fit init # 0 an
-fit init # 4 an
-fit init # 9 an
-fit init # 5 an
-fit init # 7 an
-fit init # 2 an
-fit init # 3 an
-fit init # 6 an
-fit init # 1 an
-fit init # 0 la
-fit init # 8 la
-fit init # 5 la
-fit init # 4 la
-fit init # 3 la
-fit init # 1 la
-fit init # 7 la
-fit init # 6 la
-fit init # 9 la
-fit init # 2 la
-fit init # 5 wb
-fit init # 6 wb
-fit init # 4 wb
-fit init # 9 wb
-fit init # 3 wb
-fit init # 8 wb
-fit init # 0 wb
-fit init # 7 wb
-fit init # 1 wb
-fit init # 2 wb
-fit init # 6 dl
-fit init # 5 dl
-fit init # 4 dl
-fit init # 8 dl
-fit init # 2 dl
-fit init # 0 dl
-fit init # 7 dl
-fit init # 9 dl
-fit init # 3 dl
-fit init # 1 dl
-fit init # 7 as
-fit init # 2 as
-fit init # 8 as
-fit init # 1 as
-fit init # 3 as
-fit init # 9 as
-fit init # 5 as
-fit init # 4 as
-fit init # 6 as
-fit init # 0 as
-fit init # 8 mh
-fit init # 4 mh
-fit init # 3 mh
-fit init # 5 mh
-fit init # 1 mh
-fit init # 7 mh
-fit init # 9 mh
-fit init # 0 mh
-fit init # 6 mh
-fit init # 2 mh
-fit init # 9 pb
-fit init # 1 pb
-fit init # 5 pb
-fit init # 8 pb
-fit init # 0 pb
-fit init # 2 pb
-fit init # 7 pb
-fit init # 4 pb
-fit init # 3 pb
-fit init # 6 pb
-fit init # 7 or
-fit init # 5 or
-fit init # 9 or
-fit init # 3 or
-fit init # 8 or
-fit init # 4 or
-fit init # 2 or
-fit init # 0 or
-fit init # 6 or
-fit init # 1 or
-fit init # 6 gj
-fit init # 8 gj
-fit init # 1 gj
-fit init # 3 gj
-fit init # 7 gj
-fit init # 9 gj
-fit init # 2 gj
-fit init # 4 gj
-fit init # 5 gj
-fit init # 0 gj
-fit init # 8 ct
-fit init # 7 ct
-fit init # 0 ct
-fit init # 1 ct
-fit init # 3 ct
-fit init # 2 ct
-fit init # 6 ct
-fit init # 4 ct
-fit init # 9 ct
-fit init # 5 ct
-fit init # 8 ga
-fit init # 2 ga
-fit init # 0 ga
-fit init # 1 ga
-fit init # 6 ga
-fit init # 4 ga
-fit init # 5 ga
-fit init # 7 ga
-fit init # 9 ga
-fit init # 3 ga
-fit init # 0 hr
-fit init # 5 hr
-fit init # 8 hr
-fit init # 4 hr
-fit init # 6 hr
-fit init # 9 hr
-fit init # 3 hr
-fit init # 2 hr
-fit init # 7 hr
-fit init # 1 hr
-fit init # 1 dn_dd
-fit init # 4 dn_dd
-fit init # 0 dn_dd
-fit init # 2 dn_dd
-fit init # 7 dn_dd
-fit init # 8 dn_dd
-fit init # 9 dn_dd
-fit init # 5 dn_dd
-fit init # 3 dn_dd
-fit init # 6 dn_dd
-fit init # 4 tg
-fit init # 2 tg
-fit init # 0 tg
-fit init # 7 tg
-fit init # 3 tg
-fit init # 8 tg
-fit init # 9 tg
-fit init # 5 tg
-fit init # 6 tg
-fit init # 1 tg
-fit init # 8 ap
-fit init # 9 ap
-fit init # 6 ap
-fit init # 3 ap
-fit init # 1 ap
-fit init # 2 ap
-fit init # 4 ap
-fit init # 7 ap
-fit init # 5 ap
-fit init # 0 ap
-fit init # 5 rj
-fit init # 4 rj
-fit init # 6 rj
-fit init # 8 rj
-fit init # 2 rj
-fit init # 7 rj
-fit init # 0 rj
-fit init # 1 rj
-fit init # 3 rj
-fit init # 9 rj
-fit init # 3 hp
-fit init # 5 hp
-fit init # 9 hp
-fit init # 7 hp
-fit init # 8 hp
-fit init # 6 hp
-fit init # 0 hp
-fit init # 4 hp
-fit init # 1 hp
-fit init # 2 hp
-fit init # 3 up
-fit init # 0 up
-fit init # 7 up
-fit init # 8 up
-fit init # 6 up
-fit init # 4 up
-fit init # 9 up
-fit init # 5 up
-fit init # 2 up
-fit init # 1 up
-fit init # 9 ka
-fit init # 4 ka
-fit init # 5 ka
-fit init # 3 ka
-fit init # 8 ka
-fit init # 2 ka
-fit init # 6 ka
-fit init # 0 ka
-fit init # 1 ka
-fit init # 7 ka
-fit init # 4 ut
-fit init # 9 ut
-fit init # 8 ut
-fit init # 6 ut
-fit init # 5 ut
-fit init # 0 ut
-fit init # 1 ut
-fit init # 3 ut
-fit init # 2 ut
-fit init # 7 ut
-fit init # 7 sk
-fit init # 9 sk
-fit init # 0 sk
-fit init # 1 sk
-fit init # 2 sk
-fit init # 5 sk
-fit init # 3 sk
-fit init # 8 sk
-fit init # 4 sk
-fit init # 6 sk
-fit init # 4 ld
-fit init # 8 ld
-fit init # 0 ld
-fit init # 7 ld
-fit init # 5 ld
-fit init # 9 ld
-fit init # 1 ld
-fit init # 2 ld
-fit init # 6 ld
-fit init # 3 ld
-fit init # 7 ch
-fit init # 2 ch
-fit init # 3 ch
-fit init # 4 ch
-fit init # 6 ch
-fit init # 0 ch
-fit init # 1 ch
-fit init # 9 ch
-fit init # 5 ch
-fit init # 8 ch
-fit init # 3 mz
-fit init # 1 mz
-fit init # 6 mz
-fit init # 2 mz
-fit init # 7 mz
-fit init # 8 mz
-fit init # 4 mz
-fit init # 9 mz
-fit init # 5 mz
-fit init # 0 mz
-fit init # 6 py
-fit init # 1 py
-fit init # 5 py
-fit init # 2 py
-fit init # 9 py
-fit init # 8 py
-fit init # 0 py
-fit init # 7 py
-fit init # 3 py
-fit init # 4 py
-fit init # 7 mp
-fit init # 9 mp
-fit init # 0 mp
-fit init # 2 mp
-fit init # 6 mp
-fit init # 8 mp
-fit init # 4 mp
-fit init # 3 mp
-fit init # 1 mp
-fit init # 5 mp
-fit init # 9 ml
-fit init # 7 ml
-fit init # 5 ml
-fit init # 2 ml
-fit init # 3 ml
-fit init # 0 ml
-fit init # 8 ml
-fit init # 4 ml
-fit init # 1 ml
-fit init # 6 ml
-fit init # 9 kl
-fit init # 3 kl
-fit init # 6 kl
-fit init # 4 kl
-fit init # 2 kl
-fit init # 5 kl
-fit init # 7 kl
-fit init # 8 kl
-fit init # 0 kl
-fit init # 1 kl
-fit init # 9 jk
-fit init # 6 jk
-fit init # 4 jk
-fit init # 2 jk
-fit init # 1 jk
-fit init # 0 jk
-fit init # 3 jk
-fit init # 8 jk
-fit init # 7 jk
-fit init # 5 jk
-tr initial #1 loss=-0.9406708858160745
-tr initial #2 loss=-0.944272881520078
-tr initial #3 loss=-0.9445214903864251
-tr initial #4
-tr initial #5
-tr initial #6
-tr initial #7
-tr initial #8 loss=-0.9447387893469629
-tr initial #9
-tr initial #10
-120.1 minutes in total for tr
+jk initial #1 loss=-0.9871700927614065
+jk initial #2 loss=-0.9872037610042897
+jk initial #3
+jk initial #4 loss=-0.9873714191844841
+jk initial #5
+jk initial #6
+jk initial #7
+jk initial #8
+jk initial #9
+jk initial #10 loss=-0.9873721784888613
+100.0 minutes in total for jk
 
-ar initial #1 loss=-0.9567464729531876
-ar initial #2
-ar initial #3
-ar initial #4
-ar initial #5
-ar initial #6
-ar initial #7
-ar initial #8
-ar initial #9
-ar initial #10
-109.8 minutes in total for ar
-
-nl initial #1 loss=-0.9094864543659663
-nl initial #2 loss=-0.9151723333384537
-nl initial #3
-nl initial #4 loss=-0.9156679904762103
-nl initial #5
-nl initial #6
-nl initial #7
-nl initial #8
-nl initial #9
-nl initial #10
-122.3 minutes in total for nl
-
-br initial #1 loss=-0.9963514322905263
-br initial #2
-br initial #3
-br initial #4
-br initial #5
-br initial #6 loss=-0.9967814064430714
-br initial #7
-br initial #8
-br initial #9
-br initial #10
-120.6 minutes in total for br
-
-wb initial #1 loss=-0.9921679195497568
-wb initial #2 loss=-0.9929667387364305
-wb initial #3 loss=-0.9943003968534765
-wb initial #4 loss=-0.994500403642777
-wb initial #5
-wb initial #6
-wb initial #7
-wb initial #8 loss=-0.9957989740246639
-wb initial #9
-wb initial #10
-123.8 minutes in total for wb
-
-mh initial #1 loss=-0.9870521840623981
-mh initial #2 loss=-0.9889050610274653
-mh initial #3
-mh initial #4 loss=-0.9889177948471553
-mh initial #5
-mh initial #6
-mh initial #7 loss=-0.9894588867474946
-mh initial #8
-mh initial #9
-mh initial #10
-125.6 minutes in total for mh
-
-pb initial #1 loss=-0.982686409049176
-pb initial #2 loss=-0.9827944633705923
-pb initial #3
+pb initial #1 loss=-0.9812188925269103
+pb initial #2 loss=-0.9814175756134466
+pb initial #3 loss=-0.9821670940410868
 pb initial #4
 pb initial #5
 pb initial #6
@@ -2964,262 +2435,503 @@ pb initial #7
 pb initial #8
 pb initial #9
 pb initial #10
-125.8 minutes in total for pb
+100.5 minutes in total for pb
 
-hr initial #1 loss=-0.9934039941207977
-hr initial #2
-hr initial #3
-hr initial #4 loss=-0.9936448224528894
-hr initial #5
-hr initial #6
-hr initial #7
-hr initial #8 loss=-0.9940629464675754
-hr initial #9
-hr initial #10
-126.7 minutes in total for hr
-
-dn_dd initial #1 loss=-0.927227097111203
-dn_dd initial #2
-dn_dd initial #3
-dn_dd initial #4
-dn_dd initial #5
-dn_dd initial #6
-dn_dd initial #7 loss=-0.9274718808946858
-dn_dd initial #8
-dn_dd initial #9
-dn_dd initial #10
-127.0 minutes in total for dn_dd
-
-tg initial #1 loss=-0.9861224429767995
-tg initial #2 loss=-0.9870903941224587
-tg initial #3 loss=-0.9872285825139839
-tg initial #4
-tg initial #5
-tg initial #6 loss=-0.9876927760789892
-tg initial #7
-tg initial #8 loss=-0.9878642690125408
-tg initial #9
-tg initial #10
-127.0 minutes in total for tg
-
-ap initial #1 loss=-0.9883082177347186
-ap initial #2 loss=-0.9887866510729725
-ap initial #3
-ap initial #4
-ap initial #5
-ap initial #6
-ap initial #7
-ap initial #8 loss=-0.9889497726218902
-ap initial #9 loss=-0.9894912519269212
-ap initial #10
-127.1 minutes in total for ap
-
-an initial #1 loss=-0.9491762970245463
-an initial #2 loss=-0.9496498764832993
-an initial #3 loss=-0.9503510693882706
-an initial #4
-an initial #5
-an initial #6
-an initial #7
-an initial #8
-an initial #9
-an initial #10
-123.2 minutes in total for an
-
-jh initial #1 loss=-0.9852650333601674
-jh initial #2
-jh initial #3 loss=-0.9856446361981178
-jh initial #4
-jh initial #5 loss=-0.9856919449244808
-jh initial #6
-jh initial #7 loss=-0.9858242248036332
-jh initial #8
-jh initial #9
-jh initial #10
-121.7 minutes in total for jh
-
-hp initial #1 loss=-0.9612457560950961
-hp initial #2 loss=-0.9625086471085543
-hp initial #3
-hp initial #4 loss=-0.9626984402803963
-hp initial #5
-hp initial #6
-hp initial #7
-hp initial #8
-hp initial #9 loss=-0.9634031690189114
-hp initial #10
-127.2 minutes in total for hp
-
-up initial #1 loss=-0.9970241932833502
-up initial #2
-up initial #3 loss=-0.9970768673303505
-up initial #4 loss=-0.9970926943568771
-up initial #5
-up initial #6 loss=-0.9971315956910385
-up initial #7
-up initial #8
-up initial #9
-up initial #10 loss=-0.9972978517515405
-127.3 minutes in total for up
-
-ga initial #1 loss=-0.9778554498875689
-ga initial #2
-ga initial #3
-ga initial #4
-ga initial #5
-ga initial #6 loss=-0.9782874234964435
-ga initial #7
-ga initial #8 loss=-0.9784856473456118
-ga initial #9
-ga initial #10
-126.3 minutes in total for ga
-
-ka initial #1 loss=-0.9921408406577557
-ka initial #2
-ka initial #3
-ka initial #4
-ka initial #5
-ka initial #6
-ka initial #7
-ka initial #8
-ka initial #9
-ka initial #10
-127.4 minutes in total for ka
-
-sk initial #1 loss=-0.9024850696220752
-sk initial #2
-sk initial #3
-sk initial #4
-sk initial #5
-sk initial #6
-sk initial #7 loss=-0.9025655050185714
-sk initial #8
-sk initial #9
-sk initial #10
-127.9 minutes in total for sk
-
-rj initial #1 loss=-0.9968221545954835
-rj initial #2
-rj initial #3 loss=-0.9970634641076507
-rj initial #4
-rj initial #5
-rj initial #6 loss=-0.9971916532483718
-rj initial #7 loss=-0.9974941185928835
-rj initial #8
-rj initial #9 loss=-0.9978070104364624
-rj initial #10
-127.1 minutes in total for rj
-
-ld initial #1 loss=-0.9313997319159875
-ld initial #2
-ld initial #3 loss=-0.9319120330652604
-ld initial #4
-ld initial #5
-ld initial #6 loss=-0.9333262372583014
-ld initial #7
-ld initial #8
-ld initial #9
-ld initial #10
-128.2 minutes in total for ld
-
-mn initial #1 loss=-0.9716923760442687
-mn initial #2
-mn initial #3 loss=-0.9717614229002277
-mn initial #4
-mn initial #5
-mn initial #6
-mn initial #7 loss=-0.9717723658956019
-mn initial #8
-mn initial #9 loss=-0.9717858965112322
-mn initial #10
-122.3 minutes in total for mn
-
-ch initial #1 loss=-0.9837191342885904
-ch initial #2 loss=-0.9838451723993277
-ch initial #3
-ch initial #4 loss=-0.9849037356140508
-ch initial #5 loss=-0.985060144421298
-ch initial #6 loss=-0.9851318959109827
-ch initial #7 loss=-0.9852841699010023
-ch initial #8
-ch initial #9
-ch initial #10
-128.2 minutes in total for ch
-
-as initial #1 loss=-0.98520559620103
-as initial #2
-as initial #3 loss=-0.9866085352447276
-as initial #4
-as initial #5
-as initial #6
-as initial #7 loss=-0.9868909742550007
-as initial #8
-as initial #9
-as initial #10
-124.7 minutes in total for as
-
-ut initial #1 loss=-0.9845621084563484
-ut initial #2 loss=-0.9866429594822038
-ut initial #3
-ut initial #4
-ut initial #5
-ut initial #6 loss=-0.9867535401411567
-ut initial #7
-ut initial #8 loss=-0.9868935810246159
-ut initial #9 loss=-0.9877409095137992
-ut initial #10
-127.9 minutes in total for ut
-
-mz initial #1 loss=-0.896938764036891
-mz initial #2 loss=-0.8979838782494021
-mz initial #3
-mz initial #4
-mz initial #5
-mz initial #6
-mz initial #7 loss=-0.898012726717324
-mz initial #8
-mz initial #9
-mz initial #10
-128.4 minutes in total for mz
-
-tn initial #1 loss=-0.9954134633239284
+tn initial #1 loss=-0.9983540542218796
 tn initial #2
-tn initial #3
+tn initial #3 loss=-0.9983976966273999
 tn initial #4
-tn initial #5 loss=-0.9956970389868974
+tn initial #5
 tn initial #6
 tn initial #7
 tn initial #8
 tn initial #9
 tn initial #10
-118.6 minutes in total for tn
+100.8 minutes in total for tn
 
-py initial #1 loss=-0.9778133714180881
-py initial #2 loss=-0.980411111378447
+ga initial #1 loss=-0.9876325960792175
+ga initial #2
+ga initial #3 loss=-0.9877380025688544
+ga initial #4
+ga initial #5 loss=-0.9878264679971688
+ga initial #6
+ga initial #7
+ga initial #8
+ga initial #9
+ga initial #10
+100.9 minutes in total for ga
+
+py initial #1 loss=-0.9788830631826441
+py initial #2 loss=-0.9789115293029524
 py initial #3
 py initial #4
-py initial #5
-py initial #6
-py initial #7
+py initial #5 loss=-0.9790025030895378
+py initial #6 loss=-0.979089699746326
+py initial #7 loss=-0.9792564025697174
 py initial #8
 py initial #9
 py initial #10
-128.4 minutes in total for py
+101.1 minutes in total for py
 
-mp initial #1 loss=-0.9976869760891933
-mp initial #2 loss=-0.9977834028298207
-mp initial #3 loss=-0.9978082891008152
-mp initial #4
-mp initial #5
-mp initial #6 loss=-0.9978469196480386
-mp initial #7 loss=-0.9979583766844807
-mp initial #8
-mp initial #9
-mp initial #10
-128.4 minutes in total for mp
+kl initial #1 loss=-0.9903757754221687
+kl initial #2
+kl initial #3
+kl initial #4
+kl initial #5
+kl initial #6
+kl initial #7
+kl initial #8 loss=-0.9905089531107631
+kl initial #9
+kl initial #10
+102.6 minutes in total for kl
 
-ml initial #1 loss=-0.971223524613964
-ml initial #2
+102.652 minutes for all states ending on 2021-04-24
+MT fitting init ka
+MT fitting init hr
+MT fitting init tg
+MT fitting init rj
+MT fitting init jk
+MT fitting init dl
+MT fitting init kl
+MT fitting init la
+MT fitting init up
+MT fitting init br
+MT fitting init py
+MT fitting init mp
+MT fitting init ml
+MT fitting init or
+MT fitting init tr
+MT fitting init ga
+MT fitting init nl
+MT fitting init as
+MT fitting init gj
+MT fitting init ld
+MT fitting init mn
+MT fitting init hp
+MT fitting init ar
+MT fitting init an
+MT fitting init mz
+MT fitting init mh
+MT fitting init ct
+MT fitting init tn
+MT fitting init ap
+MT fitting init dn_dd
+MT fitting init sk
+MT fitting init ut
+MT fitting init pb
+MT fitting init wb
+MT fitting init ch
+MT fitting init jh
+fit init # 7 ct
+fit init # 2 ct
+fit init # 8 ct
+fit init # 3 ct
+fit init # 9 ct
+fit init # 5 ct
+fit init # 0 ct
+fit init # 4 ct
+fit init # 6 ct
+fit init # 1 ct
+fit init # 7 an
+fit init # 1 an
+fit init # 6 an
+fit init # 5 an
+fit init # 4 an
+fit init # 0 an
+fit init # 2 an
+fit init # 8 an
+fit init # 9 an
+fit init # 3 an
+fit init # 9 ld
+fit init # 6 ld
+fit init # 1 ld
+fit init # 0 ld
+fit init # 4 ld
+fit init # 5 ld
+fit init # 8 ld
+fit init # 2 ld
+fit init # 7 ld
+fit init # 3 ld
+fit init # 7 ml
+fit init # 8 ml
+fit init # 2 ml
+fit init # 3 ml
+fit init # 4 ml
+fit init # 9 ml
+fit init # 1 ml
+fit init # 6 ml
+fit init # 5 ml
+fit init # 0 ml
+fit init # 9 mp
+fit init # 6 mp
+fit init # 7 mp
+fit init # 8 mp
+fit init # 4 mp
+fit init # 0 mp
+fit init # 5 mp
+fit init # 2 mp
+fit init # 1 mp
+fit init # 3 mp
+fit init # 5 mh
+fit init # 0 mh
+fit init # 6 mh
+fit init # 4 mh
+fit init # 2 mh
+fit init # 1 mh
+fit init # 3 mh
+fit init # 9 mh
+fit init # 7 mh
+fit init # 8 mh
+fit init # 7 gj
+fit init # 2 gj
+fit init # 9 gj
+fit init # 5 gj
+fit init # 3 gj
+fit init # 6 gj
+fit init # 8 gj
+fit init # 1 gj
+fit init # 0 gj
+fit init # 4 gj
+fit init # 0 dn_dd
+fit init # 4 dn_dd
+fit init # 3 dn_dd
+fit init # 8 dn_dd
+fit init # 9 dn_dd
+fit init # 7 dn_dd
+fit init # 6 dn_dd
+fit init # 1 dn_dd
+fit init # 2 dn_dd
+fit init # 5 dn_dd
+fit init # 7 tr
+fit init # 9 tr
+fit init # 5 tr
+fit init # 2 tr
+fit init # 6 tr
+fit init # 4 tr
+fit init # 0 tr
+fit init # 8 tr
+fit init # 3 tr
+fit init # 1 tr
+fit init # 5 as
+fit init # 7 as
+fit init # 2 as
+fit init # 9 as
+fit init # 4 as
+fit init # 1 as
+fit init # 6 as
+fit init # 3 as
+fit init # 8 as
+fit init # 0 as
+fit init # 1 or
+fit init # 6 or
+fit init # 3 or
+fit init # 8 or
+fit init # 9 or
+fit init # 4 or
+fit init # 7 or
+fit init # 5 or
+fit init # 2 or
+fit init # 0 or
+fit init # 4 ut
+fit init # 6 ut
+fit init # 7 ut
+fit init # 3 ut
+fit init # 9 ut
+fit init # 5 ut
+fit init # 2 ut
+fit init # 8 ut
+fit init # 0 ut
+fit init # 1 ut
+fit init # 3 hr
+fit init # 0 hr
+fit init # 5 hr
+fit init # 8 hr
+fit init # 9 hr
+fit init # 4 hr
+fit init # 2 hr
+fit init # 1 hr
+fit init # 6 hr
+fit init # 7 hr
+fit init # 7 mz
+fit init # 8 mz
+fit init # 0 mz
+fit init # 9 mz
+fit init # 5 mz
+fit init # 2 mz
+fit init # 1 mz
+fit init # 3 mz
+fit init # 4 mz
+fit init # 6 mz
+fit init # 6 jh
+fit init # 7 jh
+fit init # 4 jh
+fit init # 0 jh
+fit init # 5 jh
+fit init # 1 jh
+fit init # 3 jh
+fit init # 2 jh
+fit init # 8 jh
+fit init # 9 jh
+fit init # 5 py
+fit init # 1 py
+fit init # 3 py
+fit init # 8 py
+fit init # 0 py
+fit init # 2 py
+fit init # 7 py
+fit init # 9 py
+fit init # 6 py
+fit init # 4 py
+fit init # 7 tg
+fit init # 0 tg
+fit init # 2 tg
+fit init # 9 tg
+fit init # 3 tg
+fit init # 6 tg
+fit init # 5 tg
+fit init # 1 tg
+fit init # 8 tg
+fit init # 4 tg
+fit init # 0 hp
+fit init # 9 hp
+fit init # 7 hp
+fit init # 1 hp
+fit init # 3 hp
+fit init # 4 hp
+fit init # 5 hp
+fit init # 2 hp
+fit init # 6 hp
+fit init # 8 hp
+fit init # 2 wb
+fit init # 9 wb
+fit init # 1 wb
+fit init # 6 wb
+fit init # 5 wb
+fit init # 8 wb
+fit init # 3 wb
+fit init # 0 wb
+fit init # 7 wb
+fit init # 4 wb
+fit init # 7 up
+fit init # 3 up
+fit init # 6 up
+fit init # 9 up
+fit init # 8 up
+fit init # 1 up
+fit init # 4 up
+fit init # 0 up
+fit init # 5 up
+fit init # 2 up
+fit init # 9 ar
+fit init # 2 ar
+fit init # 3 ar
+fit init # 7 ar
+fit init # 6 ar
+fit init # 8 ar
+fit init # 5 ar
+fit init # 1 ar
+fit init # 4 ar
+fit init # 0 ar
+fit init # 5 ap
+fit init # 7 ap
+fit init # 8 ap
+fit init # 6 ap
+fit init # 3 ap
+fit init # 9 ap
+fit init # 2 ap
+fit init # 4 ap
+fit init # 0 ap
+fit init # 1 ap
+fit init # 6 br
+fit init # 5 br
+fit init # 3 br
+fit init # 2 br
+fit init # 1 br
+fit init # 9 br
+fit init # 8 br
+fit init # 4 br
+fit init # 0 br
+fit init # 7 br
+fit init # 9 mn
+fit init # 6 mn
+fit init # 5 mn
+fit init # 2 mn
+fit init # 4 mn
+fit init # 1 mn
+fit init # 8 mn
+fit init # 3 mn
+fit init # 0 mn
+fit init # 7 mn
+fit init # 5 ka
+fit init # 3 ka
+fit init # 9 ka
+fit init # 4 ka
+fit init # 7 ka
+fit init # 1 ka
+fit init # 6 ka
+fit init # 8 ka
+fit init # 0 ka
+fit init # 2 ka
+fit init # 7 rj
+fit init # 2 rj
+fit init # 9 rj
+fit init # 4 rj
+fit init # 3 rj
+fit init # 6 rj
+fit init # 0 rj
+fit init # 8 rj
+fit init # 1 rj
+fit init # 5 rj
+fit init # 5 nl
+fit init # 1 nl
+fit init # 4 nl
+fit init # 2 nl
+fit init # 6 nl
+fit init # 3 nl
+fit init # 9 nl
+fit init # 0 nl
+fit init # 7 nl
+fit init # 8 nl
+fit init # 9 ch
+fit init # 7 ch
+fit init # 3 ch
+fit init # 8 ch
+fit init # 5 ch
+fit init # 1 ch
+fit init # 2 ch
+fit init # 4 ch
+fit init # 0 ch
+fit init # 6 ch
+fit init # 8 pb
+fit init # 6 pb
+fit init # 7 pb
+fit init # 4 pb
+fit init # 0 pb
+fit init # 3 pb
+fit init # 9 pb
+fit init # 1 pb
+fit init # 5 pb
+fit init # 2 pb
+fit init # 9 sk
+fit init # 4 sk
+fit init # 3 sk
+fit init # 1 sk
+fit init # 7 sk
+fit init # 0 sk
+fit init # 8 sk
+fit init # 2 sk
+fit init # 5 sk
+fit init # 6 sk
+fit init # 4 dl
+fit init # 7 dl
+fit init # 6 dl
+fit init # 8 dl
+fit init # 5 dl
+fit init # 9 dl
+fit init # 0 dl
+fit init # 3 dl
+fit init # 1 dl
+fit init # 2 dl
+fit init # 8 ga
+fit init # 9 ga
+fit init # 4 ga
+fit init # 5 ga
+fit init # 1 ga
+fit init # 6 ga
+fit init # 7 ga
+fit init # 3 ga
+fit init # 2 ga
+fit init # 0 ga
+fit init # 5 tn
+fit init # 2 tn
+fit init # 9 tn
+fit init # 8 tn
+fit init # 1 tn
+fit init # 3 tn
+fit init # 0 tn
+fit init # 7 tn
+fit init # 4 tn
+fit init # 6 tn
+fit init # 7 la
+fit init # 4 la
+fit init # 9 la
+fit init # 3 la
+fit init # 1 la
+fit init # 2 la
+fit init # 0 la
+fit init # 5 la
+fit init # 8 la
+fit init # 6 la
+fit init # 4 jk
+fit init # 8 jk
+fit init # 7 jk
+fit init # 2 jk
+fit init # 0 jk
+fit init # 9 jk
+fit init # 6 jk
+fit init # 5 jk
+fit init # 1 jk
+fit init # 3 jk
+fit init # 1 kl
+fit init # 6 kl
+fit init # 3 kl
+fit init # 4 kl
+fit init # 5 kl
+fit init # 8 kl
+fit init # 2 kl
+fit init # 9 kl
+fit init # 0 kl
+fit init # 7 kl
+ct initial #1 loss=-0.9936476068408544
+ct initial #2
+ct initial #3
+ct initial #4
+ct initial #5
+ct initial #6
+ct initial #7
+ct initial #8 loss=-0.9937014995038289
+ct initial #9
+ct initial #10
+94.0 minutes in total for ct
+
+an initial #1 loss=-0.9588736129817903
+an initial #2 loss=-0.9590823809249469
+an initial #3 loss=-0.9591422133538944
+an initial #4
+an initial #5
+an initial #6
+an initial #7 loss=-0.9591637974692623
+an initial #8
+an initial #9
+an initial #10
+101.1 minutes in total for an
+
+or initial #1 loss=-0.9946278956691901
+or initial #2
+or initial #3 loss=-0.9946696030678266
+or initial #4
+or initial #5
+or initial #6
+or initial #7
+or initial #8
+or initial #9
+or initial #10
+107.4 minutes in total for or
+
+mh initial #1 loss=-0.9919006240984538
+mh initial #2
+mh initial #3 loss=-0.9919076756696773
+mh initial #4
+mh initial #5 loss=-0.9920103807452361
+mh initial #6
+mh initial #7
+mh initial #8
+mh initial #9
+mh initial #10 loss=-0.99204963636033
+106.4 minutes in total for mh
+
+ml initial #1 loss=-0.9732188565677978
+ml initial #2 loss=-0.9735679979657411
 ml initial #3
 ml initial #4
 ml initial #5
@@ -3228,90 +2940,396 @@ ml initial #7
 ml initial #8
 ml initial #9
 ml initial #10
-128.6 minutes in total for ml
+104.7 minutes in total for ml
 
-kl initial #1 loss=-0.9832243314813857
-kl initial #2
-kl initial #3
-kl initial #4 loss=-0.983510764238705
-kl initial #5 loss=-0.9836700968801574
-kl initial #6
-kl initial #7
-kl initial #8
-kl initial #9
-kl initial #10
-129.1 minutes in total for kl
+hr initial #1 loss=-0.9955252834249712
+hr initial #2 loss=-0.996776563685993
+hr initial #3
+hr initial #4 loss=-0.9969083352908733
+hr initial #5 loss=-0.9969362961023985
+hr initial #6 loss=-0.9969557410929833
+hr initial #7
+hr initial #8
+hr initial #9
+hr initial #10
+107.7 minutes in total for hr
 
-jk initial #1 loss=-0.9792042153267148
-jk initial #2
-jk initial #3
-jk initial #4
-jk initial #5
-jk initial #6
-jk initial #7 loss=-0.9795472089765132
-jk initial #8 loss=-0.9801651390218377
-jk initial #9 loss=-0.9805774846179631
-jk initial #10
-129.2 minutes in total for jk
-
-ct initial #1 loss=-0.9913904446221878
-ct initial #2 loss=-0.9917987285767267
-ct initial #3
-ct initial #4
-ct initial #5
-ct initial #6 loss=-0.9918076885174536
-ct initial #7
-ct initial #8
-ct initial #9
-ct initial #10
-126.1 minutes in total for ct
-
-la initial #1 loss=-0.9255129000339324
-la initial #2 loss=-0.9255893703556162
-la initial #3 loss=-0.9256488129722814
-la initial #4
-la initial #5
-la initial #6
-la initial #7
-la initial #8
-la initial #9
-la initial #10
-123.6 minutes in total for la
-
-dl initial #1 loss=-0.9943896675894027
-dl initial #2
-dl initial #3
-dl initial #4
-dl initial #5 loss=-0.9943936552122647
-dl initial #6
-dl initial #7
-dl initial #8
-dl initial #9
-dl initial #10
-124.3 minutes in total for dl
-
-gj initial #1 loss=-0.9984862751266993
-gj initial #2 loss=-0.998631991343106
-gj initial #3 loss=-0.9986341637512195
-gj initial #4
-gj initial #5 loss=-0.9986949362999933
+gj initial #1 loss=-0.9990659102027932
+gj initial #2 loss=-0.9990902123573208
+gj initial #3
+gj initial #4 loss=-0.9991723245336526
+gj initial #5
 gj initial #6
-gj initial #7
-gj initial #8 loss=-0.9987408892798953
+gj initial #7 loss=-0.9992310561223051
+gj initial #8
 gj initial #9
 gj initial #10
-126.1 minutes in total for gj
+107.1 minutes in total for gj
 
-or initial #1 loss=-0.9921172946166569
-or initial #2 loss=-0.9935537274268048
-or initial #3 loss=-0.9936870104273253
-or initial #4
-or initial #5
-or initial #6
-or initial #7
-or initial #8
-or initial #9
-or initial #10
-126.0 minutes in total for or
+mp initial #1 loss=-0.9982203411547762
+mp initial #2
+mp initial #3 loss=-0.9982668631698485
+mp initial #4
+mp initial #5
+mp initial #6
+mp initial #7
+mp initial #8
+mp initial #9
+mp initial #10
+105.6 minutes in total for mp
 
-129.24 minutes for all states ending on 2021-04-30
+dn_dd initial #1 loss=-0.9271587232784051
+dn_dd initial #2 loss=-0.9288275816575186
+dn_dd initial #3
+dn_dd initial #4
+dn_dd initial #5
+dn_dd initial #6
+dn_dd initial #7 loss=-0.9289074739747033
+dn_dd initial #8
+dn_dd initial #9
+dn_dd initial #10 loss=-0.9290658256030193
+107.1 minutes in total for dn_dd
+
+tr initial #1 loss=-0.9574328906428808
+tr initial #2
+tr initial #3
+tr initial #4
+tr initial #5
+tr initial #6 loss=-0.9575761191738396
+tr initial #7
+tr initial #8
+tr initial #9
+tr initial #10
+107.3 minutes in total for tr
+
+as initial #1 loss=-0.9909575994940097
+as initial #2
+as initial #3
+as initial #4
+as initial #5
+as initial #6
+as initial #7
+as initial #8
+as initial #9
+as initial #10
+107.3 minutes in total for as
+
+ut initial #1 loss=-0.9931803177540669
+ut initial #2
+ut initial #3 loss=-0.9932269112510557
+ut initial #4
+ut initial #5
+ut initial #6
+ut initial #7
+ut initial #8 loss=-0.993355834594782
+ut initial #9
+ut initial #10
+107.5 minutes in total for ut
+
+ld initial #1 loss=-0.931592978026182
+ld initial #2 loss=-0.9381589498452496
+ld initial #3
+ld initial #4
+ld initial #5
+ld initial #6
+ld initial #7
+ld initial #8
+ld initial #9
+ld initial #10
+103.4 minutes in total for ld
+
+mz initial #1 loss=-0.9070624991988933
+mz initial #2 loss=-0.909137892200271
+mz initial #3 loss=-0.9093976331138816
+mz initial #4 loss=-0.9094569575029103
+mz initial #5
+mz initial #6
+mz initial #7
+mz initial #8 loss=-0.909667196328363
+mz initial #9
+mz initial #10
+107.8 minutes in total for mz
+
+jh initial #1 loss=-0.9873453931922512
+jh initial #2
+jh initial #3
+jh initial #4
+jh initial #5
+jh initial #6
+jh initial #7
+jh initial #8
+jh initial #9
+jh initial #10
+108.3 minutes in total for jh
+
+py initial #1 loss=-0.9863377650162968
+py initial #2
+py initial #3 loss=-0.9865162953129587
+py initial #4
+py initial #5
+py initial #6
+py initial #7
+py initial #8
+py initial #9 loss=-0.9865578719040294
+py initial #10
+108.4 minutes in total for py
+
+tg initial #1 loss=-0.9885000381075878
+tg initial #2
+tg initial #3
+tg initial #4 loss=-0.98889178536713
+tg initial #5
+tg initial #6
+tg initial #7
+tg initial #8
+tg initial #9
+tg initial #10 loss=-0.9889615678048751
+108.9 minutes in total for tg
+
+hp initial #1 loss=-0.9760764381093318
+hp initial #2 loss=-0.9763333187409149
+hp initial #3
+hp initial #4 loss=-0.9773668347688423
+hp initial #5
+hp initial #6
+hp initial #7
+hp initial #8
+hp initial #9
+hp initial #10
+109.2 minutes in total for hp
+
+up initial #1 loss=-0.997297296339906
+up initial #2 loss=-0.9973490330516365
+up initial #3
+up initial #4
+up initial #5
+up initial #6
+up initial #7
+up initial #8
+up initial #9
+up initial #10
+109.9 minutes in total for up
+
+wb initial #1 loss=-0.9989102886286279
+wb initial #2
+wb initial #3 loss=-0.9989300207462137
+wb initial #4 loss=-0.9989843940899229
+wb initial #5
+wb initial #6
+wb initial #7
+wb initial #8
+wb initial #9
+wb initial #10
+109.6 minutes in total for wb
+
+ar initial #1 loss=-0.9615838674546036
+ar initial #2 loss=-0.9617709860690336
+ar initial #3
+ar initial #4
+ar initial #5
+ar initial #6 loss=-0.9617730588675862
+ar initial #7
+ar initial #8 loss=-0.9618436127994047
+ar initial #9
+ar initial #10 loss=-0.9618610619874401
+110.0 minutes in total for ar
+
+ap initial #1 loss=-0.9922889871777717
+ap initial #2
+ap initial #3 loss=-0.9923208848849043
+ap initial #4
+ap initial #5
+ap initial #6
+ap initial #7
+ap initial #8 loss=-0.9923240187740763
+ap initial #9
+ap initial #10
+110.1 minutes in total for ap
+
+br initial #1 loss=-0.9972511733123748
+br initial #2
+br initial #3 loss=-0.997269284995403
+br initial #4 loss=-0.9974363580914156
+br initial #5
+br initial #6
+br initial #7
+br initial #8
+br initial #9
+br initial #10
+110.2 minutes in total for br
+
+mn initial #1 loss=-0.9882757847435003
+mn initial #2 loss=-0.9887868766706155
+mn initial #3 loss=-0.9888494817203941
+mn initial #4
+mn initial #5
+mn initial #6
+mn initial #7
+mn initial #8
+mn initial #9
+mn initial #10 loss=-0.9889018544452224
+110.4 minutes in total for mn
+
+rj initial #1 loss=-0.9984358791791361
+rj initial #2
+rj initial #3
+rj initial #4
+rj initial #5 loss=-0.9984601892889642
+rj initial #6 loss=-0.9984699552449869
+rj initial #7
+rj initial #8
+rj initial #9 loss=-0.9984793294032673
+rj initial #10 loss=-0.9985537443815052
+110.5 minutes in total for rj
+
+nl initial #1 loss=-0.9223239145171377
+nl initial #2 loss=-0.9224386662489676
+nl initial #3 loss=-0.9225038280189952
+nl initial #4 loss=-0.9225121262949028
+nl initial #5
+nl initial #6 loss=-0.922587472625493
+nl initial #7
+nl initial #8
+nl initial #9
+nl initial #10
+110.9 minutes in total for nl
+
+ka initial #1 loss=-0.9954071643737757
+ka initial #2
+ka initial #3 loss=-0.9955189253434814
+ka initial #4
+ka initial #5
+ka initial #6 loss=-0.9955463868202549
+ka initial #7
+ka initial #8
+ka initial #9
+ka initial #10 loss=-0.9955712593611894
+110.5 minutes in total for ka
+
+ch initial #1 loss=-0.9888538061565536
+ch initial #2 loss=-0.9890232571786461
+ch initial #3 loss=-0.9892036651923384
+ch initial #4 loss=-0.9892671496974463
+ch initial #5
+ch initial #6
+ch initial #7
+ch initial #8 loss=-0.989274317053176
+ch initial #9 loss=-0.9893228150928716
+ch initial #10 loss=-0.989363789469219
+111.2 minutes in total for ch
+
+pb initial #1 loss=-0.988695924322339
+pb initial #2
+pb initial #3
+pb initial #4
+pb initial #5
+pb initial #6
+pb initial #7 loss=-0.9888137592109829
+pb initial #8
+pb initial #9
+pb initial #10
+111.5 minutes in total for pb
+
+sk initial #1 loss=-0.9126671011237386
+sk initial #2 loss=-0.9126901529216409
+sk initial #3 loss=-0.912890914956315
+sk initial #4 loss=-0.9130135651641307
+sk initial #5
+sk initial #6
+sk initial #7
+sk initial #8 loss=-0.9131646109475432
+sk initial #9
+sk initial #10
+111.7 minutes in total for sk
+
+dl initial #1 loss=-0.994468128510225
+dl initial #2 loss=-0.994468735627903
+dl initial #3 loss=-0.994517269868469
+dl initial #4 loss=-0.994699800179076
+dl initial #5
+dl initial #6
+dl initial #7
+dl initial #8 loss=-0.9947372592859752
+dl initial #9
+dl initial #10
+111.7 minutes in total for dl
+
+ga initial #1 loss=-0.9902199072861497
+ga initial #2 loss=-0.9904559504786261
+ga initial #3
+ga initial #4
+ga initial #5
+ga initial #6 loss=-0.9908033759641265
+ga initial #7
+ga initial #8
+ga initial #9
+ga initial #10
+111.7 minutes in total for ga
+
+tn initial #1 loss=-0.9989097151650216
+tn initial #2
+tn initial #3
+tn initial #4 loss=-0.9989229256743868
+tn initial #5
+tn initial #6 loss=-0.9989859650908945
+tn initial #7
+tn initial #8
+tn initial #9
+tn initial #10
+111.7 minutes in total for tn
+
+la initial #1 loss=-0.9293164170755613
+la initial #2 loss=-0.9294053992222042
+la initial #3
+la initial #4
+la initial #5
+la initial #6 loss=-0.9294106274414502
+la initial #7
+la initial #8
+la initial #9 loss=-0.9294358411129438
+la initial #10
+111.8 minutes in total for la
+
+jk initial #1 loss=-0.9904352375379067
+jk initial #2 loss=-0.9904383114976864
+jk initial #3 loss=-0.9906961075325957
+jk initial #4
+jk initial #5 loss=-0.9910399090327487
+jk initial #6
+jk initial #7 loss=-0.9910796763780987
+jk initial #8
+jk initial #9
+jk initial #10
+113.4 minutes in total for jk
+
+kl initial #1 loss=-0.9879007485637927
+kl initial #2
+kl initial #3
+kl initial #4
+kl initial #5
+kl initial #6 loss=-0.9879664356271489
+kl initial #7
+kl initial #8 loss=-0.9880716494798651
+kl initial #9
+kl initial #10
+114.5 minutes in total for kl
+
+114.489 minutes for all states ending on 2021-04-30
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 3830, in <module>
+    main()
+  File "Fitting_India_split_reg.py", line 3806, in main
+    RMSE_all_init('2021-04-11')
+  File "Fitting_India_split_reg.py", line 3108, in RMSE_all_init
+    df3 = pd.read_csv(f'{sim_folder}/{state}/sim.csv')
+  File "/home/cc/.local/lib/python3.8/site-packages/pandas/io/parsers/readers.py", line 912, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/home/cc/.local/lib/python3.8/site-packages/pandas/io/parsers/readers.py", line 577, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/home/cc/.local/lib/python3.8/site-packages/pandas/io/parsers/readers.py", line 1407, in __init__
+    self._engine = self._make_engine(f, self.engine)
+  File "/home/cc/.local/lib/python3.8/site-packages/pandas/io/parsers/readers.py", line 1661, in _make_engine
+    self.handles = get_handle(
+  File "/home/cc/.local/lib/python3.8/site-packages/pandas/io/common.py", line 859, in get_handle
+    handle = open(
+FileNotFoundError: [Errno 2] No such file or directory: 'india/T10_noregNo_AsymNo_vac_init_2021-04-11/kl/sim.csv'
