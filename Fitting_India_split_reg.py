@@ -72,9 +72,6 @@ reopen_date2 = '2021-06-10'
 # ending date of the fitting
 fitting_enddate = '2021-12-15'
 
-# ending date of the initial fitting
-init_enddate = '2021-04-11'
-
 # the new reopening date in the forecast. this should not be earlier than the fitting ending date
 reopen_date3 = '2021-12-16'
 
@@ -992,14 +989,17 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     metricf1 = 0.50 * metric1 + 0.50 * metricd1
 
     # calculate the proportion of population carrying antibodies in the simulated results
-    sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
-    metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
+    # sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
+    # metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
+
     # para_er = 0
     para_er = bound_range(point)
     # final value of the loss function
     # return -(0.8 * metricf0 + 0.1 * metricf1 + 0.10 * metric_antibody) + para_er
     # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
-    return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
+    # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
+    return -(0.97 * metricf0 + 0.03 * metricf1) + para_er
+
 
 def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reopen_day2_gov, para_init):
     """
@@ -3077,13 +3077,11 @@ def RMSE_all():
     return
 
 
-def RMSE_all_init(end_date):
+def RMSE_all_init(end_date, path):
     def measure_stat(func, confirmed, G):
         return func(confirmed, G)
 
     sim_date = end_date
-    # sim_folder = f'india/T{num_threads}_fitting_init_{sim_date}'
-    sim_folder = f'india/T{num_threads}_lowANTIBODY_init_{end_date}'
     reopen_day1 = 0
     ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
     DeathFile = 'india/indian_cases_confirmed_deaths.csv'
@@ -3106,7 +3104,7 @@ def RMSE_all_init(end_date):
         reopen_day1 = dates.index(reopen_date1)
         confirmed = list(confirmed.iloc[0].loc[start_date: sim_date])
         death = list(death.iloc[0].loc[start_date: sim_date])
-        df3 = pd.read_csv(f'{sim_folder}/{state}/sim.csv')
+        df3 = pd.read_csv(f'{path}/{state}/sim.csv')
         G = list(df3[df3['series'] == 'G'].iloc[0, 1:])
         D = list(df3[df3['series'] == 'D'].iloc[0, 1:])
         size = len(confirmed)
@@ -3157,7 +3155,7 @@ def RMSE_all_init(end_date):
             'RMSE_death_phase1', 'RMSE_death_phase2', 'R2_confirmed', 'R2_confirmed_phase1', 'R2_confirmed_phase2',
             'R2_death', 'R2_death_phase1', 'R2_death_phase2']
     out_df = pd.DataFrame(out_table, columns=cols)
-    out_df.to_csv(f'{sim_folder}/RMSE.csv', index=False)
+    out_df.to_csv(f'{path}/RMSE.csv', index=False)
 
     fig = plt.figure(figsize=(12, 8))
     fig.suptitle('Fitting for India')
@@ -3196,7 +3194,7 @@ def RMSE_all_init(end_date):
     ax4.legend()
 
     fig.autofmt_xdate()
-    fig.savefig(f'{sim_folder}/IndiaFitting.png', bbox_inches="tight")
+    fig.savefig(f'{path}/IndiaFitting.png', bbox_inches="tight")
     plt.close(fig)
     return
 
@@ -3375,7 +3373,7 @@ def dl_plotter():
     return
 
 
-def fit_all_init(end_date):
+def fit_all_init(end_date, path):
     """
     fit the model for all states for the initial phase only in India with multiprocessing
 
@@ -3393,9 +3391,6 @@ def fit_all_init(end_date):
     The fitting results will be saved in separate folders for each state under the path specified by "path"
     """
 
-    # the output path for the fitting results
-    # path = f'india/T{num_threads}_fitting_init_{end_date}'
-    path = f'india/T{num_threads}_lowANTIBODY_init_{end_date}'
     t1 = time.perf_counter()
     matplotlib.use('Agg')
 
@@ -3637,29 +3632,24 @@ def save_para_all_init(fitting_folder):
     return
 
 
-def init_extension_error():
-    # path = 'india/init_error'
-    path = 'india/init_error_lowANTIBODY'
-    if not os.path.exists(path):
-        os.makedirs(path)
+def init_extension_error(sim_dates, sim_paths, error_path):
+    if not os.path.exists(error_path):
+        os.makedirs(error_path)
     cols = ['Fitting Date', '1 week', '2 weeks', '3 weeks', '4 weeks']
     df_G = pd.DataFrame(columns=cols)
     df_D = pd.DataFrame(columns=cols)
 
-    sim_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
-    for sim_date in sim_dates:
-        dG_err, dD_err = extend_all_init(sim_date, path)
+    for sim_date, sim_path in zip(sim_dates, sim_paths):
+        dG_err, dD_err = extend_all_init(sim_date, sim_path, error_path)
         df_G.loc[len(df_G)] = [sim_date] + dG_err
         df_D.loc[len(df_D)] = [sim_date] + dD_err
 
-    df_G.to_csv(f'{path}/G_error.csv', index=False)
-    df_D.to_csv(f'{path}/D_error.csv', index=False)
+    df_G.to_csv(f'{error_path}/G_error.csv', index=False)
+    df_D.to_csv(f'{error_path}/D_error.csv', index=False)
     return
 
 
-def extend_all_init(end_date, path):
-    # sim_path = f'india/T{num_threads}_fitting_init_{end_date}'
-    sim_path = f'india/T{num_threads}_lowANTIBODY_init_{end_date}'
+def extend_all_init(end_date, sim_path, error_path):
     dG, dD = [], []
     dConfirmed, dDeath = [], []
 
@@ -3706,7 +3696,7 @@ def extend_all_init(end_date, path):
     ax2.axvline(days_full[-7], color='grey', linestyle=':')
     ax2.set_xlim(days_full[0], days_full[-1])
     fig.autofmt_xdate()
-    fig.savefig(f'{path}/{end_date}.png', bbox_inches="tight")
+    fig.savefig(f'{error_path}/{end_date}.png', bbox_inches="tight")
     dG_err = [np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-21])]),
               np.mean([abs(x - y) / y for x, y in zip(dG[-21:-14], dConfirmed[-21:-14])]),
               np.mean([abs(x - y) / y for x, y in zip(dG[-14:-7], dConfirmed[-14:-7])]),
@@ -3800,17 +3790,21 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
     return dG, dD, d_confirmed, d_death, days_full
 
 
-def main():
-    fit_all_init('2021-04-11')
-    fit_all_init('2021-04-18')
-    fit_all_init('2021-04-24')
-    fit_all_init('2021-04-30')
-    RMSE_all_init('2021-04-11')
-    RMSE_all_init('2021-04-18')
-    RMSE_all_init('2021-04-24')
-    RMSE_all_init('2021-04-30')
+def initial_fitting_and_error():
+    init_end_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
+    init_paths = [f'india/T{num_threads}_noANTIBODY_init_{init_end_date}' for init_end_date in init_end_dates]
+    error_path = 'india/init_error_noANTIBODY'
 
-    init_extension_error()
+    for init_end_date, init_path in zip(init_end_dates, init_paths):
+        fit_all_init(init_end_date, init_path)
+        RMSE_all_init(init_end_date, init_path)
+
+    init_extension_error(init_end_dates, init_paths, error_path)
+    return
+
+
+def main():
+    initial_fitting_and_error()
 
     # fit_all_split(fitting_enddate)
     # RMSE_all()
