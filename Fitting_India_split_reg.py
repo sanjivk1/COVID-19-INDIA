@@ -80,7 +80,8 @@ Om_start_date = '2021-12-15'
 
 # starting date and speed of the 1st vaccination period
 vac_date1 = '2021-02-01'
-daily_vspeed1 = 0.0015
+# daily_vspeed1 = 0.0015
+daily_vspeed1 = 0.0010
 
 # starting date and speed of the 2nd vaccination period
 vac_date2 = '2021-06-15'
@@ -3794,16 +3795,18 @@ def initial_fitting_and_error():
     global states
     states_global = states.copy()
     init_end_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
-    init_paths = [f'india/T{num_threads}_noANTIBODY_init_{init_end_date}' for init_end_date in init_end_dates]
-    error_path = 'india/init_error_noANTIBODY'
+    init_paths = [f'india/T{num_threads}_noANTIBODY_lowerVAC_init_{init_end_date}' for init_end_date in init_end_dates]
+    error_path = 'india/init_error_noANTIBODY_lowerVAC'
 
     for init_end_date, init_path in zip(init_end_dates, init_paths):
-        if init_end_date == init_end_dates[0]:
-            states = ['an']
-            fit_all_init(init_end_date, init_path)
-            states = states_global
-        else:
-            fit_all_init(init_end_date, init_path)
+        # if init_end_date == init_end_dates[0]:
+        #     states = ['an']
+        #     fit_all_init(init_end_date, init_path)
+        #     states = states_global
+        # else:
+        #     fit_all_init(init_end_date, init_path)
+
+        fit_all_init(init_end_date, init_path)
         RMSE_all_init(init_end_date, init_path)
 
     init_extension_error(init_end_dates, init_paths, error_path)
