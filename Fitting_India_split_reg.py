@@ -3791,6 +3791,7 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
 
 
 def initial_fitting_and_error():
+    global states
     states_global = states.copy()
     init_end_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
     init_paths = [f'india/T{num_threads}_noANTIBODY_init_{init_end_date}' for init_end_date in init_end_dates]
@@ -3798,7 +3799,6 @@ def initial_fitting_and_error():
 
     for init_end_date, init_path in zip(init_end_dates, init_paths):
         if init_end_date == init_end_dates[0]:
-            global states
             states = ['an']
             fit_all_init(init_end_date, init_path)
             states = states_global
