@@ -1686,7 +1686,7 @@ def fit_all_split(end_date, path):
     matplotlib.use('Agg')
 
     # multiprocessing for each state's fitting
-    with concurrent.futures.ProcessPoolExecutor() as executor:
+    with concurrent.futures.ProcessPoolExecutor(max_workers=20) as executor:
         [executor.submit(fit_state_split, state, 'india/indian_cases_confirmed_cases.csv',
                          'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
                          end_date, path) for state in states]
