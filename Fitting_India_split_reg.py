@@ -1255,7 +1255,7 @@ def fit_reopen(state, thread, confirmed0, death0, vaccine_speeds, reopen_day2_go
 
     # unpack the parameters from the initial fitting
     [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-     reopen_day1, metric_antibody] = para_init
+     reopen_day1, metric_antibody, metric1, metric2, r1, r2] = para_init
     min_loss = 10000
 
     # reopen_day1_gov is the government announced second reopening date. we try all dates starting from one week after
