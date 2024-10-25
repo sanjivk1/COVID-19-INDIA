@@ -1,2156 +1,558 @@
 nohup: ignoring input
-MT fitting init tg
-MT fitting init dl
-MT fitting init hp
-MT fitting init ut
-MT fitting init up
-MT fitting init pb
-MT fitting init rj
-MT fitting init ch
-MT fitting init tn
-MT fitting init la
-MT fitting init mh
-MT fitting init hr
-MT fitting init mn
+kl
+
 MT fitting init kl
-MT fitting init br
-MT fitting init ga
-MT fitting init jh
-MT fitting init ar
-MT fitting init an
-MT fitting init as
-MT fitting init tr
-MT fitting init nl
-MT fitting init sk
-MT fitting init dn_dd
-MT fitting init ml
-MT fitting init ld
-MT fitting init jk
-MT fitting init ka
+dl
+
+MT fitting init dl
+mh
+
+MT fitting init mh
+ap
+
 MT fitting init ap
-MT fitting init or
-MT fitting init py
-MT fitting init mp
-MT fitting init gj
-MT fitting init mz
-MT fitting init ct
+wb
+
 MT fitting init wb
-fit init # 1 an
-fit init # 9 an
-fit init # 8 an
-fit init # 5 an
-fit init # 4 an
-fit init # 2 an
-fit init # 0 an
-fit init # 7 an
-fit init # 6 an
-fit init # 3 an
-fit init # 5 dn_dd
-fit init # 9 dn_dd
-fit init # 7 dn_dd
-fit init # 0 dn_dd
-fit init # 6 dn_dd
-fit init # 8 dn_dd
-fit init # 3 dn_dd
-fit init # 1 dn_dd
-fit init # 4 dn_dd
-fit init # 2 dn_dd
-fit init # 7 ar
-fit init # 1 ar
-fit init # 6 ar
-fit init # 8 ar
-fit init # 9 ar
-fit init # 3 ar
-fit init # 2 ar
-fit init # 5 ar
-fit init # 4 ar
-fit init # 0 ar
-fit init # 2 ap
-fit init # 1 ap
-fit init # 5 ap
-fit init # 9 ap
-fit init # 6 ap
-fit init # 3 ap
-fit init # 8 ap
-fit init # 0 ap
-fit init # 4 ap
-fit init # 7 ap
-fit init # 8 mp
-fit init # 9 mp
-fit init # 6 mp
-fit init # 4 mp
-fit init # 2 mp
-fit init # 0 mp
-fit init # 1 mp
-fit init # 5 mp
-fit init # 7 mp
-fit init # 3 mp
-fit init # 9 br
-fit init # 1 br
-fit init # 0 br
-fit init # 5 br
-fit init # 8 br
-fit init # 4 br
-fit init # 3 br
-fit init # 6 br
-fit init # 7 br
-fit init # 2 br
-fit init # 5 mz
-fit init # 4 mz
-fit init # 8 mz
-fit init # 2 mz
-fit init # 1 mz
-fit init # 7 mz
-fit init # 3 mz
-fit init # 9 mz
-fit init # 0 mz
-fit init # 6 mz
-fit init # 9 la
-fit init # 0 la
-fit init # 5 la
-fit init # 8 la
-fit init # 7 la
-fit init # 3 la
-fit init # 1 la
-fit init # 2 la
-fit init # 4 la
-fit init # 6 la
-fit init # 7 jh
-fit init # 5 jh
-fit init # 9 jh
-fit init # 3 jh
-fit init # 1 jh
-fit init # 8 jh
-fit init # 0 jh
-fit init # 4 jh
-fit init # 2 jh
-fit init # 6 jh
-fit init # 6 ct
-fit init # 0 ct
-fit init # 3 ct
-fit init # 7 ct
-fit init # 8 ct
-fit init # 4 ct
-fit init # 1 ct
-fit init # 9 ct
-fit init # 2 ct
-fit init # 5 ct
-fit init # 2 sk
-fit init # 9 sk
-fit init # 3 sk
-fit init # 8 sk
-fit init # 1 sk
-fit init # 6 sk
-fit init # 7 sk
-fit init # 5 sk
-fit init # 4 sk
-fit init # 0 sk
-fit init # 8 dl
-fit init # 3 dl
-fit init # 7 dl
-fit init # 6 dl
-fit init # 9 dl
-fit init # 2 dl
-fit init # 4 dl
-fit init # 0 dl
-fit init # 5 dl
-fit init # 1 dl
-fit init # 8 jk
-fit init # 6 jk
-fit init # 2 jk
-fit init # 1 jk
-fit init # 0 jk
-fit init # 4 jk
-fit init # 5 jk
-fit init # 3 jk
-fit init # 7 jk
-fit init # 9 jk
-fit init # 6 ka
-fit init # 4 ka
-fit init # 7 ka
-fit init # 5 ka
-fit init # 9 ka
-fit init # 1 ka
-fit init # 0 ka
-fit init # 2 ka
-fit init # 8 ka
-fit init # 3 ka
-fit init # 5 tr
-fit init # 2 tr
-fit init # 9 tr
+la
+
+MT fitting init la
+tg
+
+MT fitting init tg
+jk
+
+MT fitting init jk
+hp
+
+MT fitting init hp
+hr
+
+MT fitting init hr
+rj
+
+MT fitting init rj
+mp
+
+MT fitting init mp
+ut
+
+MT fitting init ut
+ct
+
+MT fitting init ct
+or
+
+MT fitting init or
+py
+
+MT fitting init py
+up
+
+MT fitting init up
+ka
+
+MT fitting init ka
+br
+
+MT fitting init br
+mz
+
+MT fitting init mz
+as
+
+MT fitting init as
+ga
+
+MT fitting init ga
+ml
+
+MT fitting init ml
+dn_dd
+
+MT fitting init dn_dd
+sk
+
+MT fitting init sk
+ld
+
+MT fitting init ld
+pb
+
+MT fitting init pb
+tn
+
+MT fitting init tn
+gj
+
+MT fitting init gj
+ch
+
+MT fitting init ch
+mn
+
+MT fitting init mn
+an
+
+MT fitting init an
+nl
+
+MT fitting init nl
+tr
+
+MT fitting init tr
+ar
+
+MT fitting init ar
+jh
+
+MT fitting init jh
+fit init # 9 tn
+fit init # 0 tn
+fit init # 8 tn
+fit init # 5 tn
+fit init # 6 tn
+fit init # 2 tn
+fit init # 7 tn
+fit init # 1 tn
+fit init # 4 tn
+fit init # 3 tn
+tn initial #1 loss=-0.9816215847634608
+tn initial #2 loss=-0.982988589307673
+tn initial #3
+tn initial #4
+tn initial #5
+tn initial #6 loss=-0.9840014089976166
+tn initial #7
+tn initial #8
+tn initial #9
+tn initial #10 loss=-0.9846665549360947
+MT fitting reopen tn
+fit reopen # 0 tn
+fit reopen # 1 tn
+fit reopen # 2 tn
+fit reopen # 5 tn
+fit reopen # 6 tn
+fit reopen # 4 tn
+fit reopen # 3 tn
+fit reopen # 9 tn
+fit reopen # 8 tn
+fit reopen # 7 tn
 fit init # 7 tr
-fit init # 8 tr
-fit init # 4 tr
 fit init # 0 tr
+fit init # 4 tr
+fit init # 9 tr
+fit init # 3 tr
+fit init # 2 tr
+fit init # 8 tr
+fit init # 5 tr
 fit init # 6 tr
 fit init # 1 tr
-fit init # 3 tr
-fit init # 8 wb
-fit init # 3 wb
-fit init # 6 wb
-fit init # 4 wb
-fit init # 1 wb
-fit init # 5 wb
-fit init # 7 wb
-fit init # 9 wb
-fit init # 2 wb
-fit init # 0 wb
-fit init # 5 rj
-fit init # 9 rj
-fit init # 4 rj
-fit init # 7 rj
-fit init # 6 rj
-fit init # 8 rj
-fit init # 2 rj
-fit init # 0 rj
-fit init # 1 rj
-fit init # 3 rj
-fit init # 5 tn
-fit init # 8 tn
-fit init # 0 tn
-fit init # 3 tn
-fit init # 4 tn
-fit init # 2 tn
-fit init # 1 tn
-fit init # 6 tn
-fit init # 7 tn
-fit init # 9 tn
-fit init # 7 or
-fit init # 6 or
-fit init # 8 or
-fit init # 3 or
-fit init # 9 or
-fit init # 0 or
-fit init # 5 or
-fit init # 1 or
-fit init # 4 or
-fit init # 2 or
-fit init # 5 ml
-fit init # 6 ml
-fit init # 7 ml
-fit init # 0 ml
-fit init # 2 ml
-fit init # 4 ml
-fit init # 8 ml
-fit init # 9 ml
-fit init # 1 ml
-fit init # 3 ml
-fit init # 1 as
-fit init # 0 as
-fit init # 5 as
-fit init # 4 as
-fit init # 3 as
-fit init # 9 as
-fit init # 6 as
-fit init # 7 as
-fit init # 8 as
-fit init # 2 as
-fit init # 7 nl
-fit init # 3 nl
-fit init # 8 nl
-fit init # 6 nl
-fit init # 0 nl
-fit init # 1 nl
-fit init # 4 nl
-fit init # 9 nl
-fit init # 5 nl
-fit init # 2 nl
-fit init # 3 ch
-fit init # 6 ch
-fit init # 4 ch
-fit init # 9 ch
-fit init # 0 ch
-fit init # 7 ch
-fit init # 8 ch
-fit init # 1 ch
-fit init # 2 ch
-fit init # 5 ch
-fit init # 2 py
-fit init # 3 py
-fit init # 4 py
-fit init # 5 py
-fit init # 6 py
-fit init # 8 py
-fit init # 1 py
-fit init # 7 py
-fit init # 9 py
-fit init # 0 py
-fit init # 9 hp
-fit init # 3 hp
-fit init # 5 hp
-fit init # 4 hp
-fit init # 7 hp
-fit init # 0 hp
-fit init # 2 hp
-fit init # 8 hp
-fit init # 6 hp
-fit init # 1 hp
-fit init # 8 up
-fit init # 3 up
-fit init # 1 up
-fit init # 4 up
-fit init # 2 up
-fit init # 7 up
-fit init # 5 up
-fit init # 6 up
-fit init # 0 up
-fit init # 9 up
-fit init # 8 hr
-fit init # 9 hr
-fit init # 3 hr
-fit init # 6 hr
-fit init # 2 hr
-fit init # 4 hr
-fit init # 5 hr
-fit init # 7 hr
-fit init # 1 hr
-fit init # 0 hr
-fit init # 5 ut
-fit init # 6 ut
-fit init # 3 ut
-fit init # 7 ut
-fit init # 2 ut
-fit init # 1 ut
-fit init # 9 ut
-fit init # 4 ut
-fit init # 8 ut
-fit init # 0 ut
-fit init # 2 gj
-fit init # 9 gj
-fit init # 8 gj
-fit init # 5 gj
-fit init # 7 gj
-fit init # 0 gj
-fit init # 1 gj
-fit init # 3 gj
-fit init # 4 gj
-fit init # 6 gj
-fit init # 9 ga
-fit init # 4 ga
-fit init # 5 ga
-fit init # 0 ga
-fit init # 2 ga
-fit init # 3 ga
-fit init # 1 ga
-fit init # 6 ga
-fit init # 8 ga
-fit init # 7 ga
-fit init # 1 pb
-fit init # 6 pb
-fit init # 2 pb
-fit init # 4 pb
-fit init # 7 pb
-fit init # 8 pb
-fit init # 9 pb
-fit init # 5 pb
-fit init # 0 pb
-fit init # 3 pb
-fit init # 6 mh
-fit init # 8 mh
-fit init # 1 mh
-fit init # 2 mh
-fit init # 4 mh
-fit init # 9 mh
-fit init # 5 mh
-fit init # 0 mh
-fit init # 7 mh
-fit init # 3 mh
-fit init # 3 ld
-fit init # 5 ld
-fit init # 6 ld
-fit init # 2 ld
-fit init # 7 ld
-fit init # 8 ld
-fit init # 9 ld
-fit init # 4 ld
-fit init # 0 ld
-fit init # 1 ld
-fit init # 5 tg
-fit init # 8 tg
-fit init # 6 tg
-fit init # 3 tg
-fit init # 0 tg
-fit init # 2 tg
-fit init # 7 tg
-fit init # 4 tg
-fit init # 9 tg
-fit init # 1 tg
-fit init # 9 mn
-fit init # 7 mn
-fit init # 8 mn
-fit init # 0 mn
-fit init # 3 mn
-fit init # 5 mn
-fit init # 4 mn
-fit init # 1 mn
-fit init # 2 mn
-fit init # 6 mn
-fit init # 6 kl
-fit init # 5 kl
-fit init # 4 kl
-fit init # 0 kl
-fit init # 2 kl
-fit init # 9 kl
-fit init # 7 kl
-fit init # 1 kl
-fit init # 8 kl
-fit init # 3 kl
-dn_dd initial #1 loss=-0.8632265996482572
-dn_dd initial #2 loss=-0.8643279579639184
-dn_dd initial #3 loss=-0.865096073339118
-dn_dd initial #4
-dn_dd initial #5
-dn_dd initial #6 loss=-0.878431739348032
-dn_dd initial #7
-dn_dd initial #8
-dn_dd initial #9
-dn_dd initial #10
-99.0 minutes in total for dn_dd
-
-ar initial #1 loss=-0.7175264463777451
-ar initial #2
-ar initial #3
-ar initial #4
-ar initial #5 loss=-0.7200707960267421
-ar initial #6
-ar initial #7
-ar initial #8
-ar initial #9
-ar initial #10
-106.1 minutes in total for ar
-
-an initial #1 loss=-0.7597394806772189
-an initial #2 loss=-0.7720544936742482
-an initial #3 loss=-0.7733542472062988
-an initial #4
-an initial #5 loss=-0.7737865501376776
-an initial #6 loss=-0.7873473290202376
-an initial #7
-an initial #8
-an initial #9
-an initial #10
-85.0 minutes in total for an
-
-ap initial #1 loss=-0.984573397341708
-ap initial #2
-ap initial #3
-ap initial #4
-ap initial #5
-ap initial #6
-ap initial #7
-ap initial #8
-ap initial #9
-ap initial #10
-109.1 minutes in total for ap
-
-br initial #1 loss=-0.9715124859357633
-br initial #2
-br initial #3
-br initial #4
-br initial #5 loss=-0.9732953246305527
-br initial #6
-br initial #7
-br initial #8
-br initial #9 loss=-0.9775493442758489
-br initial #10
-111.3 minutes in total for br
-
-mp initial #1 loss=-0.9756716275613719
-mp initial #2 loss=-0.9792948116446563
-mp initial #3 loss=-0.991513611543274
-mp initial #4
-mp initial #5
-mp initial #6
-mp initial #7
-mp initial #8
-mp initial #9
-mp initial #10
-109.5 minutes in total for mp
-
-la initial #1 loss=-0.9192503882046162
-la initial #2 loss=-0.9208949678341977
-la initial #3 loss=-0.9223826014786654
-la initial #4
-la initial #5
-la initial #6
-la initial #7
-la initial #8 loss=-0.9224709923555535
-la initial #9
-la initial #10
-112.5 minutes in total for la
-
-jh initial #1 loss=-0.9807043403199323
-jh initial #2
-jh initial #3 loss=-0.9870944764141173
-jh initial #4 loss=-0.987387729342327
-jh initial #5
-jh initial #6
-jh initial #7
-jh initial #8 loss=-0.988002855804798
-jh initial #9
-jh initial #10 loss=-0.9880066521276969
-113.7 minutes in total for jh
-
-mz initial #1 loss=-0.8958954893752721
-mz initial #2 loss=-0.8993429357794053
-mz initial #3 loss=-0.9085096846236004
-mz initial #4
-mz initial #5
-mz initial #6
-mz initial #7
-mz initial #8
-mz initial #9
-mz initial #10
-111.7 minutes in total for mz
-
-ct initial #1 loss=-0.9923371989533866
-ct initial #2
-ct initial #3
-ct initial #4
-ct initial #5
-ct initial #6
-ct initial #7
-ct initial #8
-ct initial #9
-ct initial #10
-113.8 minutes in total for ct
-
-dl initial #1 loss=-0.990749610281461
-dl initial #2
-dl initial #3
-dl initial #4
-dl initial #5 loss=-0.9907526908564792
-dl initial #6
-dl initial #7
-dl initial #8
-dl initial #9
-dl initial #10
-114.6 minutes in total for dl
-
-sk initial #1 loss=-0.7537419208597165
-sk initial #2 loss=-0.7582285870263898
-sk initial #3
-sk initial #4
-sk initial #5 loss=-0.7612365089345752
-sk initial #6
-sk initial #7 loss=-0.7615401919214474
-sk initial #8 loss=-0.7616302973942621
-sk initial #9
-sk initial #10 loss=-0.7637001385171404
-114.3 minutes in total for sk
-
-jk initial #1 loss=-0.9785026130815143
-jk initial #2 loss=-0.981009174295976
-jk initial #3
-jk initial #4
-jk initial #5
-jk initial #6
-jk initial #7
-jk initial #8
-jk initial #9
-jk initial #10
-115.8 minutes in total for jk
-
-ka initial #1 loss=-0.9795772560772946
-ka initial #2
-ka initial #3
-ka initial #4 loss=-0.9851693888055639
-ka initial #5 loss=-0.9871834495871605
-ka initial #6
-ka initial #7 loss=-0.9908277404716199
-ka initial #8
-ka initial #9
-ka initial #10
-116.3 minutes in total for ka
-
-tr initial #1 loss=-0.9173147596186884
-tr initial #2 loss=-0.9228543227827379
-tr initial #3 loss=-0.924247678316238
+tr initial #1 loss=-0.9418255698289675
+tr initial #2
+tr initial #3 loss=-0.9459575356652359
 tr initial #4
 tr initial #5
 tr initial #6
 tr initial #7
-tr initial #8
+tr initial #8 loss=-0.9484594823211375
 tr initial #9
 tr initial #10
-116.7 minutes in total for tr
-
-wb initial #1 loss=-0.9727921213105956
-wb initial #2 loss=-0.9833906523742644
-wb initial #3
-wb initial #4
-wb initial #5
-wb initial #6 loss=-0.9859581117769429
-wb initial #7
-wb initial #8
-wb initial #9
-wb initial #10
-117.0 minutes in total for wb
-
-rj initial #1 loss=-0.9719523319806307
-rj initial #2 loss=-0.9785226155896172
-rj initial #3 loss=-0.9841214665554873
-rj initial #4
-rj initial #5
-rj initial #6 loss=-0.9858808590972079
-rj initial #7
-rj initial #8
-rj initial #9
-rj initial #10
-117.3 minutes in total for rj
-
-or initial #1 loss=-0.9715514423385456
-or initial #2 loss=-0.9731768442309793
-or initial #3
-or initial #4
-or initial #5
-or initial #6 loss=-0.9752611850417285
-or initial #7
-or initial #8
-or initial #9
-or initial #10
-117.7 minutes in total for or
-
-tn initial #1 loss=-0.9840954460816947
-tn initial #2
-tn initial #3 loss=-0.9848115712013189
-tn initial #4
-tn initial #5
-tn initial #6 loss=-0.9865574797348118
-tn initial #7
-tn initial #8
-tn initial #9
-tn initial #10
-117.4 minutes in total for tn
-
-as initial #1 loss=-0.9541094780144266
-as initial #2 loss=-0.958213001407118
-as initial #3
-as initial #4 loss=-0.9636448138135117
-as initial #5 loss=-0.9652973914097971
-as initial #6
-as initial #7
-as initial #8
-as initial #9
-as initial #10
-117.9 minutes in total for as
-
-nl initial #1 loss=-0.5115216668497377
-nl initial #2 loss=-0.5128209933027833
-nl initial #3 loss=-0.5182676473268467
-nl initial #4
-nl initial #5
-nl initial #6
-nl initial #7
-nl initial #8
-nl initial #9
-nl initial #10
-117.9 minutes in total for nl
-
-ml initial #1 loss=-0.8393745544597635
-ml initial #2 loss=-0.840004085580867
-ml initial #3 loss=-0.8436933180355779
-ml initial #4
-ml initial #5
-ml initial #6
-ml initial #7
-ml initial #8
-ml initial #9
-ml initial #10
-117.8 minutes in total for ml
-
-py initial #1 loss=-0.9475833111871419
-py initial #2
-py initial #3 loss=-0.9512632069216378
-py initial #4
-py initial #5
-py initial #6
-py initial #7
-py initial #8
-py initial #9
-py initial #10 loss=-0.9529328392741008
-119.1 minutes in total for py
-
-ch initial #1 loss=-0.9709712977522544
-ch initial #2 loss=-0.9712630081449075
-ch initial #3 loss=-0.9739504405365413
+MT fitting reopen tr
+fit reopen # 1 tr
+fit reopen # 0 tr
+fit reopen # 2 tr
+fit reopen # 3 tr
+fit reopen # 7 tr
+fit reopen # 4 tr
+fit reopen # 6 tr
+fit reopen # 5 tr
+fit reopen # 8 tr
+fit reopen # 9 tr
+fit init # 5 ch
+fit init # 4 ch
+fit init # 9 ch
+fit init # 2 ch
+fit init # 0 ch
+fit init # 8 ch
+fit init # 1 ch
+fit init # 7 ch
+fit init # 6 ch
+fit init # 3 ch
+ch initial #1 loss=-0.9451659457892492
+ch initial #2
+ch initial #3 loss=-0.9508226209949788
 ch initial #4
 ch initial #5
 ch initial #6
 ch initial #7
 ch initial #8
-ch initial #9
+ch initial #9 loss=-0.9509056567786839
 ch initial #10
-119.0 minutes in total for ch
-
-hp initial #1 loss=-0.9672962837179919
-hp initial #2 loss=-0.9745800057790366
-hp initial #3
-hp initial #4
-hp initial #5
-hp initial #6 loss=-0.9749613903342499
-hp initial #7
-hp initial #8
-hp initial #9
-hp initial #10
-119.1 minutes in total for hp
-
-hr initial #1 loss=-0.9762577999167865
-hr initial #2 loss=-0.9835902541831216
-hr initial #3
-hr initial #4
-hr initial #5
-hr initial #6
-hr initial #7 loss=-0.99008850976521
-hr initial #8
-hr initial #9
-hr initial #10
-119.7 minutes in total for hr
-
-up initial #1 loss=-0.9821192811598682
-up initial #2
-up initial #3
-up initial #4 loss=-0.9866345423153342
-up initial #5
-up initial #6
-up initial #7
-up initial #8
-up initial #9
-up initial #10
-119.6 minutes in total for up
-
-ut initial #1 loss=-0.9570072702458001
-ut initial #2
-ut initial #3
-ut initial #4
-ut initial #5 loss=-0.9607332883932233
-ut initial #6 loss=-0.9608716273048241
-ut initial #7
-ut initial #8
-ut initial #9
-ut initial #10
-119.8 minutes in total for ut
-
-gj initial #1 loss=-0.9821970674765158
-gj initial #2 loss=-0.983755540375428
-gj initial #3
-gj initial #4 loss=-0.9854243347635979
-gj initial #5
-gj initial #6
-gj initial #7
-gj initial #8 loss=-0.9877276286440015
-gj initial #9
-gj initial #10
-119.9 minutes in total for gj
-
-ga initial #1 loss=-0.9593705178700295
-ga initial #2
-ga initial #3
-ga initial #4
-ga initial #5
-ga initial #6 loss=-0.9599528898690011
-ga initial #7
-ga initial #8 loss=-0.9616891579678503
-ga initial #9
-ga initial #10
-120.0 minutes in total for ga
-
-pb initial #1 loss=-0.9735645902597211
+MT fitting reopen ch
+fit reopen # 0 ch
+fit reopen # 1 ch
+fit reopen # 5 ch
+fit reopen # 2 ch
+fit reopen # 4 ch
+fit reopen # 3 ch
+fit reopen # 6 ch
+fit reopen # 8 ch
+fit reopen # 9 ch
+fit reopen # 7 ch
+fit init # 8 nl
+fit init # 4 nl
+fit init # 1 nl
+fit init # 3 nl
+fit init # 0 nl
+fit init # 2 nl
+fit init # 5 nl
+fit init # 6 nl
+fit init # 7 nl
+fit init # 9 nl
+nl initial #1 loss=-0.9364777886315778
+nl initial #2 loss=-0.9378575350977592
+nl initial #3 loss=-0.939075851749768
+nl initial #4
+nl initial #5 loss=-0.9409189039876072
+nl initial #6
+nl initial #7
+nl initial #8
+nl initial #9
+nl initial #10
+MT fitting reopen nl
+fit reopen # 1 nl
+fit reopen # 0 nl
+fit reopen # 3 nl
+fit reopen # 2 nl
+fit reopen # 4 nl
+fit reopen # 5 nl
+fit reopen # 6 nl
+fit reopen # 7 nl
+fit reopen # 8 nl
+fit reopen # 9 nl
+fit init # 7 ar
+fit init # 1 ar
+fit init # 0 ar
+fit init # 6 ar
+fit init # 2 ar
+fit init # 8 ar
+fit init # 5 ar
+fit init # 4 ar
+fit init # 3 ar
+fit init # 9 ar
+ar initial #1 loss=-0.9399926085671242
+ar initial #2 loss=-0.9476722019683723
+ar initial #3
+ar initial #4
+ar initial #5
+ar initial #6
+ar initial #7
+ar initial #8
+ar initial #9 loss=-0.9493691956327475
+ar initial #10
+MT fitting reopen ar
+fit reopen # 0 ar
+fit reopen # 1 ar
+fit reopen # 3 ar
+fit reopen # 4 ar
+fit reopen # 2 ar
+fit reopen # 6 ar
+fit reopen # 7 ar
+fit reopen # 8 ar
+fit reopen # 5 ar
+fit reopen # 9 ar
+fit init # 2 mn
+fit init # 0 mn
+fit init # 5 mn
+fit init # 6 mn
+fit init # 8 mn
+fit init # 7 mn
+fit init # 4 mn
+fit init # 3 mn
+fit init # 9 mn
+fit init # 1 mn
+mn initial #1 loss=-0.9639852009055867
+mn initial #2
+mn initial #3 loss=-0.9679146093761763
+mn initial #4
+mn initial #5
+mn initial #6
+mn initial #7
+mn initial #8
+mn initial #9
+mn initial #10
+MT fitting reopen mn
+fit reopen # 0 mn
+fit reopen # 1 mn
+fit reopen # 2 mn
+fit reopen # 3 mn
+fit reopen # 4 mn
+fit reopen # 5 mn
+fit reopen # 6 mn
+fit reopen # 7 mn
+fit reopen # 8 mn
+fit reopen # 9 mn
+fit init # 8 ka
+fit init # 4 ka
+fit init # 5 ka
+fit init # 2 ka
+fit init # 9 ka
+fit init # 1 ka
+fit init # 3 ka
+fit init # 7 ka
+fit init # 6 ka
+fit init # 0 ka
+ka initial #1 loss=-0.9800066140532039
+ka initial #2 loss=-0.9817151471918175
+ka initial #3
+ka initial #4 loss=-0.9834820440083435
+ka initial #5 loss=-0.9839241833705212
+ka initial #6 loss=-0.9840092030247437
+ka initial #7
+ka initial #8 loss=-0.9867626854241889
+ka initial #9
+ka initial #10
+MT fitting reopen ka
+fit reopen # 0 ka
+fit reopen # 1 ka
+fit reopen # 2 ka
+fit reopen # 3 ka
+fit reopen # 4 ka
+fit reopen # 5 ka
+fit reopen # 7 ka
+fit reopen # 6 ka
+fit reopen # 9 ka
+fit reopen # 8 ka
+fit init # 9 sk
+fit init # 4 sk
+fit init # 0 sk
+fit init # 8 sk
+fit init # 3 sk
+fit init # 6 sk
+fit init # 2 sk
+fit init # 1 sk
+fit init # 5 sk
+fit init # 7 sk
+sk initial #1 loss=-0.9124135484811801
+sk initial #2
+sk initial #3
+sk initial #4
+sk initial #5
+sk initial #6 loss=-0.9128834586321725
+sk initial #7
+sk initial #8
+sk initial #9 loss=-0.9130239649048981
+sk initial #10
+MT fitting reopen sk
+fit reopen # 0 sk
+fit reopen # 1 sk
+fit reopen # 2 sk
+fit reopen # 3 sk
+fit reopen # 5 sk
+fit reopen # 6 sk
+fit reopen # 4 sk
+fit reopen # 8 sk
+fit reopen # 9 sk
+fit reopen # 7 sk
+fit init # 9 ct
+fit init # 8 ct
+fit init # 2 ct
+fit init # 3 ct
+fit init # 5 ct
+fit init # 4 ct
+fit init # 0 ct
+fit init # 1 ct
+fit init # 6 ct
+fit init # 7 ct
+ct initial #1 loss=-0.9771613990622804
+ct initial #2
+ct initial #3
+ct initial #4 loss=-0.9778095980411915
+ct initial #5
+ct initial #6
+ct initial #7 loss=-0.9791592274379659
+ct initial #8
+ct initial #9
+ct initial #10
+MT fitting reopen ct
+fit reopen # 4 ct
+fit reopen # 0 ct
+fit reopen # 2 ct
+fit reopen # 6 ct
+fit reopen # 8 ct
+fit reopen # 3 ct
+fit reopen # 1 ct
+fit reopen # 9 ct
+fit reopen # 7 ct
+fit reopen # 5 ct
+fit init # 0 pb
+fit init # 6 pb
+fit init # 2 pb
+fit init # 3 pb
+fit init # 1 pb
+fit init # 5 pb
+fit init # 4 pb
+fit init # 9 pb
+fit init # 8 pb
+fit init # 7 pb
+pb initial #1 loss=-0.9573287247999036
 pb initial #2
-pb initial #3
-pb initial #4
-pb initial #5
+pb initial #3 loss=-0.9576893288309091
+pb initial #4 loss=-0.9577322123053825
+pb initial #5 loss=-0.9585993944747868
 pb initial #6
 pb initial #7
 pb initial #8
 pb initial #9
 pb initial #10
-120.4 minutes in total for pb
-
-mh initial #1 loss=-0.9779963312340619
-mh initial #2 loss=-0.9808728488871667
-mh initial #3
-mh initial #4 loss=-0.9834844920163845
-mh initial #5
-mh initial #6
-mh initial #7
-mh initial #8 loss=-0.9838518296979896
-mh initial #9
-mh initial #10
-120.5 minutes in total for mh
-
-ld initial #1 loss=-0.6053731785008789
-ld initial #2 loss=-0.6189117132261349
-ld initial #3
-ld initial #4 loss=-0.6191479075564003
-ld initial #5
-ld initial #6
-ld initial #7
-ld initial #8
-ld initial #9
-ld initial #10
-120.7 minutes in total for ld
-
-tg initial #1 loss=-0.9756145331901028
-tg initial #2 loss=-0.978405272194665
-tg initial #3 loss=-0.9839604951986902
-tg initial #4
-tg initial #5
-tg initial #6 loss=-0.9866004585743559
-tg initial #7
-tg initial #8
-tg initial #9 loss=-0.9866624928183553
-tg initial #10
-120.8 minutes in total for tg
-
-mn initial #1 loss=-0.7524867591417842
-mn initial #2 loss=-0.7548669385860619
-mn initial #3
-mn initial #4 loss=-0.7551454296126574
-mn initial #5
-mn initial #6 loss=-0.7552824850070318
-mn initial #7 loss=-0.7564477726223447
-mn initial #8
-mn initial #9
-mn initial #10
-121.4 minutes in total for mn
-
-kl initial #1 loss=-0.9200650456163524
-kl initial #2 loss=-0.9203053895703648
-kl initial #3 loss=-0.921452796674554
-kl initial #4 loss=-0.9234662072978177
-kl initial #5
-kl initial #6 loss=-0.9235460700651642
-kl initial #7
-kl initial #8
-kl initial #9
-kl initial #10 loss=-0.9237410067964962
-121.8 minutes in total for kl
-
-121.843 minutes for all states ending on 2021-04-11
-MT fitting init kl
-MT fitting init rj
-MT fitting init dl
-MT fitting init hr
-MT fitting init tg
-MT fitting init jk
-MT fitting init ka
-MT fitting init mn
-MT fitting init mz
-MT fitting init an
-MT fitting init mh
-MT fitting init mp
-MT fitting init py
-MT fitting init la
-MT fitting init up
-MT fitting init ar
-MT fitting init ml
-MT fitting init nl
-MT fitting init br
-MT fitting init dn_dd
-MT fitting init pb
-MT fitting init gj
-MT fitting init sk
-MT fitting init ga
-MT fitting init or
-MT fitting init jh
-MT fitting init ut
-MT fitting init tn
-MT fitting init as
-MT fitting init hp
-MT fitting init tr
-MT fitting init wb
-MT fitting init ap
-MT fitting init ct
-MT fitting init ch
-MT fitting init ld
-fit init # 1 ar
-fit init # 2 ar
-fit init # 6 ar
-fit init # 5 ar
-fit init # 9 ar
-fit init # 7 ar
-fit init # 8 ar
-fit init # 4 ar
-fit init # 0 ar
-fit init # 3 ar
-fit init # 6 an
-fit init # 5 an
-fit init # 4 an
-fit init # 8 an
-fit init # 9 an
-fit init # 1 an
-fit init # 3 an
-fit init # 7 an
-fit init # 0 an
-fit init # 2 an
-fit init # 4 tr
-fit init # 8 tr
-fit init # 3 tr
-fit init # 6 tr
-fit init # 1 tr
-fit init # 2 tr
-fit init # 0 tr
-fit init # 7 tr
-fit init # 9 tr
-fit init # 5 tr
-fit init # 3 ap
-fit init # 6 ap
-fit init # 4 ap
-fit init # 5 ap
-fit init # 0 ap
-fit init # 8 ap
-fit init # 9 ap
-fit init # 7 ap
-fit init # 2 ap
-fit init # 1 ap
-fit init # 4 wb
-fit init # 9 wb
-fit init # 6 wb
-fit init # 5 wb
-fit init # 2 wb
-fit init # 7 wb
-fit init # 8 wb
-fit init # 3 wb
-fit init # 1 wb
-fit init # 0 wb
-fit init # 2 or
-fit init # 1 or
-fit init # 3 or
-fit init # 8 or
-fit init # 0 or
-fit init # 4 or
-fit init # 5 or
-fit init # 9 or
-fit init # 6 or
-fit init # 7 or
-fit init # 8 tg
-fit init # 7 tg
-fit init # 3 tg
-fit init # 0 tg
-fit init # 1 tg
-fit init # 4 tg
-fit init # 9 tg
-fit init # 5 tg
-fit init # 6 tg
-fit init # 2 tg
-fit init # 4 dn_dd
-fit init # 6 dn_dd
-fit init # 2 dn_dd
-fit init # 9 dn_dd
-fit init # 1 dn_dd
-fit init # 8 dn_dd
-fit init # 5 dn_dd
-fit init # 0 dn_dd
-fit init # 7 dn_dd
-fit init # 3 dn_dd
-fit init # 8 up
-fit init # 6 up
-fit init # 2 up
-fit init # 7 up
-fit init # 9 up
-fit init # 5 up
-fit init # 3 up
-fit init # 4 up
-fit init # 0 up
-fit init # 1 up
-fit init # 6 ka
-fit init # 3 ka
-fit init # 2 ka
-fit init # 4 ka
-fit init # 1 ka
-fit init # 9 ka
-fit init # 0 ka
-fit init # 8 ka
-fit init # 7 ka
-fit init # 5 ka
-fit init # 9 rj
-fit init # 2 rj
+MT fitting reopen pb
+fit reopen # 0 pb
+fit reopen # 1 pb
+fit reopen # 2 pb
+fit reopen # 3 pb
+fit reopen # 4 pb
+fit reopen # 5 pb
+fit reopen # 6 pb
+fit reopen # 7 pb
+fit reopen # 8 pb
+fit reopen # 9 pb
+fit init # 0 ga
+fit init # 2 ga
+fit init # 3 ga
+fit init # 6 ga
+fit init # 5 ga
+fit init # 7 ga
+fit init # 9 ga
+fit init # 8 ga
+fit init # 4 ga
+fit init # 1 ga
+ga initial #1 loss=-0.9528943437869579
+ga initial #2
+ga initial #3
+ga initial #4 loss=-0.9555917243013475
+ga initial #5
+ga initial #6
+ga initial #7
+ga initial #8 loss=-0.9591612109184768
+ga initial #9
+ga initial #10
+MT fitting reopen ga
+fit reopen # 1 ga
+fit reopen # 2 ga
+fit reopen # 0 ga
+fit reopen # 5 ga
+fit reopen # 3 ga
+fit reopen # 4 ga
+fit reopen # 7 ga
+fit reopen # 6 ga
+fit reopen # 8 ga
+fit reopen # 9 ga
+fit init # 5 ml
+fit init # 4 ml
+fit init # 8 ml
+fit init # 6 ml
+fit init # 2 ml
+fit init # 0 ml
+fit init # 7 ml
+fit init # 9 ml
+fit init # 3 ml
+fit init # 1 ml
+ml initial #1 loss=-0.9550141378361358
+ml initial #2 loss=-0.9576105632029512
+ml initial #3
+ml initial #4 loss=-0.9588275939056758
+ml initial #5
+ml initial #6
+ml initial #7 loss=-0.9593110013952613
+ml initial #8
+ml initial #9
+ml initial #10
+MT fitting reopen ml
+fit reopen # 0 ml
+fit reopen # 1 ml
+fit reopen # 2 ml
+fit reopen # 3 ml
+fit reopen # 4 ml
+fit reopen # 5 ml
+fit reopen # 6 ml
+fit reopen # 7 ml
+fit reopen # 8 ml
+fit reopen # 9 ml
 fit init # 8 rj
-fit init # 0 rj
-fit init # 3 rj
-fit init # 1 rj
-fit init # 7 rj
-fit init # 4 rj
+fit init # 9 rj
 fit init # 6 rj
 fit init # 5 rj
-fit init # 7 dl
-fit init # 5 dl
-fit init # 6 dl
-fit init # 2 dl
-fit init # 4 dl
-fit init # 9 dl
-fit init # 0 dl
-fit init # 1 dl
-fit init # 8 dl
-fit init # 3 dl
-fit init # 2 sk
-fit init # 1 sk
-fit init # 0 sk
-fit init # 5 sk
-fit init # 9 sk
-fit init # 6 sk
-fit init # 8 sk
-fit init # 7 sk
-fit init # 4 sk
-fit init # 3 sk
-fit init # 3 ga
-fit init # 2 ga
-fit init # 6 ga
-fit init # 4 ga
-fit init # 8 ga
-fit init # 9 ga
-fit init # 7 ga
-fit init # 5 ga
-fit init # 0 ga
-fit init # 1 ga
-fit init # 2 mp
-fit init # 7 mp
-fit init # 5 mp
-fit init # 3 mp
-fit init # 6 mp
-fit init # 4 mp
-fit init # 1 mp
-fit init # 8 mp
-fit init # 9 mp
-fit init # 0 mp
-fit init # 4 ct
-fit init # 7 ct
-fit init # 6 ct
-fit init # 2 ct
-fit init # 3 ct
-fit init # 1 ct
-fit init # 8 ct
-fit init # 9 ct
-fit init # 5 ct
-fit init # 0 ct
-fit init # 2 la
-fit init # 0 la
-fit init # 9 la
-fit init # 8 la
-fit init # 3 la
-fit init # 5 la
-fit init # 6 la
-fit init # 7 la
-fit init # 4 la
-fit init # 1 la
-fit init # 8 as
-fit init # 9 as
-fit init # 0 as
-fit init # 4 as
-fit init # 3 as
-fit init # 2 as
-fit init # 1 as
-fit init # 7 as
-fit init # 6 as
-fit init # 5 as
-fit init # 3 nl
-fit init # 9 nl
-fit init # 6 nl
-fit init # 4 nl
-fit init # 7 nl
-fit init # 8 nl
-fit init # 5 nl
-fit init # 0 nl
-fit init # 1 nl
-fit init # 2 nl
-fit init # 9 hp
-fit init # 2 hp
-fit init # 5 hp
-fit init # 4 hp
-fit init # 8 hp
-fit init # 7 hp
-fit init # 1 hp
-fit init # 3 hp
-fit init # 6 hp
-fit init # 0 hp
-fit init # 7 ml
-fit init # 4 ml
-fit init # 0 ml
-fit init # 6 ml
-fit init # 8 ml
-fit init # 9 ml
-fit init # 1 ml
-fit init # 5 ml
-fit init # 2 ml
-fit init # 3 ml
-fit init # 2 ch
-fit init # 7 ch
-fit init # 9 ch
-fit init # 1 ch
-fit init # 8 ch
-fit init # 0 ch
-fit init # 5 ch
-fit init # 3 ch
-fit init # 4 ch
-fit init # 6 ch
-fit init # 3 tn
-fit init # 4 tn
-fit init # 9 tn
-fit init # 5 tn
-fit init # 2 tn
-fit init # 8 tn
-fit init # 6 tn
-fit init # 1 tn
-fit init # 7 tn
-fit init # 0 tn
-fit init # 5 mz
-fit init # 8 mz
-fit init # 9 mz
-fit init # 7 mz
-fit init # 6 mz
-fit init # 1 mz
-fit init # 0 mz
-fit init # 2 mz
-fit init # 3 mz
-fit init # 4 mz
-fit init # 2 ut
-fit init # 0 ut
-fit init # 4 ut
-fit init # 8 ut
-fit init # 7 ut
-fit init # 1 ut
-fit init # 6 ut
-fit init # 5 ut
-fit init # 9 ut
-fit init # 3 ut
-fit init # 5 mn
-fit init # 9 mn
-fit init # 8 mn
-fit init # 2 mn
-fit init # 0 mn
-fit init # 7 mn
-fit init # 4 mn
-fit init # 6 mn
-fit init # 1 mn
-fit init # 3 mn
-fit init # 0 gj
-fit init # 5 gj
-fit init # 8 gj
-fit init # 3 gj
-fit init # 6 gj
-fit init # 7 gj
-fit init # 9 gj
-fit init # 2 gj
-fit init # 1 gj
-fit init # 4 gj
-fit init # 1 jk
-fit init # 8 jk
-fit init # 5 jk
-fit init # 0 jk
-fit init # 6 jk
-fit init # 4 jk
-fit init # 2 jk
-fit init # 7 jk
-fit init # 3 jk
-fit init # 9 jk
-fit init # 9 mh
-fit init # 5 mh
-fit init # 3 mh
-fit init # 7 mh
-fit init # 8 mh
-fit init # 4 mh
-fit init # 1 mh
-fit init # 2 mh
-fit init # 6 mh
-fit init # 0 mh
-fit init # 7 kl
-fit init # 9 kl
-fit init # 5 kl
-fit init # 4 kl
-fit init # 1 kl
-fit init # 2 kl
-fit init # 8 kl
-fit init # 0 kl
-fit init # 3 kl
-fit init # 6 kl
-fit init # 6 py
-fit init # 8 py
-fit init # 7 py
-fit init # 2 py
-fit init # 9 py
-fit init # 0 py
-fit init # 3 py
-fit init # 5 py
-fit init # 1 py
-fit init # 4 py
-fit init # 3 hr
-fit init # 9 hr
-fit init # 4 hr
-fit init # 7 hr
-fit init # 6 hr
-fit init # 1 hr
-fit init # 8 hr
-fit init # 5 hr
-fit init # 2 hr
-fit init # 0 hr
-fit init # 7 jh
-fit init # 3 jh
-fit init # 5 jh
-fit init # 9 jh
-fit init # 4 jh
-fit init # 1 jh
-fit init # 8 jh
-fit init # 6 jh
-fit init # 2 jh
-fit init # 0 jh
-fit init # 9 ld
-fit init # 4 ld
-fit init # 5 ld
-fit init # 8 ld
-fit init # 6 ld
-fit init # 7 ld
-fit init # 2 ld
-fit init # 1 ld
-fit init # 3 ld
-fit init # 0 ld
-fit init # 0 br
-fit init # 4 br
-fit init # 9 br
-fit init # 8 br
-fit init # 5 br
-fit init # 2 br
-fit init # 7 br
-fit init # 6 br
-fit init # 1 br
-fit init # 3 br
-fit init # 9 pb
-fit init # 3 pb
-fit init # 2 pb
-fit init # 8 pb
-fit init # 7 pb
-fit init # 4 pb
-fit init # 1 pb
-fit init # 6 pb
-fit init # 0 pb
-fit init # 5 pb
-an initial #1 loss=-0.8758756869997106
-an initial #2 loss=-0.8780496447130428
-an initial #3
-an initial #4
-an initial #5 loss=-0.8835579934464045
-an initial #6 loss=-0.8843097979016633
-an initial #7
-an initial #8
-an initial #9
-an initial #10 loss=-0.885491437254655
-116.2 minutes in total for an
-
-wb initial #1 loss=-0.9860587796439377
-wb initial #2 loss=-0.9884927344610362
-wb initial #3
-wb initial #4 loss=-0.9903352597082787
-wb initial #5
-wb initial #6
-wb initial #7
-wb initial #8
-wb initial #9
-wb initial #10
-120.4 minutes in total for wb
-
-ap initial #1 loss=-0.9755400192893611
-ap initial #2 loss=-0.9853814596972581
-ap initial #3
-ap initial #4
-ap initial #5 loss=-0.988251061412023
-ap initial #6
-ap initial #7
-ap initial #8
-ap initial #9
-ap initial #10 loss=-0.9888478955086282
-118.9 minutes in total for ap
-
-ar initial #1 loss=-0.8770478705958574
-ar initial #2 loss=-0.8876158004409272
-ar initial #3
-ar initial #4 loss=-0.8915650113459607
-ar initial #5 loss=-0.8933551722027888
-ar initial #6
-ar initial #7
-ar initial #8
-ar initial #9
-ar initial #10
-92.0 minutes in total for ar
-
-tg initial #1 loss=-0.9709354396828462
-tg initial #2 loss=-0.9718223462603679
-tg initial #3
-tg initial #4
-tg initial #5
-tg initial #6 loss=-0.9726401400439884
-tg initial #7
-tg initial #8
-tg initial #9 loss=-0.9749326152689569
-tg initial #10
-124.0 minutes in total for tg
-
-tr initial #1 loss=-0.8349731556974552
-tr initial #2
-tr initial #3 loss=-0.8360739482962366
-tr initial #4 loss=-0.8375131547259265
-tr initial #5
-tr initial #6
-tr initial #7
-tr initial #8
-tr initial #9
-tr initial #10
-117.8 minutes in total for tr
-
-dn_dd initial #1 loss=-0.9070599320820295
-dn_dd initial #2
-dn_dd initial #3
-dn_dd initial #4 loss=-0.9096869121264852
-dn_dd initial #5
-dn_dd initial #6 loss=-0.9107370620050984
-dn_dd initial #7
-dn_dd initial #8
-dn_dd initial #9
-dn_dd initial #10
-124.0 minutes in total for dn_dd
-
-up initial #1 loss=-0.9798851671906347
-up initial #2
-up initial #3 loss=-0.981183017493093
-up initial #4
-up initial #5
-up initial #6 loss=-0.9860505548225353
-up initial #7 loss=-0.9905060479451582
-up initial #8
-up initial #9
-up initial #10
-125.0 minutes in total for up
-
-rj initial #1 loss=-0.9806516635206287
+fit init # 7 rj
+fit init # 3 rj
+fit init # 2 rj
+fit init # 1 rj
+fit init # 4 rj
+fit init # 0 rj
+rj initial #1 loss=-0.9579271153864395
 rj initial #2
-rj initial #3 loss=-0.9834641880748698
-rj initial #4 loss=-0.9886453492448745
-rj initial #5 loss=-0.9937843856941305
+rj initial #3 loss=-0.9597206519481809
+rj initial #4
+rj initial #5
 rj initial #6
 rj initial #7
 rj initial #8
 rj initial #9
 rj initial #10
-126.2 minutes in total for rj
-
-ga initial #1 loss=-0.9640053940173979
-ga initial #2 loss=-0.9728542132198441
-ga initial #3
-ga initial #4
-ga initial #5
-ga initial #6
-ga initial #7
-ga initial #8
-ga initial #9
-ga initial #10
-126.9 minutes in total for ga
-
-sk initial #1 loss=-0.8423123839383322
-sk initial #2
-sk initial #3
-sk initial #4
-sk initial #5
-sk initial #6
-sk initial #7
-sk initial #8 loss=-0.8437692835919659
-sk initial #9 loss=-0.8450129955977167
-sk initial #10
-126.6 minutes in total for sk
-
-mp initial #1 loss=-0.9753736861797684
-mp initial #2 loss=-0.9811366463871599
-mp initial #3 loss=-0.986923115989744
-mp initial #4 loss=-0.9887818160306109
-mp initial #5 loss=-0.9891118833883819
-mp initial #6
-mp initial #7 loss=-0.9909343425991259
-mp initial #8
-mp initial #9
-mp initial #10
-126.9 minutes in total for mp
-
-ct initial #1 loss=-0.9917257688193908
-ct initial #2
-ct initial #3
-ct initial #4 loss=-0.9939123767204564
-ct initial #5 loss=-0.9946029893698273
-ct initial #6
-ct initial #7
-ct initial #8
-ct initial #9
-ct initial #10
-127.0 minutes in total for ct
-
-ka initial #1 loss=-0.9836607148500619
-ka initial #2 loss=-0.9839431101299264
-ka initial #3
-ka initial #4 loss=-0.9905513384006395
-ka initial #5
-ka initial #6
-ka initial #7
-ka initial #8
-ka initial #9
-ka initial #10
-126.0 minutes in total for ka
-
-dl initial #1 loss=-0.9888633457267437
-dl initial #2
-dl initial #3 loss=-0.9931964153192984
+MT fitting reopen rj
+fit reopen # 0 rj
+fit reopen # 1 rj
+fit reopen # 4 rj
+fit reopen # 3 rj
+fit reopen # 2 rj
+fit reopen # 7 rj
+fit reopen # 6 rj
+fit reopen # 5 rj
+fit reopen # 9 rj
+fit reopen # 8 rj
+fit init # 8 dl
+fit init # 7 dl
+fit init # 9 dl
+fit init # 4 dl
+fit init # 6 dl
+fit init # 1 dl
+fit init # 2 dl
+fit init # 5 dl
+fit init # 0 dl
+fit init # 3 dl
+dl initial #1 loss=-0.9623023458878122
+dl initial #2 loss=-0.9689785104045819
+dl initial #3
 dl initial #4
 dl initial #5
 dl initial #6
 dl initial #7
 dl initial #8
-dl initial #9 loss=-0.9934234401142329
+dl initial #9
 dl initial #10
-126.5 minutes in total for dl
-
-ch initial #1 loss=-0.9746264935772735
-ch initial #2 loss=-0.9764447136526506
-ch initial #3
-ch initial #4
-ch initial #5
-ch initial #6 loss=-0.9764596497500723
-ch initial #7
-ch initial #8 loss=-0.9768632446522058
-ch initial #9
-ch initial #10
-128.0 minutes in total for ch
-
-hp initial #1 loss=-0.9566244056011369
-hp initial #2 loss=-0.9677411032142209
-hp initial #3
-hp initial #4
-hp initial #5
-hp initial #6
-hp initial #7
-hp initial #8
-hp initial #9
-hp initial #10
-127.8 minutes in total for hp
-
-nl initial #1 loss=-0.648794021157178
-nl initial #2
-nl initial #3
-nl initial #4
-nl initial #5
-nl initial #6 loss=-0.6492265771123238
-nl initial #7
-nl initial #8 loss=-0.6518667042165647
-nl initial #9 loss=-0.6529321897939718
-nl initial #10
-127.6 minutes in total for nl
-
-as initial #1 loss=-0.9527759834069905
-as initial #2 loss=-0.9530556602967678
-as initial #3
-as initial #4
-as initial #5 loss=-0.9563815529448929
-as initial #6
-as initial #7
-as initial #8
-as initial #9
-as initial #10
-127.4 minutes in total for as
-
-tn initial #1 loss=-0.9835098808749384
-tn initial #2 loss=-0.9891942011316891
-tn initial #3
-tn initial #4 loss=-0.989722201490008
-tn initial #5
-tn initial #6
-tn initial #7
-tn initial #8 loss=-0.995610251053189
-tn initial #9
-tn initial #10
-128.4 minutes in total for tn
-
-mz initial #1 loss=-0.9123066309005646
-mz initial #2
-mz initial #3
-mz initial #4 loss=-0.9191331441896244
-mz initial #5
-mz initial #6
-mz initial #7
-mz initial #8
-mz initial #9
-mz initial #10
-128.6 minutes in total for mz
-
-ml initial #1 loss=-0.9309767335688803
-ml initial #2
-ml initial #3
-ml initial #4
-ml initial #5
-ml initial #6
-ml initial #7 loss=-0.9331174461097131
-ml initial #8 loss=-0.9377857504887185
-ml initial #9
-ml initial #10
-127.9 minutes in total for ml
-
-gj initial #1 loss=-0.9851144730873399
-gj initial #2 loss=-0.9912063322682855
-gj initial #3
-gj initial #4
-gj initial #5 loss=-0.9927960282134655
-gj initial #6 loss=-0.9942097452843214
-gj initial #7
-gj initial #8
-gj initial #9
-gj initial #10
-129.2 minutes in total for gj
-
-mn initial #1 loss=-0.9167851418013211
-mn initial #2 loss=-0.9185246450713034
-mn initial #3
-mn initial #4
-mn initial #5 loss=-0.9198871233809183
-mn initial #6
-mn initial #7
-mn initial #8
-mn initial #9
-mn initial #10
-129.0 minutes in total for mn
-
-jh initial #1 loss=-0.9805546069825374
-jh initial #2 loss=-0.982964117693136
-jh initial #3 loss=-0.9857800312726168
-jh initial #4 loss=-0.9867768912528493
-jh initial #5 loss=-0.989450845970539
-jh initial #6
-jh initial #7
-jh initial #8
-jh initial #9
-jh initial #10 loss=-0.9912908010833446
-130.1 minutes in total for jh
-
-jk initial #1 loss=-0.9604613503540266
-jk initial #2 loss=-0.9743976215659654
-jk initial #3
-jk initial #4
-jk initial #5 loss=-0.9782046808652028
-jk initial #6
-jk initial #7
-jk initial #8
-jk initial #9
-jk initial #10
-129.2 minutes in total for jk
-
-py initial #1 loss=-0.9639188188635597
-py initial #2 loss=-0.9699313818137878
-py initial #3
-py initial #4 loss=-0.9701605456202397
-py initial #5 loss=-0.9705420719687874
-py initial #6
-py initial #7
-py initial #8
-py initial #9
-py initial #10
-129.9 minutes in total for py
-
-kl initial #1 loss=-0.9676088181838217
-kl initial #2 loss=-0.9697721283300895
-kl initial #3
-kl initial #4
-kl initial #5 loss=-0.971799265543388
-kl initial #6
-kl initial #7
-kl initial #8
-kl initial #9
-kl initial #10
-129.4 minutes in total for kl
-
-hr initial #1 loss=-0.9819440190897812
-hr initial #2
-hr initial #3 loss=-0.9903147448107038
-hr initial #4
-hr initial #5
-hr initial #6
-hr initial #7
-hr initial #8
-hr initial #9
-hr initial #10
-129.9 minutes in total for hr
-
-br initial #1 loss=-0.9833682432892846
-br initial #2
-br initial #3
-br initial #4
-br initial #5
-br initial #6
-br initial #7 loss=-0.9879296536762088
-br initial #8
-br initial #9
-br initial #10
-130.4 minutes in total for br
-
-pb initial #1 loss=-0.971799853386952
-pb initial #2
-pb initial #3
-pb initial #4
-pb initial #5
-pb initial #6 loss=-0.9722405533508294
-pb initial #7
-pb initial #8
-pb initial #9
-pb initial #10
-130.5 minutes in total for pb
-
-la initial #1 loss=-0.9526582108013201
-la initial #2
-la initial #3
-la initial #4
-la initial #5
-la initial #6 loss=-0.9550152499432529
-la initial #7
-la initial #8
-la initial #9
-la initial #10
-127.3 minutes in total for la
-
-mh initial #1 loss=-0.9836702464059182
-mh initial #2 loss=-0.9843840851679605
-mh initial #3 loss=-0.9854607337316769
-mh initial #4
-mh initial #5
-mh initial #6
-mh initial #7
-mh initial #8
-mh initial #9
-mh initial #10
-129.2 minutes in total for mh
-
-ut initial #1 loss=-0.9890323118474884
-ut initial #2
-ut initial #3
-ut initial #4
-ut initial #5
-ut initial #6
-ut initial #7
-ut initial #8
-ut initial #9
-ut initial #10 loss=-0.9895857903422811
-128.8 minutes in total for ut
-
-or initial #1 loss=-0.9756954892250118
-or initial #2 loss=-0.981991675504593
-or initial #3
-or initial #4 loss=-0.9862117650957187
-or initial #5
-or initial #6
-or initial #7
-or initial #8
-or initial #9
-or initial #10
-120.6 minutes in total for or
-
-ld initial #1 loss=-0.795469149694782
-ld initial #2
-ld initial #3 loss=-0.7975090474995514
-ld initial #4 loss=-0.8049272113369587
-ld initial #5
-ld initial #6
-ld initial #7
-ld initial #8
-ld initial #9
-ld initial #10
-130.2 minutes in total for ld
-
-130.54 minutes for all states ending on 2021-04-18
-MT fitting init dl
-MT fitting init kl
-MT fitting init ka
-MT fitting init rj
-MT fitting init tn
-MT fitting init or
-MT fitting init ap
-MT fitting init pb
-MT fitting init mh
-MT fitting init wb
-MT fitting init ut
-MT fitting init up
-MT fitting init ct
-MT fitting init mz
-MT fitting init ch
-MT fitting init hr
-MT fitting init la
-MT fitting init py
-MT fitting init mn
-MT fitting init mp
-MT fitting init as
-MT fitting init hp
-MT fitting init an
-MT fitting init gj
-MT fitting init jh
-MT fitting init nl
-MT fitting init dn_dd
-MT fitting init ar
-MT fitting init ml
-MT fitting init sk
-MT fitting init tr
-MT fitting init ld
-MT fitting init tg
-MT fitting init jk
-MT fitting init ga
-MT fitting init br
-fit init # 1 ar
-fit init # 4 ar
-fit init # 2 ar
-fit init # 5 ar
-fit init # 6 ar
-fit init # 7 ar
-fit init # 0 ar
-fit init # 9 ar
-fit init # 3 ar
-fit init # 8 ar
-fit init # 9 tg
-fit init # 5 tg
-fit init # 8 tg
-fit init # 1 tg
-fit init # 4 tg
-fit init # 3 tg
-fit init # 7 tg
-fit init # 2 tg
-fit init # 6 tg
-fit init # 0 tg
-fit init # 3 an
-fit init # 9 an
-fit init # 1 an
-fit init # 7 an
-fit init # 0 an
-fit init # 5 an
-fit init # 2 an
-fit init # 8 an
-fit init # 6 an
-fit init # 4 an
-fit init # 8 nl
-fit init # 7 nl
-fit init # 5 nl
-fit init # 4 nl
-fit init # 0 nl
-fit init # 6 nl
-fit init # 2 nl
-fit init # 9 nl
-fit init # 1 nl
-fit init # 3 nl
-fit init # 3 mn
-fit init # 7 mn
-fit init # 6 mn
-fit init # 5 mn
-fit init # 9 mn
-fit init # 4 mn
-fit init # 1 mn
-fit init # 0 mn
-fit init # 2 mn
-fit init # 8 mn
-fit init # 1 ml
-fit init # 7 ml
-fit init # 9 ml
-fit init # 4 ml
-fit init # 3 ml
-fit init # 2 ml
-fit init # 8 ml
-fit init # 6 ml
-fit init # 0 ml
-fit init # 5 ml
-fit init # 6 jk
-fit init # 7 jk
-fit init # 8 jk
-fit init # 2 jk
-fit init # 4 jk
-fit init # 5 jk
-fit init # 3 jk
-fit init # 9 jk
-fit init # 1 jk
-fit init # 0 jk
-fit init # 0 ut
-fit init # 9 ut
-fit init # 5 ut
-fit init # 3 ut
-fit init # 8 ut
-fit init # 1 ut
-fit init # 2 ut
-fit init # 7 ut
-fit init # 4 ut
-fit init # 6 ut
-fit init # 3 as
-fit init # 7 as
-fit init # 6 as
+MT fitting reopen dl
+fit reopen # 0 dl
+fit reopen # 1 dl
+fit reopen # 2 dl
+fit reopen # 3 dl
+fit reopen # 4 dl
+fit reopen # 6 dl
+fit reopen # 5 dl
+fit reopen # 7 dl
+fit reopen # 8 dl
+fit reopen # 9 dl
 fit init # 8 as
+fit init # 7 as
+fit init # 3 as
+fit init # 1 as
+fit init # 6 as
 fit init # 4 as
+fit init # 9 as
 fit init # 5 as
 fit init # 0 as
 fit init # 2 as
-fit init # 1 as
-fit init # 9 as
-fit init # 5 tr
-fit init # 9 tr
-fit init # 8 tr
-fit init # 6 tr
-fit init # 2 tr
-fit init # 7 tr
-fit init # 4 tr
-fit init # 1 tr
-fit init # 0 tr
-fit init # 3 tr
-fit init # 6 br
-fit init # 2 br
-fit init # 8 br
-fit init # 3 br
-fit init # 1 br
-fit init # 4 br
-fit init # 9 br
-fit init # 0 br
-fit init # 5 br
-fit init # 7 br
-fit init # 8 ct
-fit init # 4 ct
-fit init # 1 ct
-fit init # 7 ct
-fit init # 5 ct
-fit init # 9 ct
-fit init # 2 ct
-fit init # 3 ct
-fit init # 6 ct
-fit init # 0 ct
-fit init # 1 mp
-fit init # 8 mp
-fit init # 5 mp
-fit init # 2 mp
-fit init # 7 mp
-fit init # 3 mp
-fit init # 4 mp
-fit init # 9 mp
-fit init # 6 mp
-fit init # 0 mp
-fit init # 5 gj
-fit init # 7 gj
-fit init # 0 gj
-fit init # 9 gj
-fit init # 1 gj
-fit init # 6 gj
-fit init # 3 gj
-fit init # 4 gj
-fit init # 8 gj
-fit init # 2 gj
-fit init # 5 dn_dd
-fit init # 8 dn_dd
-fit init # 6 dn_dd
-fit init # 9 dn_dd
-fit init # 4 dn_dd
-fit init # 3 dn_dd
-fit init # 2 dn_dd
-fit init # 7 dn_dd
-fit init # 1 dn_dd
-fit init # 0 dn_dd
-fit init # 8 up
-fit init # 4 up
-fit init # 1 up
-fit init # 0 up
-fit init # 3 up
-fit init # 5 up
-fit init # 7 up
-fit init # 6 up
-fit init # 9 up
-fit init # 2 up
-fit init # 3 ka
-fit init # 8 ka
-fit init # 4 ka
-fit init # 1 ka
-fit init # 7 ka
-fit init # 0 ka
-fit init # 2 ka
-fit init # 5 ka
-fit init # 6 ka
-fit init # 9 ka
-fit init # 4 wb
-fit init # 3 wb
-fit init # 9 wb
-fit init # 6 wb
-fit init # 8 wb
-fit init # 7 wb
-fit init # 5 wb
-fit init # 1 wb
-fit init # 0 wb
-fit init # 2 wb
-fit init # 8 ga
-fit init # 1 ga
-fit init # 3 ga
-fit init # 6 ga
-fit init # 7 ga
-fit init # 9 ga
-fit init # 5 ga
-fit init # 0 ga
-fit init # 4 ga
-fit init # 2 ga
-fit init # 2 ap
-fit init # 9 ap
-fit init # 5 ap
-fit init # 4 ap
-fit init # 1 ap
-fit init # 7 ap
-fit init # 6 ap
-fit init # 8 ap
-fit init # 3 ap
-fit init # 0 ap
-fit init # 4 mz
-fit init # 7 mz
-fit init # 8 mz
-fit init # 9 mz
-fit init # 6 mz
-fit init # 5 mz
-fit init # 2 mz
-fit init # 3 mz
-fit init # 1 mz
-fit init # 0 mz
-fit init # 6 rj
-fit init # 1 rj
-fit init # 3 rj
-fit init # 8 rj
-fit init # 9 rj
-fit init # 4 rj
-fit init # 7 rj
-fit init # 2 rj
-fit init # 5 rj
-fit init # 0 rj
-fit init # 4 hr
-fit init # 3 hr
-fit init # 7 hr
-fit init # 5 hr
-fit init # 9 hr
-fit init # 8 hr
-fit init # 2 hr
-fit init # 6 hr
-fit init # 1 hr
-fit init # 0 hr
-fit init # 5 hp
-fit init # 7 hp
-fit init # 8 hp
-fit init # 3 hp
-fit init # 9 hp
-fit init # 6 hp
-fit init # 2 hp
-fit init # 0 hp
-fit init # 4 hp
-fit init # 1 hp
-fit init # 4 mh
-fit init # 6 mh
-fit init # 2 mh
-fit init # 1 mh
-fit init # 8 mh
-fit init # 9 mh
-fit init # 5 mh
-fit init # 0 mh
-fit init # 3 mh
-fit init # 7 mh
-fit init # 6 sk
-fit init # 9 sk
-fit init # 2 sk
-fit init # 4 sk
-fit init # 5 sk
-fit init # 8 sk
-fit init # 7 sk
-fit init # 0 sk
-fit init # 1 sk
-fit init # 3 sk
-fit init # 6 py
-fit init # 9 py
-fit init # 5 py
-fit init # 3 py
-fit init # 8 py
-fit init # 2 py
-fit init # 0 py
-fit init # 1 py
-fit init # 7 py
-fit init # 4 py
-fit init # 7 jh
-fit init # 3 jh
-fit init # 6 jh
-fit init # 8 jh
-fit init # 5 jh
-fit init # 0 jh
-fit init # 2 jh
-fit init # 4 jh
-fit init # 9 jh
-fit init # 1 jh
-fit init # 8 la
-fit init # 7 la
-fit init # 1 la
-fit init # 3 la
-fit init # 5 la
-fit init # 0 la
-fit init # 6 la
-fit init # 2 la
-fit init # 4 la
-fit init # 9 la
-fit init # 0 or
-fit init # 8 or
-fit init # 2 or
-fit init # 7 or
-fit init # 4 or
-fit init # 5 or
-fit init # 3 or
-fit init # 1 or
-fit init # 9 or
-fit init # 6 or
-fit init # 8 dl
-fit init # 2 dl
-fit init # 5 dl
-fit init # 9 dl
-fit init # 7 dl
-fit init # 3 dl
-fit init # 0 dl
-fit init # 1 dl
-fit init # 4 dl
-fit init # 6 dl
-fit init # 1 ch
-fit init # 7 ch
-fit init # 8 ch
-fit init # 5 ch
-fit init # 6 ch
-fit init # 9 ch
-fit init # 0 ch
-fit init # 2 ch
-fit init # 4 ch
-fit init # 3 ch
-fit init # 8 kl
-fit init # 7 kl
-fit init # 6 kl
-fit init # 2 kl
-fit init # 9 kl
-fit init # 3 kl
-fit init # 1 kl
-fit init # 0 kl
-fit init # 4 kl
-fit init # 5 kl
-fit init # 4 pb
-fit init # 7 pb
-fit init # 0 pb
-fit init # 6 pb
-fit init # 3 pb
-fit init # 5 pb
-fit init # 9 pb
-fit init # 8 pb
-fit init # 2 pb
-fit init # 1 pb
-fit init # 9 ld
-fit init # 8 ld
-fit init # 5 ld
-fit init # 6 ld
-fit init # 7 ld
-fit init # 0 ld
-fit init # 1 ld
-fit init # 2 ld
-fit init # 4 ld
-fit init # 3 ld
-fit init # 7 tn
-fit init # 8 tn
-fit init # 9 tn
-fit init # 4 tn
-fit init # 3 tn
-fit init # 5 tn
-fit init # 0 tn
-fit init # 2 tn
-fit init # 6 tn
-fit init # 1 tn
-ar initial #1 loss=-0.9736996729035349
-ar initial #2
-ar initial #3
-ar initial #4
-ar initial #5
-ar initial #6
-ar initial #7
-ar initial #8
-ar initial #9
-ar initial #10
-122.4 minutes in total for ar
-
-an initial #1 loss=-0.9078423152143417
-an initial #2 loss=-0.9159737144425112
-an initial #3
-an initial #4
-an initial #5
-an initial #6
-an initial #7
-an initial #8
-an initial #9
-an initial #10
-140.6 minutes in total for an
-
-tg initial #1 loss=-0.9726743552444305
-tg initial #2 loss=-0.9846562021300339
-tg initial #3
-tg initial #4
-tg initial #5
-tg initial #6
-tg initial #7
-tg initial #8
-tg initial #9
-tg initial #10
-133.8 minutes in total for tg
-
-mn initial #1 loss=-0.9552071923115507
-mn initial #2
-mn initial #3
-mn initial #4
-mn initial #5 loss=-0.9557420616276754
-mn initial #6 loss=-0.9598950172714763
-mn initial #7
-mn initial #8
-mn initial #9
-mn initial #10
-142.0 minutes in total for mn
-
-nl initial #1 loss=-0.846197194069222
-nl initial #2 loss=-0.8541615677163678
-nl initial #3
-nl initial #4
-nl initial #5
-nl initial #6 loss=-0.855314914882371
-nl initial #7
-nl initial #8
-nl initial #9
-nl initial #10
-141.7 minutes in total for nl
-
-ml initial #1 loss=-0.9450096912799926
-ml initial #2
-ml initial #3
-ml initial #4 loss=-0.9469686432957732
-ml initial #5
-ml initial #6
-ml initial #7
-ml initial #8
-ml initial #9 loss=-0.9479982009139508
-ml initial #10
-142.9 minutes in total for ml
-
-jk initial #1 loss=-0.9783617912555431
-jk initial #2
-jk initial #3
-jk initial #4
-jk initial #5
-jk initial #6
-jk initial #7 loss=-0.9823636039354008
-jk initial #8
-jk initial #9
-jk initial #10
-143.1 minutes in total for jk
-
-ut initial #1 loss=-0.9783428362386247
-ut initial #2
-ut initial #3
-ut initial #4
-ut initial #5
-ut initial #6 loss=-0.978999129865485
-ut initial #7
-ut initial #8
-ut initial #9
-ut initial #10
-144.1 minutes in total for ut
-
-as initial #1 loss=-0.9775788153456187
-as initial #2
+as initial #1 loss=-0.9672403811630086
+as initial #2 loss=-0.9708789484297806
 as initial #3
 as initial #4
 as initial #5
@@ -2158,47 +560,216 @@ as initial #6
 as initial #7
 as initial #8
 as initial #9
-as initial #10 loss=-0.9788066754847352
-144.2 minutes in total for as
-
-tr initial #1 loss=-0.8791377760992665
-tr initial #2 loss=-0.8819475978668301
-tr initial #3 loss=-0.8835297424049365
-tr initial #4
-tr initial #5
-tr initial #6
-tr initial #7
-tr initial #8
-tr initial #9
-tr initial #10
-146.0 minutes in total for tr
-
-br initial #1 loss=-0.9784214107512569
-br initial #2
-br initial #3 loss=-0.9850544680406835
-br initial #4
-br initial #5 loss=-0.9911927814372634
-br initial #6
-br initial #7
-br initial #8
-br initial #9
-br initial #10
-146.7 minutes in total for br
-
-ct initial #1 loss=-0.9913188234984193
-ct initial #2
-ct initial #3
-ct initial #4
-ct initial #5
-ct initial #6 loss=-0.9919016448668849
-ct initial #7
-ct initial #8 loss=-0.9919194948830847
-ct initial #9
-ct initial #10
-147.2 minutes in total for ct
-
-gj initial #1 loss=-0.9929035148303874
-gj initial #2 loss=-0.9961311375753528
+as initial #10
+MT fitting reopen as
+fit reopen # 1 as
+fit reopen # 0 as
+fit reopen # 3 as
+fit reopen # 6 as
+fit reopen # 4 as
+fit reopen # 2 as
+fit reopen # 5 as
+fit reopen # 8 as
+fit reopen # 9 as
+fit reopen # 7 as
+fit init # 3 mz
+fit init # 7 mz
+fit init # 9 mz
+fit init # 2 mz
+fit init # 6 mz
+fit init # 1 mz
+fit init # 5 mz
+fit init # 8 mz
+fit init # 4 mz
+fit init # 0 mz
+mz initial #1 loss=-0.9077384732050485
+mz initial #2 loss=-0.9127890982987467
+mz initial #3
+mz initial #4 loss=-0.9147951322328809
+mz initial #5
+mz initial #6
+mz initial #7
+mz initial #8
+mz initial #9
+mz initial #10
+MT fitting reopen mz
+fit reopen # 0 mz
+fit reopen # 1 mz
+fit reopen # 2 mz
+fit reopen # 3 mz
+fit reopen # 4 mz
+fit reopen # 5 mz
+fit reopen # 6 mz
+fit reopen # 7 mz
+fit reopen # 8 mz
+fit reopen # 9 mz
+fit init # 7 or
+fit init # 1 or
+fit init # 2 or
+fit init # 4 or
+fit init # 3 or
+fit init # 8 or
+fit init # 6 or
+fit init # 0 or
+fit init # 5 or
+fit init # 9 or
+or initial #1 loss=-0.9746084162363821
+or initial #2
+or initial #3 loss=-0.9762776312033993
+or initial #4
+or initial #5
+or initial #6
+or initial #7
+or initial #8
+or initial #9
+or initial #10
+MT fitting reopen or
+fit reopen # 0 or
+fit reopen # 1 or
+fit reopen # 2 or
+fit reopen # 5 or
+fit reopen # 4 or
+fit reopen # 3 or
+fit reopen # 6 or
+fit reopen # 8 or
+fit reopen # 7 or
+fit reopen # 9 or
+fit init # 8 ap
+fit init # 0 ap
+fit init # 2 ap
+fit init # 7 ap
+fit init # 5 ap
+fit init # 4 ap
+fit init # 6 ap
+fit init # 9 ap
+fit init # 3 ap
+fit init # 1 ap
+ap initial #1 loss=-0.9709564739990251
+ap initial #2 loss=-0.974340586161718
+ap initial #3
+ap initial #4
+ap initial #5 loss=-0.9754502028829246
+ap initial #6
+ap initial #7
+ap initial #8
+ap initial #9
+ap initial #10
+MT fitting reopen ap
+fit reopen # 0 ap
+fit reopen # 1 ap
+fit reopen # 2 ap
+fit reopen # 3 ap
+fit reopen # 4 ap
+fit reopen # 5 ap
+fit reopen # 6 ap
+fit reopen # 7 ap
+fit reopen # 8 ap
+fit reopen # 9 ap
+fit init # 9 kl
+fit init # 5 kl
+fit init # 3 kl
+fit init # 6 kl
+fit init # 2 kl
+fit init # 8 kl
+fit init # 4 kl
+fit init # 7 kl
+fit init # 0 kl
+fit init # 1 kl
+kl initial #1 loss=-0.9650852231342618
+kl initial #2 loss=-0.9695656809410355
+kl initial #3
+kl initial #4
+kl initial #5
+kl initial #6 loss=-0.9703150578821157
+kl initial #7
+kl initial #8
+kl initial #9
+kl initial #10
+MT fitting reopen kl
+fit reopen # 0 kl
+fit reopen # 1 kl
+fit reopen # 4 kl
+fit reopen # 2 kl
+fit reopen # 3 kl
+fit reopen # 5 kl
+fit reopen # 6 kl
+fit reopen # 7 kl
+fit reopen # 8 kl
+fit reopen # 9 kl
+fit init # 0 ld
+fit init # 5 ld
+fit init # 9 ld
+fit init # 4 ld
+fit init # 8 ld
+fit init # 7 ld
+fit init # 2 ld
+fit init # 6 ld
+fit init # 3 ld
+fit init # 1 ld
+ld initial #1 loss=-0.8662727547893798
+ld initial #2
+ld initial #3
+ld initial #4
+ld initial #5
+ld initial #6
+ld initial #7
+ld initial #8 loss=-0.8669977702110869
+ld initial #9 loss=-0.8680675517064682
+ld initial #10
+MT fitting reopen ld
+fit reopen # 0 ld
+fit reopen # 1 ld
+fit reopen # 2 ld
+fit reopen # 3 ld
+fit reopen # 4 ld
+fit reopen # 5 ld
+fit reopen # 6 ld
+fit reopen # 7 ld
+fit reopen # 8 ld
+fit reopen # 9 ld
+fit init # 4 ut
+fit init # 6 ut
+fit init # 5 ut
+fit init # 0 ut
+fit init # 7 ut
+fit init # 8 ut
+fit init # 1 ut
+fit init # 9 ut
+fit init # 3 ut
+fit init # 2 ut
+ut initial #1 loss=-0.9505388802343891
+ut initial #2 loss=-0.9583744613277836
+ut initial #3
+ut initial #4
+ut initial #5
+ut initial #6
+ut initial #7
+ut initial #8
+ut initial #9
+ut initial #10 loss=-0.9607375365321646
+MT fitting reopen ut
+fit reopen # 0 ut
+fit reopen # 1 ut
+fit reopen # 3 ut
+fit reopen # 2 ut
+fit reopen # 4 ut
+fit reopen # 5 ut
+fit reopen # 7 ut
+fit reopen # 6 ut
+fit reopen # 8 ut
+fit reopen # 9 ut
+fit init # 7 gj
+fit init # 4 gj
+fit init # 2 gj
+fit init # 0 gj
+fit init # 3 gj
+fit init # 9 gj
+fit init # 1 gj
+fit init # 5 gj
+fit init # 8 gj
+fit init # 6 gj
+gj initial #1 loss=-0.9720680517000125
+gj initial #2 loss=-0.9744322084374393
 gj initial #3
 gj initial #4
 gj initial #5
@@ -2207,130 +778,246 @@ gj initial #7
 gj initial #8
 gj initial #9
 gj initial #10
-147.7 minutes in total for gj
-
-mp initial #1 loss=-0.9784447755727229
-mp initial #2
-mp initial #3 loss=-0.9952936356279544
-mp initial #4
-mp initial #5
-mp initial #6
-mp initial #7
-mp initial #8
-mp initial #9 loss=-0.9953860309330669
-mp initial #10 loss=-0.9966084300561779
-147.6 minutes in total for mp
-
-dn_dd initial #1 loss=-0.9080708141514287
-dn_dd initial #2 loss=-0.9134470856154635
-dn_dd initial #3
-dn_dd initial #4
-dn_dd initial #5
-dn_dd initial #6
-dn_dd initial #7 loss=-0.9189362820560694
-dn_dd initial #8 loss=-0.9198154397415326
-dn_dd initial #9
-dn_dd initial #10
-148.1 minutes in total for dn_dd
-
-up initial #1 loss=-0.9854505030689885
-up initial #2 loss=-0.992097660168975
-up initial #3
-up initial #4
-up initial #5
-up initial #6
-up initial #7
-up initial #8
-up initial #9
-up initial #10
-148.1 minutes in total for up
-
-ka initial #1 loss=-0.9771299065072179
-ka initial #2 loss=-0.9883157680652176
-ka initial #3 loss=-0.9888074516048683
-ka initial #4
-ka initial #5
-ka initial #6
-ka initial #7
-ka initial #8 loss=-0.989624087290033
-ka initial #9
-ka initial #10
-148.4 minutes in total for ka
-
-wb initial #1 loss=-0.987148141430671
-wb initial #2 loss=-0.9893818040425995
-wb initial #3
-wb initial #4
-wb initial #5
-wb initial #6
-wb initial #7
-wb initial #8
-wb initial #9
-wb initial #10
-148.4 minutes in total for wb
-
-ga initial #1 loss=-0.9841711542360765
-ga initial #2
-ga initial #3 loss=-0.9856269434356771
-ga initial #4
-ga initial #5
-ga initial #6
-ga initial #7
-ga initial #8
-ga initial #9
-ga initial #10
-148.5 minutes in total for ga
-
-ap initial #1 loss=-0.9814484257342931
-ap initial #2
-ap initial #3
-ap initial #4 loss=-0.9861636035347726
-ap initial #5
-ap initial #6 loss=-0.9890688182168517
-ap initial #7
-ap initial #8
-ap initial #9
-ap initial #10
-148.8 minutes in total for ap
-
-mz initial #1 loss=-0.9228638607190747
-mz initial #2 loss=-0.9279277330596676
-mz initial #3
-mz initial #4
-mz initial #5
-mz initial #6
-mz initial #7
-mz initial #8 loss=-0.9282225248392865
-mz initial #9 loss=-0.9306822823509131
-mz initial #10
-149.3 minutes in total for mz
-
-rj initial #1 loss=-0.985601619620148
-rj initial #2 loss=-0.9938179595106825
-rj initial #3
-rj initial #4
-rj initial #5
-rj initial #6
-rj initial #7
-rj initial #8
-rj initial #9
-rj initial #10
-149.5 minutes in total for rj
-
-hr initial #1 loss=-0.9856753787144206
-hr initial #2
-hr initial #3 loss=-0.9857251299191034
-hr initial #4 loss=-0.9924882637489381
+MT fitting reopen gj
+fit reopen # 0 gj
+fit reopen # 1 gj
+fit reopen # 2 gj
+fit reopen # 3 gj
+fit reopen # 4 gj
+fit reopen # 5 gj
+fit reopen # 6 gj
+fit reopen # 7 gj
+fit reopen # 8 gj
+fit reopen # 9 gj
+fit init # 8 an
+fit init # 6 an
+fit init # 4 an
+fit init # 7 an
+fit init # 1 an
+fit init # 9 an
+fit init # 5 an
+fit init # 2 an
+fit init # 0 an
+fit init # 3 an
+an initial #1 loss=-0.9028071572427331
+an initial #2 loss=-0.9035517980160082
+an initial #3
+an initial #4
+an initial #5
+an initial #6
+an initial #7
+an initial #8 loss=-0.9055137003817829
+an initial #9
+an initial #10
+MT fitting reopen an
+fit reopen # 0 an
+fit reopen # 1 an
+fit reopen # 2 an
+fit reopen # 3 an
+fit reopen # 4 an
+fit reopen # 5 an
+fit reopen # 7 an
+fit reopen # 8 an
+fit reopen # 9 an
+fit reopen # 6 an
+fit init # 9 py
+fit init # 7 py
+fit init # 1 py
+fit init # 8 py
+fit init # 3 py
+fit init # 6 py
+fit init # 5 py
+fit init # 4 py
+fit init # 2 py
+fit init # 0 py
+py initial #1 loss=-0.9730902567857015
+py initial #2 loss=-0.9735624769326924
+py initial #3
+py initial #4
+py initial #5
+py initial #6
+py initial #7
+py initial #8
+py initial #9
+py initial #10
+MT fitting reopen py
+fit init # 2 la
+fit init # 9 la
+fit init # 4 la
+fit init # 8 la
+fit init # 7 la
+fit init # 0 la
+fit init # 5 la
+fit init # 1 la
+fit init # 6 la
+fit init # 3 la
+la initial #1 loss=-0.8658833495420298
+la initial #2 loss=-0.866338192264468
+la initial #3 loss=-0.8669345657611515
+la initial #4 loss=-0.8684701411237136
+la initial #5
+la initial #6 loss=-0.871509142979997
+la initial #7
+la initial #8
+la initial #9
+la initial #10
+MT fitting reopen la
+fit reopen # 0 py
+fit reopen # 1 py
+fit reopen # 2 py
+fit reopen # 3 py
+fit reopen # 4 py
+fit reopen # 5 py
+fit reopen # 6 py
+fit reopen # 7 py
+fit reopen # 8 py
+fit reopen # 9 py
+fit reopen # 0 la
+fit reopen # 1 la
+fit reopen # 3 la
+fit reopen # 2 la
+fit reopen # 4 la
+fit reopen # 5 la
+fit reopen # 6 la
+fit reopen # 7 la
+fit reopen # 8 la
+fit reopen # 9 la
+fit init # 4 hr
+fit init # 6 hr
+fit init # 0 hr
+fit init # 7 hr
+fit init # 3 hr
+fit init # 9 hr
+fit init # 2 hr
+fit init # 5 hr
+fit init # 1 hr
+fit init # 8 hr
+hr initial #1 loss=-0.9614898710843875
+hr initial #2 loss=-0.9642594065306435
+hr initial #3
+hr initial #4
 hr initial #5
 hr initial #6
 hr initial #7
 hr initial #8
 hr initial #9
-hr initial #10
-149.6 minutes in total for hr
-
-hp initial #1 loss=-0.9678350420751846
-hp initial #2
+hr initial #10 loss=-0.9650899720831309
+MT fitting reopen hr
+fit reopen # 0 hr
+fit reopen # 1 hr
+fit reopen # 2 hr
+fit reopen # 3 hr
+fit reopen # 4 hr
+fit reopen # 5 hr
+fit reopen # 6 hr
+fit reopen # 7 hr
+fit reopen # 8 hr
+fit reopen # 9 hr
+fit init # 7 dn_dd
+fit init # 4 dn_dd
+fit init # 3 dn_dd
+fit init # 5 dn_dd
+fit init # 8 dn_dd
+fit init # 0 dn_dd
+fit init # 9 dn_dd
+fit init # 1 dn_dd
+fit init # 6 dn_dd
+fit init # 2 dn_dd
+dn_dd initial #1 loss=-0.8875751817025885
+dn_dd initial #2 loss=-0.8925278015061459
+dn_dd initial #3 loss=-0.8960038874692623
+dn_dd initial #4
+dn_dd initial #5
+dn_dd initial #6 loss=-0.8974251992376796
+dn_dd initial #7
+dn_dd initial #8 loss=-0.8986936127035126
+dn_dd initial #9
+dn_dd initial #10 loss=-0.9005989371834453
+MT fitting reopen dn_dd
+fit reopen # 0 dn_dd
+fit reopen # 1 dn_dd
+fit reopen # 2 dn_dd
+fit reopen # 3 dn_dd
+fit reopen # 4 dn_dd
+fit reopen # 5 dn_dd
+fit reopen # 6 dn_dd
+fit reopen # 7 dn_dd
+fit reopen # 8 dn_dd
+fit reopen # 9 dn_dd
+fit init # 8 up
+fit init # 1 up
+fit init # 3 up
+fit init # 4 up
+fit init # 7 up
+fit init # 2 up
+fit init # 5 up
+fit init # 9 up
+fit init # 6 up
+fit init # 0 up
+up initial #1 loss=-0.9610477039046379
+up initial #2
+up initial #3
+up initial #4 loss=-0.9617230590016203
+up initial #5 loss=-0.9643604070034899
+up initial #6
+up initial #7
+up initial #8
+up initial #9
+up initial #10
+MT fitting reopen up
+fit reopen # 0 up
+fit reopen # 1 up
+fit reopen # 2 up
+fit reopen # 3 up
+fit reopen # 4 up
+fit reopen # 5 up
+fit reopen # 6 up
+fit reopen # 7 up
+fit reopen # 9 up
+fit reopen # 8 up
+fit init # 1 wb
+fit init # 2 wb
+fit init # 8 wb
+fit init # 0 wb
+fit init # 5 wb
+fit init # 6 wb
+fit init # 7 wb
+fit init # 4 wb
+fit init # 3 wb
+fit init # 9 wb
+wb initial #1 loss=-0.9763049713126367
+wb initial #2 loss=-0.9783622669202946
+wb initial #3
+wb initial #4
+wb initial #5
+wb initial #6
+wb initial #7 loss=-0.9804653091909834
+wb initial #8
+wb initial #9
+wb initial #10
+MT fitting reopen wb
+fit reopen # 0 wb
+fit reopen # 1 wb
+fit reopen # 2 wb
+fit reopen # 3 wb
+fit reopen # 4 wb
+fit reopen # 5 wb
+fit reopen # 6 wb
+fit reopen # 7 wb
+fit reopen # 8 wb
+fit reopen # 9 wb
+fit init # 6 hp
+fit init # 7 hp
+fit init # 4 hp
+fit init # 8 hp
+fit init # 9 hp
+fit init # 3 hp
+fit init # 2 hp
+fit init # 1 hp
+fit init # 5 hp
+fit init # 0 hp
+hp initial #1 loss=-0.9491686312766724
+hp initial #2 loss=-0.9519152263208793
 hp initial #3
 hp initial #4
 hp initial #5
@@ -2339,979 +1026,979 @@ hp initial #7
 hp initial #8
 hp initial #9
 hp initial #10
-149.7 minutes in total for hp
-
-mh initial #1 loss=-0.9782893890700898
-mh initial #2 loss=-0.9843162415619502
-mh initial #3
-mh initial #4 loss=-0.9879784088907196
-mh initial #5
-mh initial #6
-mh initial #7
-mh initial #8
-mh initial #9
-mh initial #10
-149.7 minutes in total for mh
-
-sk initial #1 loss=-0.8673233822593555
-sk initial #2
-sk initial #3
-sk initial #4
-sk initial #5
-sk initial #6
-sk initial #7
-sk initial #8
-sk initial #9
-sk initial #10
-149.9 minutes in total for sk
-
-py initial #1 loss=-0.9715138778403586
-py initial #2
-py initial #3 loss=-0.9715965661416014
-py initial #4 loss=-0.9747823377132947
-py initial #5
-py initial #6 loss=-0.9775670905186173
-py initial #7
-py initial #8
-py initial #9
-py initial #10
-149.9 minutes in total for py
-
-jh initial #1 loss=-0.9816586956510295
-jh initial #2 loss=-0.981778724956845
-jh initial #3 loss=-0.9819013669244471
-jh initial #4
-jh initial #5
-jh initial #6
-jh initial #7
-jh initial #8
-jh initial #9
-jh initial #10
-150.1 minutes in total for jh
-
-la initial #1 loss=-0.9129989474954862
-la initial #2 loss=-0.9146450399059302
-la initial #3
-la initial #4 loss=-0.9151427586264542
-la initial #5
-la initial #6
-la initial #7
-la initial #8
-la initial #9 loss=-0.915531132221106
-la initial #10
-150.4 minutes in total for la
-
-or initial #1 loss=-0.9864982118727271
-or initial #2 loss=-0.9918400223742742
-or initial #3
-or initial #4
-or initial #5
-or initial #6
-or initial #7
-or initial #8
-or initial #9
-or initial #10
-150.4 minutes in total for or
-
-dl initial #1 loss=-0.9947623963727471
-dl initial #2
-dl initial #3
-dl initial #4 loss=-0.9949128460468424
-dl initial #5
-dl initial #6
-dl initial #7 loss=-0.9951850937507773
-dl initial #8
-dl initial #9 loss=-0.9952649217033308
-dl initial #10
-150.6 minutes in total for dl
-
-ch initial #1 loss=-0.9782541719653846
-ch initial #2 loss=-0.9794649949813529
-ch initial #3
-ch initial #4
-ch initial #5
-ch initial #6
-ch initial #7
-ch initial #8
-ch initial #9
-ch initial #10
-150.6 minutes in total for ch
-
-kl initial #1 loss=-0.9802155507901008
-kl initial #2 loss=-0.9809916664049879
-kl initial #3
-kl initial #4
-kl initial #5 loss=-0.985818012237272
-kl initial #6
-kl initial #7
-kl initial #8
-kl initial #9
-kl initial #10
-150.7 minutes in total for kl
-
-pb initial #1 loss=-0.9676975765434342
-pb initial #2 loss=-0.9694954998596066
-pb initial #3
-pb initial #4
-pb initial #5
-pb initial #6 loss=-0.9704956576571707
-pb initial #7 loss=-0.9726685788931931
-pb initial #8
-pb initial #9 loss=-0.9735987493791417
-pb initial #10 loss=-0.9739498981952046
-151.3 minutes in total for pb
-
-tn initial #1 loss=-0.9834251913831806
-tn initial #2 loss=-0.9974012423531649
-tn initial #3
-tn initial #4
-tn initial #5
-tn initial #6
-tn initial #7
-tn initial #8
-tn initial #9
-tn initial #10
-151.6 minutes in total for tn
-
-ld initial #1 loss=-0.8954441885153616
-ld initial #2
-ld initial #3
-ld initial #4 loss=-0.8976553817744268
-ld initial #5
-ld initial #6
-ld initial #7
-ld initial #8
-ld initial #9
-ld initial #10 loss=-0.9059705625043553
-151.6 minutes in total for ld
-
-151.615 minutes for all states ending on 2021-04-24
-MT fitting init jk
-MT fitting init rj
-MT fitting init dl
-MT fitting init tg
-MT fitting init kl
-MT fitting init up
-MT fitting init py
-MT fitting init mn
-MT fitting init ld
-MT fitting init ga
-MT fitting init mp
-MT fitting init gj
-MT fitting init pb
-MT fitting init ap
-MT fitting init dn_dd
-MT fitting init nl
-MT fitting init la
-MT fitting init as
-MT fitting init hp
-MT fitting init an
-MT fitting init ct
-MT fitting init tr
-MT fitting init tn
-MT fitting init mz
-MT fitting init mh
-MT fitting init jh
-MT fitting init hr
-MT fitting init ka
-MT fitting init wb
-MT fitting init ch
-MT fitting init or
-MT fitting init br
-MT fitting init sk
-MT fitting init ml
-MT fitting init ut
-MT fitting init ar
-fit init # 7 ar
-fit init # 9 ar
-fit init # 0 ar
-fit init # 3 ar
-fit init # 8 ar
-fit init # 2 ar
-fit init # 5 ar
-fit init # 4 ar
-fit init # 1 ar
-fit init # 6 ar
-fit init # 6 tr
-fit init # 7 tr
-fit init # 8 tr
-fit init # 9 tr
-fit init # 1 tr
-fit init # 3 tr
-fit init # 0 tr
-fit init # 2 tr
-fit init # 5 tr
-fit init # 4 tr
-fit init # 2 mn
-fit init # 9 mn
-fit init # 0 mn
-fit init # 3 mn
-fit init # 1 mn
-fit init # 5 mn
-fit init # 4 mn
-fit init # 6 mn
-fit init # 7 mn
-fit init # 8 mn
-fit init # 7 or
-fit init # 8 or
-fit init # 6 or
-fit init # 2 or
-fit init # 4 or
-fit init # 9 or
-fit init # 5 or
-fit init # 0 or
-fit init # 3 or
-fit init # 1 or
-fit init # 3 sk
-fit init # 2 sk
-fit init # 0 sk
-fit init # 7 sk
-fit init # 6 sk
-fit init # 9 sk
-fit init # 4 sk
-fit init # 5 sk
-fit init # 1 sk
-fit init # 8 sk
-fit init # 6 wb
-fit init # 7 wb
-fit init # 2 wb
-fit init # 1 wb
-fit init # 4 wb
-fit init # 0 wb
-fit init # 8 wb
-fit init # 3 wb
-fit init # 5 wb
-fit init # 9 wb
-fit init # 8 nl
-fit init # 7 nl
-fit init # 6 nl
-fit init # 0 nl
-fit init # 9 nl
-fit init # 4 nl
-fit init # 2 nl
-fit init # 1 nl
-fit init # 3 nl
-fit init # 5 nl
-fit init # 9 as
-fit init # 3 as
-fit init # 5 as
-fit init # 1 as
-fit init # 2 as
-fit init # 7 as
-fit init # 0 as
-fit init # 8 as
-fit init # 6 as
-fit init # 4 as
-fit init # 1 ml
-fit init # 4 ml
-fit init # 3 ml
-fit init # 6 ml
-fit init # 2 ml
-fit init # 8 ml
-fit init # 0 ml
-fit init # 5 ml
-fit init # 9 ml
-fit init # 7 ml
-fit init # 9 hr
-fit init # 4 hr
-fit init # 1 hr
-fit init # 3 hr
-fit init # 7 hr
-fit init # 5 hr
-fit init # 6 hr
-fit init # 0 hr
-fit init # 8 hr
-fit init # 2 hr
-fit init # 3 jk
-fit init # 4 jk
-fit init # 7 jk
-fit init # 1 jk
-fit init # 5 jk
-fit init # 6 jk
-fit init # 8 jk
-fit init # 0 jk
-fit init # 9 jk
-fit init # 2 jk
-fit init # 9 la
-fit init # 5 la
-fit init # 3 la
-fit init # 7 la
-fit init # 0 la
-fit init # 1 la
-fit init # 6 la
-fit init # 8 la
-fit init # 2 la
-fit init # 4 la
-fit init # 3 ka
-fit init # 8 ka
-fit init # 4 ka
-fit init # 5 ka
-fit init # 9 ka
-fit init # 1 ka
-fit init # 7 ka
-fit init # 6 ka
-fit init # 0 ka
-fit init # 2 ka
-fit init # 5 py
-fit init # 7 py
-fit init # 8 py
-fit init # 3 py
-fit init # 9 py
-fit init # 6 py
-fit init # 1 py
-fit init # 4 py
-fit init # 0 py
-fit init # 2 py
-fit init # 2 an
-fit init # 4 an
-fit init # 6 an
-fit init # 0 an
-fit init # 1 an
-fit init # 8 an
-fit init # 3 an
-fit init # 5 an
-fit init # 7 an
-fit init # 9 an
-fit init # 9 ut
-fit init # 3 ut
-fit init # 6 ut
-fit init # 7 ut
-fit init # 0 ut
-fit init # 2 ut
-fit init # 1 ut
-fit init # 5 ut
-fit init # 8 ut
-fit init # 4 ut
-fit init # 2 ga
-fit init # 1 ga
-fit init # 3 ga
-fit init # 4 ga
-fit init # 9 ga
-fit init # 6 ga
-fit init # 8 ga
-fit init # 7 ga
-fit init # 0 ga
-fit init # 5 ga
-fit init # 2 br
-fit init # 8 br
+MT fitting reopen hp
+fit reopen # 0 hp
+fit reopen # 1 hp
+fit reopen # 2 hp
+fit reopen # 3 hp
+fit reopen # 4 hp
+fit reopen # 5 hp
+fit reopen # 6 hp
+fit reopen # 7 hp
+fit reopen # 8 hp
+fit reopen # 9 hp
 fit init # 5 br
 fit init # 9 br
-fit init # 0 br
-fit init # 7 br
+fit init # 8 br
 fit init # 3 br
-fit init # 4 br
+fit init # 7 br
 fit init # 1 br
+fit init # 0 br
 fit init # 6 br
-fit init # 2 gj
-fit init # 3 gj
-fit init # 4 gj
-fit init # 8 gj
-fit init # 0 gj
-fit init # 9 gj
-fit init # 1 gj
-fit init # 7 gj
-fit init # 6 gj
-fit init # 5 gj
-fit init # 4 hp
-fit init # 6 hp
-fit init # 3 hp
-fit init # 7 hp
-fit init # 8 hp
-fit init # 5 hp
-fit init # 1 hp
-fit init # 0 hp
-fit init # 9 hp
-fit init # 2 hp
-fit init # 9 dl
-fit init # 7 dl
-fit init # 6 dl
-fit init # 1 dl
-fit init # 3 dl
-fit init # 0 dl
-fit init # 8 dl
-fit init # 5 dl
-fit init # 4 dl
-fit init # 2 dl
-fit init # 5 tg
-fit init # 9 tg
-fit init # 3 tg
-fit init # 1 tg
-fit init # 2 tg
-fit init # 4 tg
-fit init # 8 tg
-fit init # 7 tg
-fit init # 6 tg
-fit init # 0 tg
-fit init # 1 tn
-fit init # 3 tn
-fit init # 0 tn
-fit init # 6 tn
-fit init # 5 tn
-fit init # 4 tn
-fit init # 7 tn
-fit init # 8 tn
-fit init # 2 tn
-fit init # 9 tn
-fit init # 9 ch
-fit init # 3 ch
-fit init # 0 ch
-fit init # 7 ch
-fit init # 6 ch
-fit init # 4 ch
-fit init # 5 ch
-fit init # 2 ch
-fit init # 1 ch
-fit init # 8 ch
-fit init # 6 ct
-fit init # 0 ct
-fit init # 7 ct
-fit init # 3 ct
-fit init # 4 ct
-fit init # 2 ct
-fit init # 8 ct
-fit init # 5 ct
-fit init # 1 ct
-fit init # 9 ct
-fit init # 4 ld
-fit init # 7 ld
-fit init # 8 ld
-fit init # 6 ld
-fit init # 1 ld
-fit init # 0 ld
-fit init # 9 ld
-fit init # 2 ld
-fit init # 3 ld
-fit init # 5 ld
-fit init # 2 up
-fit init # 8 up
-fit init # 4 up
-fit init # 7 up
-fit init # 3 up
-fit init # 9 up
-fit init # 6 up
-fit init # 1 up
-fit init # 0 up
-fit init # 5 up
-fit init # 1 kl
-fit init # 2 kl
-fit init # 9 kl
-fit init # 8 kl
-fit init # 6 kl
-fit init # 5 kl
-fit init # 3 kl
-fit init # 7 kl
-fit init # 4 kl
-fit init # 0 kl
-fit init # 7 mz
-fit init # 3 mz
-fit init # 9 mz
-fit init # 1 mz
-fit init # 6 mz
-fit init # 8 mz
-fit init # 5 mz
-fit init # 4 mz
-fit init # 0 mz
-fit init # 2 mz
-fit init # 8 jh
-fit init # 9 jh
-fit init # 2 jh
-fit init # 1 jh
-fit init # 4 jh
-fit init # 5 jh
-fit init # 0 jh
-fit init # 6 jh
-fit init # 3 jh
-fit init # 7 jh
-fit init # 1 ap
-fit init # 6 ap
-fit init # 5 ap
-fit init # 8 ap
-fit init # 7 ap
-fit init # 0 ap
-fit init # 3 ap
-fit init # 4 ap
-fit init # 2 ap
-fit init # 9 ap
-fit init # 9 rj
-fit init # 1 rj
-fit init # 8 rj
-fit init # 6 rj
-fit init # 5 rj
-fit init # 3 rj
-fit init # 0 rj
-fit init # 7 rj
-fit init # 2 rj
-fit init # 4 rj
-fit init # 1 pb
-fit init # 9 pb
-fit init # 8 pb
-fit init # 7 pb
-fit init # 2 pb
-fit init # 4 pb
-fit init # 0 pb
-fit init # 3 pb
-fit init # 6 pb
-fit init # 5 pb
-fit init # 4 mp
-fit init # 6 mp
-fit init # 5 mp
-fit init # 8 mp
-fit init # 7 mp
-fit init # 1 mp
-fit init # 2 mp
-fit init # 3 mp
-fit init # 9 mp
-fit init # 0 mp
-fit init # 7 mh
-fit init # 2 mh
-fit init # 5 mh
-fit init # 1 mh
-fit init # 4 mh
-fit init # 3 mh
-fit init # 0 mh
-fit init # 6 mh
-fit init # 9 mh
-fit init # 8 mh
-fit init # 7 dn_dd
-fit init # 8 dn_dd
-fit init # 6 dn_dd
-fit init # 1 dn_dd
-fit init # 0 dn_dd
-fit init # 5 dn_dd
-fit init # 9 dn_dd
-fit init # 2 dn_dd
-fit init # 3 dn_dd
-fit init # 4 dn_dd
-ar initial #1 loss=-0.9451062633216599
-ar initial #2 loss=-0.9475000215106913
-ar initial #3 loss=-0.9509439564421369
-ar initial #4
-ar initial #5
-ar initial #6
-ar initial #7
-ar initial #8
-ar initial #9
-ar initial #10
-106.1 minutes in total for ar
-
-mn initial #1 loss=-0.9703760587168303
-mn initial #2
-mn initial #3
-mn initial #4
-mn initial #5
-mn initial #6
-mn initial #7
-mn initial #8
-mn initial #9 loss=-0.9706063824420732
-mn initial #10 loss=-0.9716232108243109
-107.3 minutes in total for mn
-
-tr initial #1 loss=-0.9435799524972287
-tr initial #2 loss=-0.9445542215047438
-tr initial #3
-tr initial #4
-tr initial #5
-tr initial #6
-tr initial #7
-tr initial #8
-tr initial #9
-tr initial #10
-106.7 minutes in total for tr
-
-or initial #1 loss=-0.9799597561744082
-or initial #2 loss=-0.9829110191497473
-or initial #3
-or initial #4
-or initial #5 loss=-0.989368908078066
-or initial #6
-or initial #7
-or initial #8
-or initial #9
-or initial #10
-108.9 minutes in total for or
-
-nl initial #1 loss=-0.9082320650799504
-nl initial #2
-nl initial #3
-nl initial #4
-nl initial #5
-nl initial #6
-nl initial #7
-nl initial #8 loss=-0.9086341615772576
-nl initial #9
-nl initial #10
-110.8 minutes in total for nl
-
-as initial #1 loss=-0.9825555799061712
-as initial #2
-as initial #3
-as initial #4
-as initial #5
-as initial #6
-as initial #7
-as initial #8
-as initial #9
-as initial #10
-110.8 minutes in total for as
-
-wb initial #1 loss=-0.9907536089757008
-wb initial #2
-wb initial #3
-wb initial #4
-wb initial #5 loss=-0.9923010422598465
-wb initial #6
-wb initial #7
-wb initial #8
-wb initial #9
-wb initial #10 loss=-0.9956714175341274
-109.6 minutes in total for wb
-
-hr initial #1 loss=-0.977279803048943
-hr initial #2 loss=-0.9864972097066044
-hr initial #3 loss=-0.9946139589630788
-hr initial #4
-hr initial #5
-hr initial #6
-hr initial #7
-hr initial #8
-hr initial #9 loss=-0.99673458816798
-hr initial #10
-113.0 minutes in total for hr
-
-sk initial #1 loss=-0.8981724692482416
-sk initial #2 loss=-0.9053651484978849
-sk initial #3
-sk initial #4
-sk initial #5
-sk initial #6
-sk initial #7
-sk initial #8
-sk initial #9
-sk initial #10
-109.0 minutes in total for sk
-
-jk initial #1 loss=-0.9723842456371712
-jk initial #2 loss=-0.976482053039105
-jk initial #3 loss=-0.9833986816280273
+fit init # 2 br
+fit init # 4 br
+br initial #1 loss=-0.939302342814189
+br initial #2 loss=-0.9408761805250524
+br initial #3
+br initial #4
+br initial #5 loss=-0.9409259674764225
+br initial #6
+br initial #7
+br initial #8
+br initial #9
+br initial #10
+MT fitting reopen br
+fit reopen # 0 br
+fit reopen # 1 br
+fit reopen # 2 br
+fit reopen # 3 br
+fit reopen # 4 br
+fit reopen # 5 br
+fit reopen # 6 br
+fit reopen # 7 br
+fit reopen # 8 br
+fit reopen # 9 br
+fit init # 6 jk
+fit init # 4 jk
+fit init # 9 jk
+fit init # 5 jk
+fit init # 7 jk
+fit init # 8 jk
+fit init # 1 jk
+fit init # 0 jk
+fit init # 3 jk
+fit init # 2 jk
+jk initial #1 loss=-0.9732792486207453
+jk initial #2 loss=-0.9752849980614154
+jk initial #3
 jk initial #4
-jk initial #5
+jk initial #5 loss=-0.9757076953753882
 jk initial #6
 jk initial #7
 jk initial #8
 jk initial #9
 jk initial #10
-113.2 minutes in total for jk
-
-ml initial #1 loss=-0.9603740707916868
-ml initial #2
-ml initial #3 loss=-0.9658589195069244
-ml initial #4
-ml initial #5
-ml initial #6
-ml initial #7
-ml initial #8
-ml initial #9
-ml initial #10
-112.7 minutes in total for ml
-
-la initial #1 loss=-0.9277240272394277
-la initial #2
-la initial #3
-la initial #4
-la initial #5 loss=-0.9283081054283038
-la initial #6
-la initial #7
-la initial #8 loss=-0.9287323864989525
-la initial #9 loss=-0.9290761521273841
-la initial #10
-113.7 minutes in total for la
-
-ka initial #1 loss=-0.9799979623318352
-ka initial #2 loss=-0.9864954649565066
-ka initial #3
-ka initial #4
-ka initial #5 loss=-0.9866963161422475
-ka initial #6
-ka initial #7 loss=-0.9875686491120066
-ka initial #8 loss=-0.9907545473784231
-ka initial #9
-ka initial #10
-114.2 minutes in total for ka
-
-ga initial #1 loss=-0.9711325811476911
-ga initial #2 loss=-0.9792981760476288
-ga initial #3
-ga initial #4 loss=-0.9796117375600125
-ga initial #5 loss=-0.9808910210953269
-ga initial #6
-ga initial #7
-ga initial #8 loss=-0.9828124886939805
-ga initial #9
-ga initial #10 loss=-0.984412318926989
-116.4 minutes in total for ga
-
-br initial #1 loss=-0.9772073832581978
-br initial #2 loss=-0.9782150840552721
-br initial #3 loss=-0.9827997992961663
-br initial #4 loss=-0.985037707269445
-br initial #5 loss=-0.9865572420027521
-br initial #6
-br initial #7 loss=-0.9911029809643974
-br initial #8
-br initial #9
-br initial #10
-116.6 minutes in total for br
-
-gj initial #1 loss=-0.9864974874672557
-gj initial #2 loss=-0.9902915433803798
-gj initial #3
-gj initial #4 loss=-0.9938766850201611
-gj initial #5 loss=-0.9971879716080742
-gj initial #6
-gj initial #7
-gj initial #8
-gj initial #9
-gj initial #10
-116.8 minutes in total for gj
-
-ut initial #1 loss=-0.9867008036919578
-ut initial #2 loss=-0.9872245303769006
-ut initial #3
-ut initial #4
-ut initial #5
-ut initial #6
-ut initial #7 loss=-0.9881369506084308
-ut initial #8
-ut initial #9
-ut initial #10 loss=-0.9890326831138084
-115.9 minutes in total for ut
-
-hp initial #1 loss=-0.9607257607092283
-hp initial #2
-hp initial #3
-hp initial #4 loss=-0.9620154660220899
-hp initial #5 loss=-0.9622428000196949
-hp initial #6 loss=-0.9643795178277471
-hp initial #7 loss=-0.9646828162941522
-hp initial #8
-hp initial #9
-hp initial #10
-116.8 minutes in total for hp
-
-dl initial #1 loss=-0.991155397387812
-dl initial #2
-dl initial #3
-dl initial #4
-dl initial #5
-dl initial #6
-dl initial #7
-dl initial #8 loss=-0.9927472173193574
-dl initial #9
-dl initial #10
-117.0 minutes in total for dl
-
-tg initial #1 loss=-0.9770884351298988
-tg initial #2 loss=-0.9808952461296233
-tg initial #3 loss=-0.982769134009795
-tg initial #4
-tg initial #5
-tg initial #6
-tg initial #7 loss=-0.9863925455801077
-tg initial #8
-tg initial #9
-tg initial #10
-117.0 minutes in total for tg
-
-tn initial #1 loss=-0.9906282395132597
-tn initial #2 loss=-0.9908686956744146
-tn initial #3 loss=-0.9962163875585002
-tn initial #4
-tn initial #5
-tn initial #6
-tn initial #7
-tn initial #8
-tn initial #9
-tn initial #10
-117.2 minutes in total for tn
-
-py initial #1 loss=-0.9713302012316399
-py initial #2 loss=-0.9809098486733429
-py initial #3
-py initial #4
-py initial #5
-py initial #6 loss=-0.9809221738003352
-py initial #7
-py initial #8
-py initial #9
-py initial #10 loss=-0.981250737328397
-114.8 minutes in total for py
-
-an initial #1 loss=-0.9496939552929018
-an initial #2 loss=-0.956627513983594
-an initial #3 loss=-0.9573414503932317
-an initial #4
-an initial #5
-an initial #6
-an initial #7
-an initial #8
-an initial #9
-an initial #10
-115.2 minutes in total for an
-
-ch initial #1 loss=-0.9794107550637912
-ch initial #2 loss=-0.9832602875773139
-ch initial #3 loss=-0.983938976939181
-ch initial #4 loss=-0.9863053740934938
-ch initial #5
-ch initial #6
-ch initial #7
-ch initial #8
-ch initial #9
-ch initial #10 loss=-0.986868289159326
-117.2 minutes in total for ch
-
-ct initial #1 loss=-0.9906326546083449
-ct initial #2 loss=-0.9910189996814982
-ct initial #3
-ct initial #4
-ct initial #5
-ct initial #6 loss=-0.9924749061767202
-ct initial #7
-ct initial #8
-ct initial #9
-ct initial #10
-117.7 minutes in total for ct
-
-ld initial #1 loss=-0.9213943282093975
-ld initial #2 loss=-0.9294514245305874
-ld initial #3
-ld initial #4
-ld initial #5
-ld initial #6
-ld initial #7
-ld initial #8
-ld initial #9
-ld initial #10
-117.8 minutes in total for ld
-
-up initial #1 loss=-0.9816951353432806
-up initial #2 loss=-0.9910678214538227
-up initial #3
-up initial #4
-up initial #5
-up initial #6
-up initial #7
-up initial #8
-up initial #9 loss=-0.9964960731079158
-up initial #10
-117.9 minutes in total for up
-
-kl initial #1 loss=-0.9810160908323713
-kl initial #2 loss=-0.9831769125920976
-kl initial #3
-kl initial #4
-kl initial #5 loss=-0.9864232072837361
-kl initial #6
-kl initial #7
-kl initial #8
-kl initial #9
-kl initial #10
-117.9 minutes in total for kl
-
-mz initial #1 loss=-0.8899311557871536
-mz initial #2 loss=-0.8899316942295588
-mz initial #3 loss=-0.8909395129592066
-mz initial #4 loss=-0.8939997402374207
-mz initial #5
-mz initial #6 loss=-0.8963129531797291
-mz initial #7
-mz initial #8
-mz initial #9
-mz initial #10 loss=-0.8964523773527197
-118.2 minutes in total for mz
-
-jh initial #1 loss=-0.9687033654909951
-jh initial #2 loss=-0.972789782533353
-jh initial #3 loss=-0.981257290342352
+MT fitting reopen jk
+fit reopen # 0 jk
+fit reopen # 1 jk
+fit reopen # 2 jk
+fit reopen # 3 jk
+fit reopen # 4 jk
+fit reopen # 5 jk
+fit reopen # 6 jk
+fit reopen # 7 jk
+fit reopen # 8 jk
+fit reopen # 9 jk
+fit init # 3 jh
+fit init # 0 jh
+fit init # 4 jh
+fit init # 7 jh
+fit init # 1 jh
+fit init # 6 jh
+fit init # 8 jh
+fit init # 2 jh
+fit init # 9 jh
+fit init # 5 jh
+jh initial #1 loss=-0.9560157264036315
+jh initial #2
+jh initial #3
 jh initial #4
 jh initial #5
 jh initial #6
 jh initial #7
-jh initial #8 loss=-0.9856383430912281
-jh initial #9
+jh initial #8 loss=-0.9567998253042508
+jh initial #9 loss=-0.9572818459473819
 jh initial #10
-118.3 minutes in total for jh
-
-ap initial #1 loss=-0.9904907425219851
-ap initial #2
-ap initial #3
-ap initial #4
-ap initial #5
-ap initial #6
-ap initial #7
-ap initial #8
-ap initial #9
-ap initial #10
-118.4 minutes in total for ap
-
-rj initial #1 loss=-0.9939166102287086
-rj initial #2
-rj initial #3
-rj initial #4
-rj initial #5
-rj initial #6
-rj initial #7
-rj initial #8
-rj initial #9
-rj initial #10
-118.8 minutes in total for rj
-
-pb initial #1 loss=-0.9782974208731986
-pb initial #2
-pb initial #3
-pb initial #4 loss=-0.9785556043238258
-pb initial #5 loss=-0.9806736486894275
-pb initial #6 loss=-0.9814782915471678
-pb initial #7
-pb initial #8
-pb initial #9
-pb initial #10
-119.0 minutes in total for pb
-
-mp initial #1 loss=-0.9946216388631702
+MT fitting reopen jh
+fit reopen # 0 jh
+fit reopen # 1 jh
+fit reopen # 2 jh
+fit reopen # 3 jh
+fit reopen # 4 jh
+fit reopen # 5 jh
+fit reopen # 6 jh
+fit reopen # 7 jh
+fit reopen # 8 jh
+fit reopen # 9 jh
+fit init # 9 mp
+fit init # 1 mp
+fit init # 4 mp
+fit init # 0 mp
+fit init # 3 mp
+fit init # 8 mp
+fit init # 5 mp
+fit init # 2 mp
+fit init # 6 mp
+fit init # 7 mp
+mp initial #1 loss=-0.9680731711176458
 mp initial #2
 mp initial #3
 mp initial #4
 mp initial #5
 mp initial #6
-mp initial #7 loss=-0.9949520399002652
-mp initial #8 loss=-0.9973047373518433
+mp initial #7
+mp initial #8 loss=-0.9689522828826005
 mp initial #9
-mp initial #10
-119.1 minutes in total for mp
-
-mh initial #1 loss=-0.9783101178732173
-mh initial #2 loss=-0.9819674994798487
-mh initial #3 loss=-0.9824600890195854
+mp initial #10 loss=-0.969763457816004
+MT fitting reopen mp
+fit reopen # 0 mp
+fit reopen # 1 mp
+fit reopen # 2 mp
+fit reopen # 3 mp
+fit reopen # 4 mp
+fit reopen # 5 mp
+fit reopen # 6 mp
+fit reopen # 7 mp
+fit reopen # 8 mp
+fit reopen # 9 mp
+fit init # 3 mh
+fit init # 8 mh
+fit init # 2 mh
+fit init # 9 mh
+fit init # 6 mh
+fit init # 0 mh
+fit init # 5 mh
+fit init # 7 mh
+fit init # 1 mh
+fit init # 4 mh
+mh initial #1 loss=-0.9604659726772468
+mh initial #2 loss=-0.96756069718055
+mh initial #3
 mh initial #4
-mh initial #5 loss=-0.9840974866063903
-mh initial #6
+mh initial #5
+mh initial #6 loss=-0.9740396187990488
 mh initial #7
 mh initial #8
 mh initial #9
 mh initial #10
-119.5 minutes in total for mh
+MT fitting reopen mh
+fit reopen # 1 mh
+fit reopen # 0 mh
+fit reopen # 2 mh
+fit reopen # 3 mh
+fit reopen # 4 mh
+fit reopen # 5 mh
+fit reopen # 6 mh
+fit reopen # 7 mh
+fit reopen # 8 mh
+fit reopen # 9 mh
+fit init # 9 tg
+fit init # 6 tg
+fit init # 4 tg
+fit init # 1 tg
+fit init # 5 tg
+fit init # 8 tg
+fit init # 2 tg
+fit init # 3 tg
+fit init # 0 tg
+fit init # 7 tg
+tg initial #1 loss=-0.963776620996361
+tg initial #2 loss=-0.9707786906209364
+tg initial #3
+tg initial #4
+tg initial #5
+tg initial #6
+tg initial #7
+tg initial #8
+tg initial #9 loss=-0.971682032249885
+tg initial #10
+MT fitting reopen tg
+fit reopen # 0 tg
+fit reopen # 1 tg
+fit reopen # 2 tg
+fit reopen # 3 tg
+fit reopen # 4 tg
+fit reopen # 5 tg
+fit reopen # 6 tg
+fit reopen # 7 tg
+fit reopen # 8 tg
+fit reopen # 9 tg
+reopen crash in tn
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
 
-dn_dd initial #1 loss=-0.9170987225514072
-dn_dd initial #2 loss=-0.924662651025597
-dn_dd initial #3
-dn_dd initial #4
-dn_dd initial #5
-dn_dd initial #6
-dn_dd initial #7
-dn_dd initial #8
-dn_dd initial #9
-dn_dd initial #10
-120.0 minutes in total for dn_dd
+The above exception was the direct cause of the following exception:
 
-119.962 minutes for all states ending on 2021-04-30
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in tr
+reopen crash in ch
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in nl
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in ar
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in mn
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in ka
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in sk
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in ct
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in pb
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in ga
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in ml
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in rj
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in dl
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in as
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in mz
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in or
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in ap
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in kl
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in ld
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in ut
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in gj
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in an
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in py
+reopen crash in la
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in hr
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in dn_dd
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in up
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in wb
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in hp
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in br
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in jk
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in jh
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in mp
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in mh
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+reopen crash in tg
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/concurrent/futures/process.py", line 239, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "Fitting_India_split_reg.py", line 1257, in fit_reopen
+    [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+ValueError: too many values to unpack (expected 17)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 1395, in MT_fitting_reopen
+    para, current_loss = f.result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 432, in result
+    return self.__get_result()
+  File "/usr/lib/python3.8/concurrent/futures/_base.py", line 388, in __get_result
+    raise self._exception
+ValueError: too many values to unpack (expected 17)
+199.888 minutes for all states ending on 2021-12-15
+Traceback (most recent call last):
+  File "Fitting_India_split_reg.py", line 3840, in <module>
+    main()
+  File "Fitting_India_split_reg.py", line 3824, in main
+    full_fitting_and_error()
+  File "Fitting_India_split_reg.py", line 3816, in full_fitting_and_error
+    fit_all_split(fitting_enddate, fitting_path)
+  File "Fitting_India_split_reg.py", line 1698, in fit_all_split
+    save_para_all_vac(path)
+  File "Fitting_India_split_reg.py", line 2598, in save_para_all_vac
+    df = pd.read_csv(f'{fitting_folder}/{state}/para.csv')
+  File "/home/cc/.local/lib/python3.8/site-packages/pandas/io/parsers/readers.py", line 912, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/home/cc/.local/lib/python3.8/site-packages/pandas/io/parsers/readers.py", line 577, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/home/cc/.local/lib/python3.8/site-packages/pandas/io/parsers/readers.py", line 1407, in __init__
+    self._engine = self._make_engine(f, self.engine)
+  File "/home/cc/.local/lib/python3.8/site-packages/pandas/io/parsers/readers.py", line 1661, in _make_engine
+    self.handles = get_handle(
+  File "/home/cc/.local/lib/python3.8/site-packages/pandas/io/common.py", line 859, in get_handle
+    handle = open(
+FileNotFoundError: [Errno 2] No such file or directory: 'india/T10_fitting_full_2021-12-15_2021-03-15_2021-06-10/kl/para.csv'
