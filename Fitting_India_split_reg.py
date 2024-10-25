@@ -1011,7 +1011,7 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     h2 = point[0]
     Hiding_init2 = point[1]
     [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-     reopen_day1, metric_antibody] = para_init
+     reopen_day1, metric_antibody, metric1, metric2, r1, r2] = para_init
 
     if eta * (1 + Hiding_init1 + Hiding_init2) > 1:
         return 10
