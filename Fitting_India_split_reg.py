@@ -125,8 +125,8 @@ VAC_EFF_OM = 0.5  # Two values to be used 0.5 and 0.75
 # meta-analysis,
 # International Journal of Infectious Diseases, Volume 116, 2022, Pages 59-67, ISSN 1201-9712,
 # https://doi.org/10.1016/j.ijid.2021.12.353.
-# ANTIBODY_RATIO = 0.40
-ANTIBODY_RATIO = 0.20
+ANTIBODY_RATIO = 0.40
+# ANTIBODY_RATIO = 0.20
 
 # Multiplier on beta for Omicron variant-obtained from fitting the two different variants in South Africa
 beta_om_fac = 1.7
@@ -990,16 +990,16 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     metricf1 = 0.50 * metric1 + 0.50 * metricd1
 
     # calculate the proportion of population carrying antibodies in the simulated results
-    # sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
-    # metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
+    sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
+    metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
 
     # para_er = 0
     para_er = bound_range(point)
     # final value of the loss function
     # return -(0.8 * metricf0 + 0.1 * metricf1 + 0.10 * metric_antibody) + para_er
     # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
-    # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
-    return -(0.97 * metricf0 + 0.03 * metricf1) + para_er
+    # return -(0.97 * metricf0 + 0.03 * metricf1) + para_er
+    return -(0.92 * metricf0 + 0.05 * metricf1 + 0.03 * metric_antibody) + para_er
 
 
 def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reopen_day2_gov, para_init):
@@ -1661,7 +1661,7 @@ def plot_full(state, confirmed, death, days, n_0, para, state_path, vaccine_spee
             betas]
 
 
-def fit_all_split(end_date):
+def fit_all_split(end_date, path):
     """
     fit the model for all states in India with multiprocessing
 
@@ -1681,15 +1681,15 @@ def fit_all_split(end_date):
     """
 
     # the output path for the fitting results
-    path = f'india/T{num_threads}_fitting_split2C_{end_date}_{reopen_date1}_{reopen_date2}'
+    # path = f'india/T{num_threads}_fitting_split2C_{end_date}_{reopen_date1}_{reopen_date2}'
     t1 = time.perf_counter()
     matplotlib.use('Agg')
 
     # multiprocessing for each state's fitting
     with concurrent.futures.ProcessPoolExecutor() as executor:
         [executor.submit(fit_state_split, state, 'india/indian_cases_confirmed_cases.csv',
-                         'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv', end_date, path) for
-         state in states]
+                         'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
+                         end_date, path) for state in states]
 
     t2 = time.perf_counter()
     print(f'{round((t2 - t1) / 60, 3)} minutes for all states ending on {end_date}')
@@ -2955,12 +2955,10 @@ def IndiaCumulativeByVacGroup():
     return
 
 
-def RMSE_all():
+def RMSE_all(sim_date, sim_path):
     def measure_stat(func, confirmed, G):
         return func(confirmed, G)
 
-    sim_date = fitting_enddate
-    sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
     reopen_day2 = 0
     ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
     DeathFile = 'india/indian_cases_confirmed_deaths.csv'
@@ -2983,7 +2981,7 @@ def RMSE_all():
         reopen_day2 = dates.index(reopen_date2)
         confirmed = list(confirmed.iloc[0].loc[start_date: sim_date])
         death = list(death.iloc[0].loc[start_date: sim_date])
-        df3 = pd.read_csv(f'{sim_folder}/{state}/sim.csv')
+        df3 = pd.read_csv(f'{sim_path}/{state}/sim.csv')
         G = list(df3[df3['series'] == 'G'].iloc[0, 1:])
         D = list(df3[df3['series'] == 'D'].iloc[0, 1:])
         size = len(confirmed)
@@ -3034,7 +3032,7 @@ def RMSE_all():
             'RMSE_death_phase1', 'RMSE_death_phase2', 'R2_confirmed', 'R2_confirmed_phase1', 'R2_confirmed_phase2',
             'R2_death', 'R2_death_phase1', 'R2_death_phase2']
     out_df = pd.DataFrame(out_table, columns=cols)
-    out_df.to_csv(f'{sim_folder}/RMSE.csv', index=False)
+    out_df.to_csv(f'{sim_path}/RMSE.csv', index=False)
 
     fig = plt.figure(figsize=(12, 8))
     fig.suptitle('Fitting for India')
@@ -3073,7 +3071,7 @@ def RMSE_all():
     ax4.legend()
 
     fig.autofmt_xdate()
-    fig.savefig(f'{sim_folder}/IndiaFitting.png', bbox_inches="tight")
+    fig.savefig(f'{sim_path}/IndiaFitting.png', bbox_inches="tight")
     plt.close(fig)
     return
 
@@ -3813,11 +3811,17 @@ def initial_fitting_and_error():
     return
 
 
-def main():
-    initial_fitting_and_error()
+def full_fitting_and_error():
+    fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
+    fit_all_split(fitting_enddate, fitting_path)
+    RMSE_all(fitting_enddate, fitting_path)
+    return
 
-    # fit_all_split(fitting_enddate)
-    # RMSE_all()
+
+def main():
+    # initial_fitting_and_error()
+
+    full_fitting_and_error()
 
     # compareVacRatesExtended()
 
