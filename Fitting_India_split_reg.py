@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.97
 
 # number of processes in multiprocessing
-num_threads = 5
+num_threads = 10
 num_worker = None
 
 # initial number of infection to start the simulation
@@ -3815,7 +3815,7 @@ def initial_fitting_and_error():
 
 
 def full_fitting_and_error():
-    fitting_path = f'india/T{num_threads}_fitting_noPop_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
+    fitting_path = f'AB/T{num_threads}_fitting_noPop_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
     fit_all_split(fitting_enddate, fitting_path)
     RMSE_all(fitting_enddate, fitting_path)
     return
