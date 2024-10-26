@@ -1011,7 +1011,7 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     h2 = point[0]
     Hiding_init2 = point[1]
     [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-     reopen_day1, metric_antibody, metric1, metric2, r1, r2] = para_init
+     reopen_day1, metric_antibody] = para_init
 
     if eta * (1 + Hiding_init1 + Hiding_init2) > 1:
         return 10
@@ -1255,7 +1255,7 @@ def fit_reopen(state, thread, confirmed0, death0, vaccine_speeds, reopen_day2_go
 
     # unpack the parameters from the initial fitting
     [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-     reopen_day1, metric_antibody, metric1, metric2, r1, r2] = para_init
+     reopen_day1, metric_antibody] = para_init
     min_loss = 10000
 
     # reopen_day1_gov is the government announced second reopening date. we try all dates starting from one week after
@@ -1481,6 +1481,7 @@ def fit_state_split(state, ConfirmFile, DeathFile, PopFile, end_date, path):
     # [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
     # reopen_day1, sim_antibody_ratio] which are related to the infection
     para_init = MT_fitting_init(state, confirmed_init, death_init, n_0, vaccine_speeds, reopen_day1_gov)
+    para_init = para_init[:-4]
 
     # reopen fitting with multiprocessing. the return parameters contain
     # [h2, Hiding_init2, reopen_day2, metric1, metric2, r1, r2] which are related to the reopening and error metrics
