@@ -991,16 +991,16 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     metricf1 = 0.50 * metric1 + 0.50 * metricd1
 
     # calculate the proportion of population carrying antibodies in the simulated results
-    # sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
-    # metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
+    sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
+    metric_antibody = 1 - (sim_antibody_ratio / ANTIBODY_RATIO - 1) ** 2
 
     # para_er = 0
     para_er = bound_range(point)
     # final value of the loss function
     # return -(0.8 * metricf0 + 0.1 * metricf1 + 0.10 * metric_antibody) + para_er
     # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
-    # return -(0.92 * metricf0 + 0.05 * metricf1 + 0.03 * metric_antibody) + para_er
-    return -(0.95 * metricf0 + 0.05 * metricf1) + para_er
+    # return -(0.95 * metricf0 + 0.05 * metricf1) + para_er
+    return -(0.92 * metricf0 + 0.05 * metricf1 + 0.03 * metric_antibody) + para_er
 
 
 def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reopen_day2_gov, para_init):
@@ -1014,8 +1014,9 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
      reopen_day1, metric_antibody] = para_init
 
-    if eta * (1 + Hiding_init1 + Hiding_init2) > 1:
-        return 10
+    # disabled the population check
+    # if eta * (1 + Hiding_init1 + Hiding_init2) > 1:
+    #     return 10
 
     # prepare the initial conditions
     S = [n_0 * eta]
@@ -3814,7 +3815,7 @@ def initial_fitting_and_error():
 
 
 def full_fitting_and_error():
-    fitting_path = f'india/T{num_threads}_fitting_noANTIBODY_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
+    fitting_path = f'india/T{num_threads}_fitting_noPop_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
     fit_all_split(fitting_enddate, fitting_path)
     RMSE_all(fitting_enddate, fitting_path)
     return
