@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.97
 
 # number of processes in multiprocessing
-num_threads = 5
+num_threads = 10
 num_worker = None
 
 # initial number of infection to start the simulation
@@ -56,7 +56,8 @@ c1_fixed = (0.9, 0.9)
 c1_range = (0.8, 1)
 h1_range = (1 / 30, 1 / 14)
 Hiding_init1_range = (0, 10)
-h2_range = (1 / 75, 1 / 7)
+# h2_range = (1 / 75, 1 / 7)
+h2_range = (1 / 90, 1 / 7)
 Hiding_init2_range = (0, 10)
 k_range = (0.1, 2)
 k2_range = (0.1, 2)
