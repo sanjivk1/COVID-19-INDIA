@@ -1454,6 +1454,7 @@ def fit_state_split(state, ConfirmFile, DeathFile, PopFile, end_date, path):
             death_full.iloc[i] = 0.01
     death_full = death_full.tolist()
     confirmed_init = confirmed.iloc[0].loc[start_date: reopen_date2]
+    confirmed_init = confirmed_init.tolist()
     death_init = death.iloc[0].loc[start_date: reopen_date2]
     for i in range(len(death)):
         if death_init.iloc[i] == 0:
