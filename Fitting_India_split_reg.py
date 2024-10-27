@@ -1445,6 +1445,7 @@ def fit_state_split(state, ConfirmFile, DeathFile, PopFile, end_date, path):
 
     # select the confirmed data within the date range
     confirmed_full = confirmed.iloc[0].loc[start_date: end_date]
+    confirmed_full = confirmed_full.tolist()
     death_full = death.iloc[0].loc[start_date: end_date]
 
     # change death from 0 to 0.01 in the initial period
