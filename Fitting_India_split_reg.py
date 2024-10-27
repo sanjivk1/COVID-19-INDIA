@@ -57,7 +57,7 @@ c1_range = (0.8, 1)
 h1_range = (1 / 30, 1 / 14)
 Hiding_init1_range = (0, 10)
 # h2_range = (1 / 75, 1 / 7)
-h2_range = (1 / 90, 1 / 7)
+h2_range = (1 / 75, 1 / 7)
 Hiding_init2_range = (0, 10)
 k_range = (0.1, 2)
 k2_range = (0.1, 2)
@@ -1001,7 +1001,7 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     # return -(0.8 * metricf0 + 0.1 * metricf1 + 0.10 * metric_antibody) + para_er
     # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
     # return -(0.92 * metricf0 + 0.05 * metricf1 + 0.03 * metric_antibody) + para_er
-    return -(0.95 * metricf0 + 0.05 * metricf1) + para_er
+    return -(0.9 * metricf0 + 0.1 * metricf1) + para_er
 
 
 def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reopen_day2_gov, para_init):
