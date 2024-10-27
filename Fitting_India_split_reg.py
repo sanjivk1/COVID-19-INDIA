@@ -25,7 +25,7 @@ np.set_printoptions(threshold=sys.maxsize)
 Geo = 0.97
 
 # number of processes in multiprocessing
-num_threads = 20
+num_threads = 30
 num_worker = None
 
 # initial number of infection to start the simulation
