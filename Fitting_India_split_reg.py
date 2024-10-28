@@ -22,10 +22,10 @@ import matplotlib.dates as mdates
 np.set_printoptions(threshold=sys.maxsize)
 
 # common ratio in the geometric weighting
-Geo = 0.97
+Geo = 0.98
 
 # number of processes in multiprocessing
-num_threads = 30
+num_threads = 20
 num_worker = None
 
 # initial number of infection to start the simulation
@@ -44,9 +44,9 @@ alpha_range = (0.1, 0.9)
 # gamma3_range = (0.04, 0.2)
 
 gammaE_range = (0.15, 0.4)
-gamma_range = (0.06, 0.4)
-gamma2_range = (0.06, 0.4)
-gamma3_range = (0.06, 0.4)
+gamma_range = (0.08, 0.4)
+gamma2_range = (0.08, 0.4)
+gamma3_range = (0.08, 0.4)
 
 a1_range = (0.01, 0.5)
 a2_range = (0.001, 0.2)
@@ -56,7 +56,7 @@ c1_fixed = (0.9, 0.9)
 c1_range = (0.8, 1)
 h1_range = (1 / 30, 1 / 14)
 Hiding_init1_range = (0, 10)
-h2_range = (1 / 90, 1 / 7)
+h2_range = (1 / 75, 1 / 7)
 Hiding_init2_range = (0, 10)
 k_range = (0.1, 2)
 k2_range = (0.1, 2)
@@ -1115,7 +1115,7 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     # para_er = 0
     para_er = bound_range2(point)
     # final value of the loss function
-    return -(0.8 * metricf0 + 0.2 * metricf1) + para_er
+    return -(0.9 * metricf0 + 0.1 * metricf1) + para_er
 
 
 def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov, n_0):
