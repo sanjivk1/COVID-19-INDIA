@@ -1,2 +1,4610 @@
 nohup: ignoring input
-nohup: failed to run command 'python': No such file or directory
+kl
+
+MT fitting init kl
+jk
+
+MT fitting init jk
+rj
+
+MT fitting init rj
+tg
+
+MT fitting init tg
+dl
+
+MT fitting init dl
+hr
+
+MT fitting init hr
+mh
+
+MT fitting init mh
+ap
+
+MT fitting init ap
+up
+
+MT fitting init up
+pb
+
+MT fitting init pb
+tn
+
+MT fitting init tn
+ml
+
+MT fitting init ml
+sk
+
+MT fitting init sk
+ld
+
+MT fitting init ld
+or
+
+MT fitting init or
+ch
+
+MT fitting init ch
+wb
+
+MT fitting init wb
+dn_dd
+
+MT fitting init dn_dd
+ut
+
+MT fitting init ut
+tr
+
+MT fitting init tr
+hp
+
+MT fitting init hp
+ar
+
+MT fitting init ar
+py
+
+MT fitting init py
+nl
+
+MT fitting init nl
+mp
+
+MT fitting init mp
+ct
+
+MT fitting init ct
+br
+
+MT fitting init br
+gj
+
+MT fitting init gj
+mz
+
+MT fitting init mz
+as
+
+MT fitting init as
+ga
+
+MT fitting init ga
+an
+
+MT fitting init an
+mn
+
+MT fitting init mn
+jh
+
+MT fitting init jh
+la
+
+MT fitting init la
+ka
+
+MT fitting init ka
+fit init # 15 hr
+fit init # 7 hr
+fit init # 18 hr
+fit init # 19 hr
+fit init # 21 hr
+fit init # 10 hr
+fit init # 25 hr
+fit init # 29 hr
+fit init # 17 hr
+fit init # 26 hr
+fit init # 3 hr
+fit init # 12 hr
+fit init # 24 hr
+fit init # 20 hr
+fit init # 14 hr
+fit init # 13 hr
+fit init # 22 hr
+fit init # 0 hr
+fit init # 2 hr
+fit init # 4 hr
+fit init # 27 hr
+fit init # 1 hr
+fit init # 23 hr
+fit init # 6 hr
+fit init # 16 hr
+fit init # 8 hr
+fit init # 5 hr
+fit init # 11 hr
+fit init # 28 hr
+fit init # 9 hr
+hr initial #1 loss=-0.9586093526190582
+hr initial #2 loss=-0.9590237857735723
+hr initial #3 loss=-0.9615027860702685
+hr initial #4
+hr initial #5
+hr initial #6
+hr initial #7
+hr initial #8 loss=-0.9625192602983673
+hr initial #9
+hr initial #10
+hr initial #11
+hr initial #12
+hr initial #13
+hr initial #14 loss=-0.9628544954171624
+hr initial #15
+hr initial #16
+hr initial #17 loss=-0.9661594516814171
+hr initial #18
+hr initial #19
+hr initial #20
+hr initial #21
+hr initial #22
+hr initial #23
+hr initial #24
+hr initial #25
+hr initial #26
+hr initial #27
+hr initial #28 loss=-0.966618168973446
+hr initial #29
+hr initial #30
+MT fitting reopen hr
+fit reopen # 1 hr
+fit reopen # 28 hr
+fit reopen # 7 hr
+fit reopen # 27 hr
+fit reopen # 19 hr
+fit reopen # 11 hr
+fit reopen # 23 hr
+fit reopen # 14 hr
+fit reopen # 15 hr
+fit reopen # 2 hr
+fit reopen # 22 hr
+fit reopen # 8 hr
+fit reopen # 20 hr
+fit reopen # 3 hr
+fit reopen # 21 hr
+fit reopen # 12 hr
+fit reopen # 9 hr
+fit reopen # 18 hr
+fit reopen # 0 hr
+fit reopen # 25 hr
+fit reopen # 26 hr
+fit reopen # 16 hr
+fit reopen # 10 hr
+fit reopen # 5 hr
+fit reopen # 4 hr
+fit reopen # 29 hr
+fit reopen # 17 hr
+fit reopen # 6 hr
+fit reopen # 13 hr
+fit reopen # 24 hr
+fit init # 22 ga
+fit init # 15 ga
+fit init # 3 ga
+fit init # 10 ga
+fit init # 0 ga
+fit init # 14 ga
+fit init # 7 ga
+fit init # 6 ga
+fit init # 12 ga
+fit init # 25 ga
+fit init # 1 ga
+fit init # 27 ga
+fit init # 18 ga
+fit init # 5 ga
+fit init # 17 ga
+fit init # 8 ga
+fit init # 13 ga
+fit init # 19 ga
+fit init # 11 ga
+fit init # 2 ga
+fit init # 9 ga
+fit init # 28 ga
+fit init # 20 ga
+fit init # 24 ga
+fit init # 16 ga
+fit init # 29 ga
+fit init # 4 ga
+fit init # 26 ga
+fit init # 21 ga
+fit init # 23 ga
+ga initial #1 loss=-0.9562967028251211
+ga initial #2
+ga initial #3 loss=-0.9570396576253672
+ga initial #4
+ga initial #5
+ga initial #6
+ga initial #7
+ga initial #8
+ga initial #9
+ga initial #10
+ga initial #11
+ga initial #12
+ga initial #13
+ga initial #14
+ga initial #15
+ga initial #16
+ga initial #17
+ga initial #18
+ga initial #19
+ga initial #20
+ga initial #21
+ga initial #22
+ga initial #23
+ga initial #24
+ga initial #25
+ga initial #26
+ga initial #27 loss=-0.9580522890822369
+ga initial #28
+ga initial #29
+ga initial #30
+MT fitting reopen ga
+fit init # 0 ap
+fit init # 26 ap
+fit init # 10 ap
+fit init # 12 ap
+fit init # 29 ap
+fit init # 6 ap
+fit init # 20 ap
+fit init # 7 ap
+fit init # 14 ap
+fit init # 23 ap
+fit init # 19 ap
+fit init # 13 ap
+fit init # 22 ap
+fit init # 16 ap
+fit init # 9 ap
+fit init # 1 ap
+fit init # 2 ap
+fit init # 17 ap
+fit init # 24 ap
+fit init # 18 ap
+fit init # 11 ap
+fit init # 27 ap
+fit init # 3 ap
+fit init # 25 ap
+fit init # 8 ap
+fit init # 4 ap
+fit init # 5 ap
+fit init # 28 ap
+fit init # 15 ap
+fit init # 21 ap
+ap initial #1 loss=-0.9765561745450104
+ap initial #2
+ap initial #3
+ap initial #4
+ap initial #5 loss=-0.9769810400344919
+ap initial #6
+ap initial #7
+ap initial #8
+ap initial #9 loss=-0.9771267836258949
+ap initial #10
+ap initial #11 loss=-0.9790866227090149
+ap initial #12
+ap initial #13
+ap initial #14
+ap initial #15
+ap initial #16
+ap initial #17
+ap initial #18
+ap initial #19
+ap initial #20 loss=-0.9806775176501096
+ap initial #21
+ap initial #22
+ap initial #23
+ap initial #24
+ap initial #25
+ap initial #26
+ap initial #27
+ap initial #28
+ap initial #29
+ap initial #30
+MT fitting reopen ap
+fit init # 2 ml
+fit init # 6 ml
+fit init # 5 ml
+fit init # 18 ml
+fit init # 27 ml
+fit init # 10 ml
+fit init # 8 ml
+fit init # 15 ml
+fit init # 28 ml
+fit init # 12 ml
+fit init # 1 ml
+fit init # 16 ml
+fit init # 26 ml
+fit init # 13 ml
+fit init # 7 ml
+fit init # 19 ml
+fit init # 9 ml
+fit init # 20 ml
+fit init # 14 ml
+fit init # 3 ml
+fit init # 4 ml
+fit init # 11 ml
+fit init # 24 ml
+fit init # 25 ml
+fit init # 23 ml
+fit init # 17 ml
+fit init # 0 ml
+fit init # 29 ml
+fit init # 22 ml
+fit init # 21 ml
+ml initial #1 loss=-0.9570081994708073
+ml initial #2 loss=-0.9580674258937589
+ml initial #3
+ml initial #4
+ml initial #5
+ml initial #6 loss=-0.9599642148331684
+ml initial #7
+ml initial #8
+ml initial #9
+ml initial #10
+ml initial #11
+ml initial #12
+ml initial #13
+ml initial #14
+ml initial #15 loss=-0.9611994305381079
+ml initial #16
+ml initial #17
+ml initial #18
+ml initial #19
+ml initial #20 loss=-0.9614695779014376
+ml initial #21
+ml initial #22
+ml initial #23
+ml initial #24
+ml initial #25
+ml initial #26
+ml initial #27
+ml initial #28
+ml initial #29
+ml initial #30
+MT fitting reopen ml
+fit init # 24 an
+fit init # 25 an
+fit init # 29 an
+fit init # 26 an
+fit init # 22 an
+fit init # 27 an
+fit init # 5 an
+fit init # 8 an
+fit init # 7 an
+fit init # 14 an
+fit init # 3 an
+fit init # 10 an
+fit init # 0 an
+fit init # 23 an
+fit init # 12 an
+fit init # 9 an
+fit init # 21 an
+fit init # 2 an
+fit init # 16 an
+fit init # 6 an
+fit init # 1 an
+fit init # 20 an
+fit init # 15 an
+fit init # 19 an
+fit init # 11 an
+fit init # 28 an
+fit init # 4 an
+fit init # 18 an
+fit init # 17 an
+fit init # 13 an
+an initial #1 loss=-0.8987220824916129
+an initial #2 loss=-0.9037576941370347
+an initial #3
+an initial #4
+an initial #5
+an initial #6
+an initial #7
+an initial #8
+an initial #9
+an initial #10
+an initial #11
+an initial #12
+an initial #13
+an initial #14
+an initial #15
+an initial #16
+an initial #17
+an initial #18
+an initial #19
+an initial #20
+an initial #21
+an initial #22
+an initial #23
+an initial #24 loss=-0.9044849594184164
+an initial #25
+an initial #26
+an initial #27
+an initial #28
+an initial #29
+an initial #30
+MT fitting reopen an
+fit init # 28 kl
+fit init # 27 kl
+fit init # 9 kl
+fit init # 20 kl
+fit init # 2 kl
+fit init # 17 kl
+fit init # 18 kl
+fit init # 15 kl
+fit init # 19 kl
+fit init # 29 kl
+fit init # 21 kl
+fit init # 4 kl
+fit init # 24 kl
+fit init # 8 kl
+fit init # 25 kl
+fit init # 6 kl
+fit init # 0 kl
+fit init # 12 kl
+fit init # 16 kl
+fit init # 11 kl
+fit init # 23 kl
+fit init # 22 kl
+fit init # 7 kl
+fit init # 1 kl
+fit init # 5 kl
+fit init # 26 kl
+fit init # 14 kl
+fit init # 3 kl
+fit init # 13 kl
+fit init # 10 kl
+kl initial #1 loss=-0.9668016799534229
+kl initial #2
+kl initial #3
+kl initial #4
+kl initial #5
+kl initial #6
+kl initial #7
+kl initial #8
+kl initial #9
+kl initial #10
+kl initial #11
+kl initial #12
+kl initial #13
+kl initial #14
+kl initial #15
+kl initial #16 loss=-0.9682473764744952
+kl initial #17
+kl initial #18 loss=-0.9702944511893483
+kl initial #19
+kl initial #20
+kl initial #21
+kl initial #22 loss=-0.970468557826946
+kl initial #23
+kl initial #24 loss=-0.9722252665768684
+kl initial #25
+kl initial #26
+kl initial #27
+kl initial #28
+kl initial #29
+kl initial #30
+MT fitting reopen kl
+fit init # 0 dl
+fit init # 18 dl
+fit init # 28 dl
+fit init # 22 dl
+fit init # 7 dl
+fit init # 1 dl
+fit init # 23 dl
+fit init # 26 dl
+fit init # 15 dl
+fit init # 21 dl
+fit init # 11 dl
+fit init # 27 dl
+fit init # 3 dl
+fit init # 9 dl
+fit init # 2 dl
+fit init # 24 dl
+fit init # 5 dl
+fit init # 8 dl
+fit init # 10 dl
+fit init # 19 dl
+fit init # 14 dl
+fit init # 25 dl
+fit init # 4 dl
+fit init # 6 dl
+fit init # 12 dl
+fit init # 13 dl
+fit init # 17 dl
+fit init # 29 dl
+fit init # 16 dl
+fit init # 20 dl
+dl initial #1 loss=-0.9640831611849586
+dl initial #2 loss=-0.9669946412489534
+dl initial #3
+dl initial #4
+dl initial #5
+dl initial #6
+dl initial #7
+dl initial #8
+dl initial #9
+dl initial #10 loss=-0.9683751833741714
+dl initial #11
+dl initial #12
+dl initial #13
+dl initial #14
+dl initial #15
+dl initial #16
+dl initial #17
+dl initial #18
+dl initial #19
+dl initial #20
+dl initial #21
+dl initial #22
+dl initial #23
+dl initial #24
+dl initial #25
+dl initial #26
+dl initial #27
+dl initial #28
+dl initial #29 loss=-0.971934664736012
+dl initial #30
+MT fitting reopen dl
+fit init # 17 sk
+fit init # 2 sk
+fit init # 6 sk
+fit init # 9 sk
+fit init # 12 sk
+fit init # 21 sk
+fit init # 19 sk
+fit init # 29 sk
+fit init # 20 sk
+fit init # 16 sk
+fit init # 14 sk
+fit init # 5 sk
+fit init # 8 sk
+fit init # 23 sk
+fit init # 4 sk
+fit init # 25 sk
+fit init # 3 sk
+fit init # 10 sk
+fit init # 26 sk
+fit init # 24 sk
+fit init # 0 sk
+fit init # 13 sk
+fit init # 27 sk
+fit init # 18 sk
+fit init # 22 sk
+fit init # 28 sk
+fit init # 7 sk
+fit init # 1 sk
+fit init # 15 sk
+fit init # 11 sk
+sk initial #1 loss=-0.8994469897087449
+sk initial #2 loss=-0.9064326529000823
+sk initial #3
+sk initial #4 loss=-0.9087938997614352
+sk initial #5 loss=-0.9095075297302384
+sk initial #6
+sk initial #7
+sk initial #8
+sk initial #9
+sk initial #10
+sk initial #11 loss=-0.9103864449141538
+sk initial #12
+sk initial #13
+sk initial #14
+sk initial #15
+sk initial #16
+sk initial #17
+sk initial #18
+sk initial #19
+sk initial #20
+sk initial #21
+sk initial #22
+sk initial #23
+sk initial #24
+sk initial #25
+sk initial #26
+sk initial #27
+sk initial #28
+sk initial #29
+sk initial #30
+MT fitting reopen sk
+fit init # 0 mz
+fit init # 28 mz
+fit init # 1 mz
+fit init # 5 mz
+fit init # 27 mz
+fit init # 4 mz
+fit init # 12 mz
+fit init # 15 mz
+fit init # 11 mz
+fit init # 14 mz
+fit init # 29 mz
+fit init # 10 mz
+fit init # 25 mz
+fit init # 21 mz
+fit init # 18 mz
+fit init # 9 mz
+fit init # 16 mz
+fit init # 8 mz
+fit init # 19 mz
+fit init # 22 mz
+fit init # 20 mz
+fit init # 7 mz
+fit init # 6 mz
+fit init # 3 mz
+fit init # 2 mz
+fit init # 24 mz
+fit init # 13 mz
+fit init # 26 mz
+fit init # 17 mz
+fit init # 23 mz
+mz initial #1 loss=-0.9004593569913101
+mz initial #2 loss=-0.9045680419035268
+mz initial #3
+mz initial #4 loss=-0.907640236900706
+mz initial #5
+mz initial #6
+mz initial #7
+mz initial #8
+mz initial #9
+mz initial #10
+mz initial #11
+mz initial #12
+mz initial #13
+mz initial #14
+mz initial #15
+mz initial #16
+mz initial #17
+mz initial #18
+mz initial #19
+mz initial #20
+mz initial #21
+mz initial #22
+mz initial #23
+mz initial #24
+mz initial #25
+mz initial #26
+mz initial #27
+mz initial #28
+mz initial #29
+mz initial #30
+MT fitting reopen mz
+fit init # 6 or
+fit init # 8 or
+fit init # 5 or
+fit init # 29 or
+fit init # 0 or
+fit init # 27 or
+fit init # 9 or
+fit init # 19 or
+fit init # 1 or
+fit init # 23 or
+fit init # 21 or
+fit init # 13 or
+fit init # 20 or
+fit init # 28 or
+fit init # 12 or
+fit init # 24 or
+fit init # 4 or
+fit init # 7 or
+fit init # 10 or
+fit init # 15 or
+fit init # 26 or
+fit init # 22 or
+fit init # 17 or
+fit init # 25 or
+fit init # 2 or
+fit init # 18 or
+fit init # 11 or
+fit init # 3 or
+fit init # 14 or
+fit init # 16 or
+or initial #1 loss=-0.9710042119049228
+or initial #2 loss=-0.9720123213311007
+or initial #3
+or initial #4
+or initial #5
+or initial #6 loss=-0.9724995647705685
+or initial #7
+or initial #8
+or initial #9
+or initial #10
+or initial #11
+or initial #12
+or initial #13
+or initial #14
+or initial #15 loss=-0.9726629428816191
+or initial #16
+or initial #17
+or initial #18 loss=-0.9729916881400682
+or initial #19
+or initial #20
+or initial #21
+or initial #22 loss=-0.9767368226292652
+or initial #23
+or initial #24
+or initial #25
+or initial #26
+or initial #27
+or initial #28 loss=-0.9779806701323897
+or initial #29
+or initial #30
+MT fitting reopen or
+fit reopen # 5 ga
+fit reopen # 13 ga
+fit reopen # 22 ga
+fit reopen # 25 ga
+fit reopen # 15 ga
+fit reopen # 27 ga
+fit reopen # 29 ga
+fit reopen # 16 ga
+fit reopen # 10 ga
+fit reopen # 8 ga
+fit reopen # 19 ga
+fit reopen # 14 ga
+fit reopen # 9 ga
+fit reopen # 28 ga
+fit reopen # 21 ga
+fit reopen # 4 ga
+fit reopen # 12 ga
+fit reopen # 3 ga
+fit reopen # 7 ga
+fit reopen # 24 ga
+fit reopen # 17 ga
+fit reopen # 2 ga
+fit reopen # 6 ga
+fit reopen # 23 ga
+fit reopen # 0 ga
+fit reopen # 11 ga
+fit reopen # 1 ga
+fit reopen # 20 ga
+fit reopen # 18 ga
+fit reopen # 26 ga
+fit init # 0 hp
+fit init # 29 hp
+fit init # 5 hp
+fit init # 27 hp
+fit init # 12 hp
+fit init # 1 hp
+fit init # 13 hp
+fit init # 2 hp
+fit init # 25 hp
+fit init # 11 hp
+fit init # 20 hp
+fit init # 18 hp
+fit init # 14 hp
+fit init # 21 hp
+fit init # 24 hp
+fit init # 16 hp
+fit init # 23 hp
+fit init # 7 hp
+fit init # 26 hp
+fit init # 3 hp
+fit init # 17 hp
+fit init # 22 hp
+fit init # 28 hp
+fit init # 4 hp
+fit init # 6 hp
+fit init # 10 hp
+fit init # 8 hp
+fit init # 15 hp
+fit init # 19 hp
+fit init # 9 hp
+hp initial #1 loss=-0.9504120787799286
+hp initial #2 loss=-0.9536693663434419
+hp initial #3
+hp initial #4
+hp initial #5 loss=-0.9551832904358769
+hp initial #6
+hp initial #7 loss=-0.9557546513603302
+hp initial #8
+hp initial #9
+hp initial #10
+hp initial #11
+hp initial #12
+hp initial #13
+hp initial #14
+hp initial #15
+hp initial #16
+hp initial #17
+hp initial #18
+hp initial #19
+hp initial #20
+hp initial #21
+hp initial #22
+hp initial #23
+hp initial #24
+hp initial #25 loss=-0.9560444576078355
+hp initial #26
+hp initial #27
+hp initial #28
+hp initial #29
+hp initial #30
+MT fitting reopen hp
+fit init # 12 py
+fit init # 27 py
+fit init # 26 py
+fit init # 2 py
+fit init # 14 py
+fit init # 16 py
+fit init # 7 py
+fit init # 11 py
+fit init # 17 py
+fit init # 22 py
+fit init # 24 py
+fit init # 19 py
+fit init # 29 py
+fit init # 3 py
+fit init # 15 py
+fit init # 9 py
+fit init # 5 py
+fit init # 10 py
+fit init # 21 py
+fit init # 25 py
+fit init # 28 py
+fit init # 1 py
+fit init # 4 py
+fit init # 13 py
+fit init # 8 py
+fit init # 0 py
+fit init # 6 py
+fit init # 18 py
+fit init # 20 py
+fit init # 23 py
+py initial #1 loss=-0.9736098780494616
+py initial #2
+py initial #3
+py initial #4
+py initial #5
+py initial #6
+py initial #7
+py initial #8 loss=-0.973712240846989
+py initial #9
+py initial #10
+py initial #11
+py initial #12
+py initial #13
+py initial #14
+py initial #15 loss=-0.9752783842899335
+py initial #16
+py initial #17
+py initial #18
+py initial #19
+py initial #20
+py initial #21
+py initial #22
+py initial #23
+py initial #24
+py initial #25
+py initial #26
+py initial #27
+py initial #28
+py initial #29
+py initial #30
+MT fitting reopen py
+fit init # 2 jk
+fit init # 4 jk
+fit init # 3 jk
+fit init # 11 jk
+fit init # 5 jk
+fit init # 10 jk
+fit init # 26 jk
+fit init # 8 jk
+fit init # 24 jk
+fit init # 28 jk
+fit init # 9 jk
+fit init # 25 jk
+fit init # 17 jk
+fit init # 15 jk
+fit init # 23 jk
+fit init # 13 jk
+fit init # 20 jk
+fit init # 22 jk
+fit init # 12 jk
+fit init # 27 jk
+fit init # 6 jk
+fit init # 1 jk
+fit init # 16 jk
+fit init # 0 jk
+fit init # 7 jk
+fit init # 14 jk
+fit init # 19 jk
+fit init # 18 jk
+fit init # 21 jk
+fit init # 29 jk
+jk initial #1 loss=-0.977107970418366
+jk initial #2
+jk initial #3
+jk initial #4
+jk initial #5 loss=-0.9776559423608806
+jk initial #6
+jk initial #7
+jk initial #8
+jk initial #9
+jk initial #10 loss=-0.9805974411761134
+jk initial #11
+jk initial #12
+jk initial #13
+jk initial #14
+jk initial #15
+jk initial #16
+jk initial #17
+jk initial #18
+jk initial #19
+jk initial #20
+jk initial #21
+jk initial #22
+jk initial #23
+jk initial #24
+jk initial #25
+jk initial #26
+jk initial #27
+jk initial #28
+jk initial #29
+jk initial #30
+MT fitting reopen jk
+fit reopen # 15 an
+fit reopen # 12 an
+fit reopen # 4 an
+fit reopen # 17 an
+fit reopen # 2 an
+fit reopen # 16 an
+fit reopen # 8 an
+fit reopen # 22 an
+fit reopen # 13 an
+fit reopen # 1 an
+fit reopen # 7 an
+fit reopen # 19 an
+fit reopen # 14 an
+fit reopen # 9 an
+fit reopen # 3 an
+fit reopen # 25 an
+fit reopen # 0 an
+fit reopen # 29 an
+fit reopen # 5 an
+fit reopen # 27 an
+fit reopen # 10 an
+fit reopen # 6 an
+fit reopen # 26 an
+fit reopen # 24 an
+fit reopen # 21 an
+fit reopen # 23 an
+fit reopen # 18 an
+fit reopen # 20 an
+fit reopen # 11 an
+fit reopen # 28 an
+fit init # 0 ka
+fit init # 2 ka
+fit init # 22 ka
+fit init # 1 ka
+fit init # 27 ka
+fit init # 15 ka
+fit init # 21 ka
+fit init # 14 ka
+fit init # 5 ka
+fit init # 11 ka
+fit init # 26 ka
+fit init # 13 ka
+fit init # 4 ka
+fit init # 8 ka
+fit init # 6 ka
+fit init # 16 ka
+fit init # 23 ka
+fit init # 29 ka
+fit init # 20 ka
+fit init # 25 ka
+fit init # 24 ka
+fit init # 18 ka
+fit init # 7 ka
+fit init # 3 ka
+fit init # 10 ka
+fit init # 12 ka
+fit init # 17 ka
+fit init # 19 ka
+fit init # 28 ka
+fit init # 9 ka
+ka initial #1 loss=-0.9781495092956544
+ka initial #2 loss=-0.9794192459636442
+ka initial #3 loss=-0.9868973389832162
+ka initial #4
+ka initial #5
+ka initial #6
+ka initial #7
+ka initial #8
+ka initial #9
+ka initial #10
+ka initial #11
+ka initial #12
+ka initial #13
+ka initial #14
+ka initial #15
+ka initial #16
+ka initial #17
+ka initial #18
+ka initial #19
+ka initial #20
+ka initial #21
+ka initial #22
+ka initial #23
+ka initial #24
+ka initial #25
+ka initial #26
+ka initial #27
+ka initial #28
+ka initial #29
+ka initial #30
+MT fitting reopen ka
+fit init # 12 wb
+fit init # 20 wb
+fit init # 2 wb
+fit init # 26 wb
+fit init # 10 wb
+fit init # 28 wb
+fit init # 21 wb
+fit init # 1 wb
+fit init # 13 wb
+fit init # 23 wb
+fit init # 16 wb
+fit init # 14 wb
+fit init # 15 wb
+fit init # 4 wb
+fit init # 7 wb
+fit init # 27 wb
+fit init # 24 wb
+fit init # 17 wb
+fit init # 5 wb
+fit init # 9 wb
+fit init # 0 wb
+fit init # 19 wb
+fit init # 11 wb
+fit init # 8 wb
+fit init # 18 wb
+fit init # 6 wb
+fit init # 22 wb
+fit init # 25 wb
+fit init # 3 wb
+fit init # 29 wb
+wb initial #1 loss=-0.9762056220869942
+wb initial #2 loss=-0.9809166999841341
+wb initial #3
+wb initial #4
+wb initial #5
+wb initial #6
+wb initial #7
+wb initial #8 loss=-0.9811613909379141
+wb initial #9
+wb initial #10
+wb initial #11
+wb initial #12
+wb initial #13
+wb initial #14
+wb initial #15
+wb initial #16
+wb initial #17
+wb initial #18 loss=-0.9812564613360777
+wb initial #19
+wb initial #20
+wb initial #21
+wb initial #22
+wb initial #23
+wb initial #24
+wb initial #25
+wb initial #26
+wb initial #27
+wb initial #28
+wb initial #29
+wb initial #30
+MT fitting reopen wb
+fit init # 24 tr
+fit init # 12 tr
+fit init # 11 tr
+fit init # 19 tr
+fit init # 0 tr
+fit init # 14 tr
+fit init # 29 tr
+fit init # 16 tr
+fit init # 2 tr
+fit init # 9 tr
+fit init # 1 tr
+fit init # 3 tr
+fit init # 8 tr
+fit init # 5 tr
+fit init # 27 tr
+fit init # 26 tr
+fit init # 22 tr
+fit init # 18 tr
+fit init # 15 tr
+fit init # 4 tr
+fit init # 17 tr
+fit init # 10 tr
+fit init # 20 tr
+fit init # 13 tr
+fit init # 23 tr
+fit init # 6 tr
+fit init # 25 tr
+fit init # 28 tr
+fit init # 21 tr
+fit init # 7 tr
+tr initial #1 loss=-0.9419732416846217
+tr initial #2 loss=-0.9451136826751864
+tr initial #3 loss=-0.9459643084326776
+tr initial #4
+tr initial #5
+tr initial #6
+tr initial #7 loss=-0.9481103483428293
+tr initial #8
+tr initial #9
+tr initial #10
+tr initial #11
+tr initial #12
+tr initial #13
+tr initial #14
+tr initial #15
+tr initial #16
+tr initial #17
+tr initial #18
+tr initial #19
+tr initial #20
+tr initial #21
+tr initial #22
+tr initial #23
+tr initial #24
+tr initial #25
+tr initial #26
+tr initial #27
+tr initial #28
+tr initial #29
+tr initial #30
+MT fitting reopen tr
+fit init # 25 pb
+fit init # 0 pb
+fit init # 1 pb
+fit init # 28 pb
+fit init # 24 pb
+fit init # 18 pb
+fit init # 8 pb
+fit init # 5 pb
+fit init # 22 pb
+fit init # 11 pb
+fit init # 6 pb
+fit init # 10 pb
+fit init # 14 pb
+fit init # 15 pb
+fit init # 27 pb
+fit init # 13 pb
+fit init # 12 pb
+fit init # 16 pb
+fit init # 4 pb
+fit init # 26 pb
+fit init # 17 pb
+fit init # 9 pb
+fit init # 29 pb
+fit init # 23 pb
+fit init # 7 pb
+fit init # 21 pb
+fit init # 19 pb
+fit init # 20 pb
+fit init # 2 pb
+fit init # 3 pb
+pb initial #1 loss=-0.9609873189473209
+pb initial #2
+pb initial #3
+pb initial #4
+pb initial #5 loss=-0.9616569168806148
+pb initial #6 loss=-0.961974596755305
+pb initial #7
+pb initial #8
+pb initial #9
+pb initial #10
+pb initial #11
+pb initial #12
+pb initial #13
+pb initial #14 loss=-0.963312154245294
+pb initial #15
+pb initial #16
+pb initial #17
+pb initial #18
+pb initial #19
+pb initial #20
+pb initial #21
+pb initial #22
+pb initial #23
+pb initial #24
+pb initial #25
+pb initial #26
+pb initial #27
+pb initial #28
+pb initial #29
+pb initial #30
+MT fitting reopen pb
+fit init # 0 as
+fit init # 1 as
+fit init # 5 as
+fit init # 14 as
+fit init # 27 as
+fit init # 15 as
+fit init # 20 as
+fit init # 11 as
+fit init # 2 as
+fit init # 18 as
+fit init # 3 as
+fit init # 13 as
+fit init # 17 as
+fit init # 21 as
+fit init # 6 as
+fit init # 9 as
+fit init # 26 as
+fit init # 29 as
+fit init # 7 as
+fit init # 24 as
+fit init # 23 as
+fit init # 25 as
+fit init # 4 as
+fit init # 8 as
+fit init # 10 as
+fit init # 16 as
+fit init # 22 as
+fit init # 19 as
+fit init # 28 as
+fit init # 12 as
+as initial #1 loss=-0.9691605755858824
+as initial #2
+as initial #3
+as initial #4
+as initial #5
+as initial #6 loss=-0.9694285307437125
+as initial #7
+as initial #8
+as initial #9
+as initial #10
+as initial #11
+as initial #12
+as initial #13 loss=-0.9702691326061399
+as initial #14
+as initial #15
+as initial #16
+as initial #17
+as initial #18
+as initial #19
+as initial #20
+as initial #21
+as initial #22
+as initial #23
+as initial #24
+as initial #25
+as initial #26
+as initial #27
+as initial #28 loss=-0.9711106287277441
+as initial #29
+as initial #30
+MT fitting reopen as
+fit init # 14 gj
+fit init # 13 gj
+fit init # 12 gj
+fit init # 23 gj
+fit init # 19 gj
+fit init # 7 gj
+fit init # 9 gj
+fit init # 29 gj
+fit init # 20 gj
+fit init # 0 gj
+fit init # 18 gj
+fit init # 28 gj
+fit init # 26 gj
+fit init # 22 gj
+fit init # 15 gj
+fit init # 21 gj
+fit init # 17 gj
+fit init # 6 gj
+fit init # 24 gj
+fit init # 1 gj
+fit init # 10 gj
+fit init # 8 gj
+fit init # 5 gj
+fit init # 4 gj
+fit init # 3 gj
+fit init # 11 gj
+fit init # 25 gj
+fit init # 16 gj
+fit init # 27 gj
+fit init # 2 gj
+gj initial #1 loss=-0.9684966735934128
+gj initial #2 loss=-0.9732870320582853
+gj initial #3
+gj initial #4
+gj initial #5
+gj initial #6
+gj initial #7
+gj initial #8
+gj initial #9
+gj initial #10
+gj initial #11 loss=-0.9737768080376299
+gj initial #12
+gj initial #13 loss=-0.975063739036939
+gj initial #14
+gj initial #15
+gj initial #16
+gj initial #17
+gj initial #18
+gj initial #19
+gj initial #20
+gj initial #21
+gj initial #22
+gj initial #23
+gj initial #24
+gj initial #25
+gj initial #26
+gj initial #27
+gj initial #28
+gj initial #29
+gj initial #30
+MT fitting reopen gj
+fit init # 0 tn
+fit init # 1 tn
+fit init # 28 tn
+fit init # 9 tn
+fit init # 27 tn
+fit init # 14 tn
+fit init # 8 tn
+fit init # 5 tn
+fit init # 21 tn
+fit init # 20 tn
+fit init # 12 tn
+fit init # 3 tn
+fit init # 7 tn
+fit init # 4 tn
+fit init # 25 tn
+fit init # 29 tn
+fit init # 24 tn
+fit init # 16 tn
+fit init # 22 tn
+fit init # 15 tn
+fit init # 6 tn
+fit init # 11 tn
+fit init # 17 tn
+fit init # 18 tn
+fit init # 26 tn
+fit init # 19 tn
+fit init # 10 tn
+fit init # 23 tn
+fit init # 13 tn
+fit init # 2 tn
+tn initial #1 loss=-0.9783174014496275
+tn initial #2 loss=-0.9812671360158333
+tn initial #3
+tn initial #4
+tn initial #5
+tn initial #6
+tn initial #7 loss=-0.9818757757077249
+tn initial #8
+tn initial #9
+tn initial #10 loss=-0.9827738793947154
+tn initial #11 loss=-0.9837559377253342
+tn initial #12
+tn initial #13
+tn initial #14 loss=-0.984229321362389
+tn initial #15
+tn initial #16
+tn initial #17
+tn initial #18
+tn initial #19
+tn initial #20
+tn initial #21
+tn initial #22
+tn initial #23
+tn initial #24
+tn initial #25
+tn initial #26
+tn initial #27
+tn initial #28
+tn initial #29
+tn initial #30
+MT fitting reopen tn
+fit reopen # 8 dl
+fit reopen # 23 dl
+fit reopen # 22 dl
+fit reopen # 4 dl
+fit reopen # 19 dl
+fit reopen # 0 dl
+fit reopen # 10 dl
+fit reopen # 11 dl
+fit reopen # 7 dl
+fit reopen # 25 dl
+fit reopen # 15 dl
+fit reopen # 2 dl
+fit reopen # 21 dl
+fit reopen # 12 dl
+fit reopen # 29 dl
+fit reopen # 18 dl
+fit reopen # 1 dl
+fit reopen # 26 dl
+fit reopen # 5 dl
+fit reopen # 6 dl
+fit reopen # 24 dl
+fit reopen # 27 dl
+fit reopen # 9 dl
+fit reopen # 17 dl
+fit reopen # 14 dl
+fit reopen # 20 dl
+fit reopen # 28 dl
+fit reopen # 13 dl
+fit reopen # 3 dl
+fit reopen # 16 dl
+fit init # 19 ch
+fit init # 0 ch
+fit init # 20 ch
+fit init # 21 ch
+fit init # 27 ch
+fit init # 16 ch
+fit init # 24 ch
+fit init # 8 ch
+fit init # 4 ch
+fit init # 1 ch
+fit init # 3 ch
+fit init # 2 ch
+fit init # 12 ch
+fit init # 28 ch
+fit init # 9 ch
+fit init # 14 ch
+fit init # 26 ch
+fit init # 7 ch
+fit init # 17 ch
+fit init # 18 ch
+fit init # 23 ch
+fit init # 15 ch
+fit init # 6 ch
+fit init # 11 ch
+fit init # 5 ch
+fit init # 29 ch
+fit init # 22 ch
+fit init # 13 ch
+fit init # 10 ch
+fit init # 25 ch
+ch initial #1 loss=-0.9533047994389373
+ch initial #2
+ch initial #3
+ch initial #4
+ch initial #5
+ch initial #6
+ch initial #7
+ch initial #8
+ch initial #9
+ch initial #10
+ch initial #11
+ch initial #12
+ch initial #13
+ch initial #14
+ch initial #15
+ch initial #16
+ch initial #17
+ch initial #18
+ch initial #19
+ch initial #20
+ch initial #21
+ch initial #22
+ch initial #23
+ch initial #24
+ch initial #25
+ch initial #26
+ch initial #27
+ch initial #28
+ch initial #29
+ch initial #30
+MT fitting reopen ch
+fit init # 4 ld
+fit init # 7 ld
+fit init # 2 ld
+fit init # 5 ld
+fit init # 0 ld
+fit init # 6 ld
+fit init # 3 ld
+fit init # 1 ld
+fit init # 13 ld
+fit init # 24 ld
+fit init # 26 ld
+fit init # 18 ld
+fit init # 19 ld
+fit init # 11 ld
+fit init # 14 ld
+fit init # 20 ld
+fit init # 8 ld
+fit init # 9 ld
+fit init # 29 ld
+fit init # 23 ld
+fit init # 21 ld
+fit init # 22 ld
+fit init # 27 ld
+fit init # 28 ld
+fit init # 25 ld
+fit init # 16 ld
+fit init # 12 ld
+fit init # 10 ld
+fit init # 17 ld
+fit init # 15 ld
+ld initial #1 loss=-0.8654157938451711
+ld initial #2 loss=-0.8654327201577677
+ld initial #3
+ld initial #4
+ld initial #5
+ld initial #6
+ld initial #7
+ld initial #8
+ld initial #9
+ld initial #10
+ld initial #11
+ld initial #12 loss=-0.8658068259751094
+ld initial #13
+ld initial #14
+ld initial #15
+ld initial #16
+ld initial #17
+ld initial #18 loss=-0.8663144971462311
+ld initial #19
+ld initial #20
+ld initial #21
+ld initial #22
+ld initial #23
+ld initial #24 loss=-0.8670059968883836
+ld initial #25
+ld initial #26 loss=-0.8682636424175091
+ld initial #27
+ld initial #28
+ld initial #29
+ld initial #30
+MT fitting reopen ld
+fit init # 8 mn
+fit init # 9 mn
+fit init # 0 mn
+fit init # 5 mn
+fit init # 10 mn
+fit init # 1 mn
+fit init # 6 mn
+fit init # 4 mn
+fit init # 12 mn
+fit init # 7 mn
+fit init # 3 mn
+fit init # 11 mn
+fit init # 2 mn
+fit init # 18 mn
+fit init # 27 mn
+fit init # 28 mn
+fit init # 14 mn
+fit init # 13 mn
+fit init # 25 mn
+fit init # 17 mn
+fit init # 21 mn
+fit init # 24 mn
+fit init # 26 mn
+fit init # 16 mn
+fit init # 29 mn
+fit init # 19 mn
+fit init # 20 mn
+fit init # 15 mn
+fit init # 22 mn
+fit init # 23 mn
+mn initial #1 loss=-0.963300719239221
+mn initial #2
+mn initial #3
+mn initial #4
+mn initial #5
+mn initial #6
+mn initial #7
+mn initial #8
+mn initial #9
+mn initial #10 loss=-0.9635654106896656
+mn initial #11
+mn initial #12
+mn initial #13
+mn initial #14 loss=-0.9638797297031071
+mn initial #15
+mn initial #16
+mn initial #17
+mn initial #18
+mn initial #19
+mn initial #20 loss=-0.9646009267069614
+mn initial #21
+mn initial #22
+mn initial #23
+mn initial #24
+mn initial #25
+mn initial #26
+mn initial #27
+mn initial #28
+mn initial #29
+mn initial #30
+MT fitting reopen mn
+fit init # 1 ut
+fit init # 0 ut
+fit init # 8 ut
+fit init # 10 ut
+fit init # 24 ut
+fit init # 13 ut
+fit init # 7 ut
+fit init # 18 ut
+fit init # 22 ut
+fit init # 28 ut
+fit init # 26 ut
+fit init # 14 ut
+fit init # 5 ut
+fit init # 17 ut
+fit init # 6 ut
+fit init # 29 ut
+fit init # 11 ut
+fit init # 3 ut
+fit init # 2 ut
+fit init # 12 ut
+fit init # 16 ut
+fit init # 25 ut
+fit init # 21 ut
+fit init # 15 ut
+fit init # 4 ut
+fit init # 20 ut
+fit init # 23 ut
+fit init # 9 ut
+fit init # 27 ut
+fit init # 19 ut
+ut initial #1 loss=-0.9504662790720595
+ut initial #2 loss=-0.9579299394249107
+ut initial #3 loss=-0.9591596913410133
+ut initial #4
+ut initial #5
+ut initial #6
+ut initial #7
+ut initial #8
+ut initial #9 loss=-0.9596330880976653
+ut initial #10
+ut initial #11
+ut initial #12
+ut initial #13
+ut initial #14
+ut initial #15
+ut initial #16
+ut initial #17
+ut initial #18
+ut initial #19
+ut initial #20
+ut initial #21
+ut initial #22
+ut initial #23
+ut initial #24
+ut initial #25
+ut initial #26 loss=-0.9604690604342593
+ut initial #27
+ut initial #28
+ut initial #29
+ut initial #30
+MT fitting reopen ut
+fit init # 13 tg
+fit init # 11 tg
+fit init # 29 tg
+fit init # 9 tg
+fit init # 22 tg
+fit init # 12 tg
+fit init # 24 tg
+fit init # 25 tg
+fit init # 3 tg
+fit init # 26 tg
+fit init # 8 tg
+fit init # 18 tg
+fit init # 20 tg
+fit init # 14 tg
+fit init # 5 tg
+fit init # 2 tg
+fit init # 16 tg
+fit init # 1 tg
+fit init # 0 tg
+fit init # 19 tg
+fit init # 10 tg
+fit init # 23 tg
+fit init # 4 tg
+fit init # 27 tg
+fit init # 21 tg
+fit init # 7 tg
+fit init # 17 tg
+fit init # 28 tg
+fit init # 15 tg
+fit init # 6 tg
+tg initial #1 loss=-0.9655377045374987
+tg initial #2
+tg initial #3 loss=-0.9679808434329834
+tg initial #4
+tg initial #5 loss=-0.9717744192808717
+tg initial #6
+tg initial #7 loss=-0.9723191855736159
+tg initial #8
+tg initial #9
+tg initial #10
+tg initial #11
+tg initial #12
+tg initial #13
+tg initial #14
+tg initial #15
+tg initial #16
+tg initial #17
+tg initial #18
+tg initial #19
+tg initial #20
+tg initial #21
+tg initial #22
+tg initial #23
+tg initial #24
+tg initial #25
+tg initial #26
+tg initial #27
+tg initial #28
+tg initial #29
+tg initial #30
+MT fitting reopen tg
+fit init # 0 nl
+fit init # 27 nl
+fit init # 8 nl
+fit init # 29 nl
+fit init # 5 nl
+fit init # 21 nl
+fit init # 7 nl
+fit init # 17 nl
+fit init # 14 nl
+fit init # 19 nl
+fit init # 13 nl
+fit init # 2 nl
+fit init # 24 nl
+fit init # 3 nl
+fit init # 26 nl
+fit init # 18 nl
+fit init # 10 nl
+fit init # 12 nl
+fit init # 11 nl
+fit init # 15 nl
+fit init # 4 nl
+fit init # 28 nl
+fit init # 20 nl
+fit init # 1 nl
+fit init # 23 nl
+fit init # 6 nl
+fit init # 9 nl
+fit init # 16 nl
+fit init # 25 nl
+fit init # 22 nl
+nl initial #1 loss=-0.9396738796017383
+nl initial #2
+nl initial #3
+nl initial #4
+nl initial #5
+nl initial #6
+nl initial #7
+nl initial #8
+nl initial #9
+nl initial #10
+nl initial #11
+nl initial #12
+nl initial #13
+nl initial #14
+nl initial #15
+nl initial #16
+nl initial #17 loss=-0.9396870770172514
+nl initial #18
+nl initial #19
+nl initial #20
+nl initial #21
+nl initial #22
+nl initial #23
+nl initial #24
+nl initial #25
+nl initial #26
+nl initial #27
+nl initial #28
+nl initial #29
+nl initial #30
+MT fitting reopen nl
+fit init # 27 br
+fit init # 5 br
+fit init # 15 br
+fit init # 24 br
+fit init # 12 br
+fit init # 1 br
+fit init # 3 br
+fit init # 16 br
+fit init # 19 br
+fit init # 6 br
+fit init # 2 br
+fit init # 13 br
+fit init # 25 br
+fit init # 11 br
+fit init # 22 br
+fit init # 29 br
+fit init # 4 br
+fit init # 20 br
+fit init # 17 br
+fit init # 9 br
+fit init # 23 br
+fit init # 10 br
+fit init # 0 br
+fit init # 18 br
+fit init # 14 br
+fit init # 7 br
+fit init # 26 br
+fit init # 28 br
+fit init # 21 br
+fit init # 8 br
+br initial #1 loss=-0.9170495697318692
+br initial #2
+br initial #3
+br initial #4
+br initial #5 loss=-0.9188527856935755
+br initial #6
+br initial #7
+br initial #8
+br initial #9
+br initial #10
+br initial #11
+br initial #12
+br initial #13
+br initial #14
+br initial #15
+br initial #16
+br initial #17
+br initial #18
+br initial #19
+br initial #20
+br initial #21
+br initial #22
+br initial #23
+br initial #24
+br initial #25 loss=-0.920379562516937
+br initial #26
+br initial #27
+br initial #28
+br initial #29
+br initial #30
+MT fitting reopen br
+fit init # 3 ar
+fit init # 16 ar
+fit init # 15 ar
+fit init # 9 ar
+fit init # 0 ar
+fit init # 29 ar
+fit init # 4 ar
+fit init # 5 ar
+fit init # 6 ar
+fit init # 12 ar
+fit init # 26 ar
+fit init # 1 ar
+fit init # 8 ar
+fit init # 24 ar
+fit init # 18 ar
+fit init # 17 ar
+fit init # 22 ar
+fit init # 21 ar
+fit init # 23 ar
+fit init # 13 ar
+fit init # 25 ar
+fit init # 20 ar
+fit init # 28 ar
+fit init # 11 ar
+fit init # 2 ar
+fit init # 10 ar
+fit init # 27 ar
+fit init # 7 ar
+fit init # 19 ar
+fit init # 14 ar
+ar initial #1 loss=-0.9385311270582836
+ar initial #2
+ar initial #3
+ar initial #4
+ar initial #5
+ar initial #6
+ar initial #7
+ar initial #8
+ar initial #9
+ar initial #10 loss=-0.9410235764192141
+ar initial #11
+ar initial #12
+ar initial #13
+ar initial #14
+ar initial #15
+ar initial #16
+ar initial #17
+ar initial #18
+ar initial #19
+ar initial #20
+ar initial #21
+ar initial #22
+ar initial #23
+ar initial #24
+ar initial #25
+ar initial #26
+ar initial #27
+ar initial #28
+ar initial #29
+ar initial #30
+MT fitting reopen ar
+fit init # 3 la
+fit init # 4 la
+fit init # 14 la
+fit init # 16 la
+fit init # 6 la
+fit init # 20 la
+fit init # 26 la
+fit init # 10 la
+fit init # 29 la
+fit init # 7 la
+fit init # 0 la
+fit init # 5 la
+fit init # 15 la
+fit init # 24 la
+fit init # 1 la
+fit init # 21 la
+fit init # 25 la
+fit init # 8 la
+fit init # 11 la
+fit init # 19 la
+fit init # 2 la
+fit init # 22 la
+fit init # 17 la
+fit init # 12 la
+fit init # 13 la
+fit init # 23 la
+fit init # 27 la
+fit init # 18 la
+fit init # 28 la
+fit init # 9 la
+la initial #1 loss=-0.8694517188857944
+la initial #2 loss=-0.8736211587923813
+la initial #3
+la initial #4
+la initial #5
+la initial #6
+la initial #7
+la initial #8
+la initial #9
+la initial #10
+la initial #11
+la initial #12
+la initial #13
+la initial #14
+la initial #15
+la initial #16
+la initial #17
+la initial #18
+la initial #19
+la initial #20
+la initial #21
+la initial #22
+la initial #23
+la initial #24
+la initial #25
+la initial #26
+la initial #27
+la initial #28
+la initial #29
+la initial #30
+MT fitting reopen la
+fit init # 28 mh
+fit init # 0 mh
+fit init # 8 mh
+fit init # 1 mh
+fit init # 18 mh
+fit init # 3 mh
+fit init # 15 mh
+fit init # 11 mh
+fit init # 27 mh
+fit init # 2 mh
+fit init # 13 mh
+fit init # 16 mh
+fit init # 5 mh
+fit init # 9 mh
+fit init # 4 mh
+fit init # 26 mh
+fit init # 20 mh
+fit init # 21 mh
+fit init # 12 mh
+fit init # 19 mh
+fit init # 23 mh
+fit init # 25 mh
+fit init # 17 mh
+fit init # 7 mh
+fit init # 14 mh
+fit init # 22 mh
+fit init # 29 mh
+fit init # 6 mh
+fit init # 24 mh
+fit init # 10 mh
+mh initial #1 loss=-0.9620245618195318
+mh initial #2
+mh initial #3
+mh initial #4
+mh initial #5
+mh initial #6
+mh initial #7 loss=-0.966970513116648
+mh initial #8
+mh initial #9
+mh initial #10
+mh initial #11
+mh initial #12
+mh initial #13
+mh initial #14
+mh initial #15
+mh initial #16
+mh initial #17
+mh initial #18
+mh initial #19
+mh initial #20
+mh initial #21
+mh initial #22
+mh initial #23
+mh initial #24
+mh initial #25
+mh initial #26
+mh initial #27
+mh initial #28
+mh initial #29
+mh initial #30
+MT fitting reopen mh
+fit init # 5 mp
+fit init # 8 mp
+fit init # 2 mp
+fit init # 11 mp
+fit init # 15 mp
+fit init # 10 mp
+fit init # 21 mp
+fit init # 27 mp
+fit init # 0 mp
+fit init # 23 mp
+fit init # 18 mp
+fit init # 3 mp
+fit init # 22 mp
+fit init # 20 mp
+fit init # 25 mp
+fit init # 14 mp
+fit init # 28 mp
+fit init # 6 mp
+fit init # 26 mp
+fit init # 13 mp
+fit init # 19 mp
+fit init # 4 mp
+fit init # 7 mp
+fit init # 16 mp
+fit init # 9 mp
+fit init # 24 mp
+fit init # 12 mp
+fit init # 17 mp
+fit init # 1 mp
+fit init # 29 mp
+mp initial #1 loss=-0.9643539366237486
+mp initial #2 loss=-0.9650362502415001
+mp initial #3 loss=-0.9689956004059852
+mp initial #4 loss=-0.9709640016625115
+mp initial #5
+mp initial #6
+mp initial #7
+mp initial #8
+mp initial #9
+mp initial #10
+mp initial #11
+mp initial #12
+mp initial #13
+mp initial #14
+mp initial #15
+mp initial #16
+mp initial #17
+mp initial #18
+mp initial #19
+mp initial #20
+mp initial #21
+mp initial #22
+mp initial #23
+mp initial #24
+mp initial #25 loss=-0.9725939747474787
+mp initial #26
+mp initial #27
+mp initial #28
+mp initial #29
+mp initial #30
+MT fitting reopen mp
+fit init # 2 rj
+fit init # 5 rj
+fit init # 6 rj
+fit init # 3 rj
+fit init # 11 rj
+fit init # 10 rj
+fit init # 12 rj
+fit init # 1 rj
+fit init # 28 rj
+fit init # 25 rj
+fit init # 13 rj
+fit init # 0 rj
+fit init # 7 rj
+fit init # 22 rj
+fit init # 16 rj
+fit init # 26 rj
+fit init # 24 rj
+fit init # 29 rj
+fit init # 9 rj
+fit init # 17 rj
+fit init # 4 rj
+fit init # 27 rj
+fit init # 14 rj
+fit init # 18 rj
+fit init # 8 rj
+fit init # 23 rj
+fit init # 19 rj
+fit init # 21 rj
+fit init # 20 rj
+fit init # 15 rj
+rj initial #1 loss=-0.956432987190996
+rj initial #2 loss=-0.9614377211112957
+rj initial #3 loss=-0.9628685975103529
+rj initial #4
+rj initial #5
+rj initial #6
+rj initial #7
+rj initial #8
+rj initial #9
+rj initial #10
+rj initial #11
+rj initial #12
+rj initial #13
+rj initial #14
+rj initial #15
+rj initial #16
+rj initial #17
+rj initial #18
+rj initial #19
+rj initial #20
+rj initial #21
+rj initial #22
+rj initial #23
+rj initial #24
+rj initial #25
+rj initial #26
+rj initial #27
+rj initial #28
+rj initial #29
+rj initial #30
+MT fitting reopen rj
+fit init # 27 jh
+fit init # 12 jh
+fit init # 7 jh
+fit init # 8 jh
+fit init # 3 jh
+fit init # 29 jh
+fit init # 17 jh
+fit init # 10 jh
+fit init # 21 jh
+fit init # 18 jh
+fit init # 2 jh
+fit init # 26 jh
+fit init # 6 jh
+fit init # 22 jh
+fit init # 23 jh
+fit init # 24 jh
+fit init # 9 jh
+fit init # 25 jh
+fit init # 5 jh
+fit init # 16 jh
+fit init # 0 jh
+fit init # 11 jh
+fit init # 4 jh
+fit init # 20 jh
+fit init # 1 jh
+fit init # 13 jh
+fit init # 15 jh
+fit init # 28 jh
+fit init # 19 jh
+fit init # 14 jh
+jh initial #1 loss=-0.9561777150634959
+jh initial #2
+jh initial #3
+jh initial #4
+jh initial #5
+jh initial #6 loss=-0.9571219238070067
+jh initial #7
+jh initial #8
+jh initial #9
+jh initial #10
+jh initial #11 loss=-0.9573802513426805
+jh initial #12
+jh initial #13
+jh initial #14
+jh initial #15
+jh initial #16
+jh initial #17 loss=-0.9596839486870617
+jh initial #18
+jh initial #19
+jh initial #20
+jh initial #21
+jh initial #22 loss=-0.9607368625156042
+jh initial #23
+jh initial #24
+jh initial #25
+jh initial #26
+jh initial #27
+jh initial #28
+jh initial #29
+jh initial #30
+MT fitting reopen jh
+fit init # 0 dn_dd
+fit init # 1 dn_dd
+fit init # 20 dn_dd
+fit init # 23 dn_dd
+fit init # 4 dn_dd
+fit init # 8 dn_dd
+fit init # 27 dn_dd
+fit init # 6 dn_dd
+fit init # 18 dn_dd
+fit init # 22 dn_dd
+fit init # 12 dn_dd
+fit init # 3 dn_dd
+fit init # 15 dn_dd
+fit init # 2 dn_dd
+fit init # 13 dn_dd
+fit init # 17 dn_dd
+fit init # 7 dn_dd
+fit init # 29 dn_dd
+fit init # 16 dn_dd
+fit init # 11 dn_dd
+fit init # 28 dn_dd
+fit init # 14 dn_dd
+fit init # 19 dn_dd
+fit init # 5 dn_dd
+fit init # 25 dn_dd
+fit init # 26 dn_dd
+fit init # 9 dn_dd
+fit init # 10 dn_dd
+fit init # 24 dn_dd
+fit init # 21 dn_dd
+dn_dd initial #1 loss=-0.8667893773355188
+dn_dd initial #2
+dn_dd initial #3 loss=-0.8708294921443919
+dn_dd initial #4
+dn_dd initial #5
+dn_dd initial #6
+dn_dd initial #7 loss=-0.8714100675215308
+dn_dd initial #8
+dn_dd initial #9
+dn_dd initial #10
+dn_dd initial #11
+dn_dd initial #12
+dn_dd initial #13
+dn_dd initial #14
+dn_dd initial #15 loss=-0.8720588263372545
+dn_dd initial #16
+dn_dd initial #17
+dn_dd initial #18 loss=-0.8742804177503888
+dn_dd initial #19
+dn_dd initial #20
+dn_dd initial #21
+dn_dd initial #22
+dn_dd initial #23
+dn_dd initial #24 loss=-0.8760994668858204
+dn_dd initial #25
+dn_dd initial #26
+dn_dd initial #27
+dn_dd initial #28
+dn_dd initial #29
+dn_dd initial #30
+MT fitting reopen dn_dd
+fit init # 28 up
+fit init # 6 up
+fit init # 7 up
+fit init # 13 up
+fit init # 27 up
+fit init # 5 up
+fit init # 19 up
+fit init # 22 up
+fit init # 10 up
+fit init # 21 up
+fit init # 26 up
+fit init # 15 up
+fit init # 1 up
+fit init # 18 up
+fit init # 25 up
+fit init # 20 up
+fit init # 29 up
+fit init # 4 up
+fit init # 12 up
+fit init # 17 up
+fit init # 3 up
+fit init # 0 up
+fit init # 14 up
+fit init # 16 up
+fit init # 24 up
+fit init # 11 up
+fit init # 8 up
+fit init # 2 up
+fit init # 9 up
+fit init # 23 up
+up initial #1 loss=-0.9621028165830204
+up initial #2
+up initial #3 loss=-0.9629041172047916
+up initial #4
+up initial #5 loss=-0.963700678704155
+up initial #6 loss=-0.9645612419096565
+up initial #7
+up initial #8 loss=-0.9659584238724764
+up initial #9
+up initial #10
+up initial #11
+up initial #12
+up initial #13
+up initial #14
+up initial #15
+up initial #16
+up initial #17
+up initial #18
+up initial #19
+up initial #20
+up initial #21
+up initial #22
+up initial #23
+up initial #24
+up initial #25
+up initial #26
+up initial #27
+up initial #28
+up initial #29
+up initial #30
+MT fitting reopen up
+fit reopen # 12 hp
+fit reopen # 17 hp
+fit reopen # 14 hp
+fit reopen # 23 hp
+fit reopen # 25 hp
+fit reopen # 27 hp
+fit reopen # 19 hp
+fit reopen # 15 hp
+fit reopen # 2 hp
+fit reopen # 16 hp
+fit reopen # 7 hp
+fit reopen # 0 hp
+fit reopen # 21 hp
+fit reopen # 18 hp
+fit reopen # 8 hp
+fit reopen # 24 hp
+fit reopen # 9 hp
+fit reopen # 4 hp
+fit reopen # 28 hp
+fit reopen # 5 hp
+fit reopen # 20 hp
+fit reopen # 13 hp
+fit reopen # 3 hp
+fit reopen # 26 hp
+fit reopen # 10 hp
+fit reopen # 29 hp
+fit reopen # 22 hp
+fit reopen # 6 hp
+fit reopen # 11 hp
+fit reopen # 1 hp
+fit reopen # 25 ch
+fit reopen # 15 ch
+fit reopen # 1 ch
+fit reopen # 22 ch
+fit reopen # 18 ch
+fit reopen # 24 ch
+fit reopen # 13 ch
+fit reopen # 23 ch
+fit reopen # 27 ch
+fit reopen # 16 ch
+fit reopen # 6 ch
+fit reopen # 14 ch
+fit reopen # 17 ch
+fit reopen # 26 ch
+fit reopen # 10 ch
+fit reopen # 0 ch
+fit reopen # 5 ch
+fit reopen # 9 ch
+fit reopen # 28 ch
+fit reopen # 12 ch
+fit reopen # 3 ch
+fit reopen # 29 ch
+fit reopen # 21 ch
+fit reopen # 7 ch
+fit reopen # 4 ch
+fit reopen # 20 ch
+fit reopen # 19 ch
+fit reopen # 8 ch
+fit reopen # 11 ch
+fit reopen # 2 ch
+fit reopen # 7 gj
+fit reopen # 26 gj
+fit reopen # 25 gj
+fit reopen # 6 gj
+fit reopen # 4 gj
+fit reopen # 12 gj
+fit reopen # 1 gj
+fit reopen # 15 gj
+fit reopen # 0 gj
+fit reopen # 9 gj
+fit reopen # 28 gj
+fit reopen # 14 gj
+fit reopen # 27 gj
+fit reopen # 13 gj
+fit reopen # 22 gj
+fit reopen # 20 gj
+fit reopen # 17 gj
+fit reopen # 29 gj
+fit reopen # 2 gj
+fit reopen # 3 gj
+fit reopen # 10 gj
+fit reopen # 19 gj
+fit reopen # 11 gj
+fit reopen # 8 gj
+fit reopen # 21 gj
+fit reopen # 16 gj
+fit reopen # 23 gj
+fit reopen # 5 gj
+fit reopen # 24 gj
+fit reopen # 18 gj
+fit reopen # 11 ap
+fit reopen # 10 ap
+fit reopen # 7 ap
+fit reopen # 26 ap
+fit reopen # 25 ap
+fit reopen # 27 ap
+fit reopen # 9 ap
+fit reopen # 2 ap
+fit reopen # 0 ap
+fit reopen # 6 ap
+fit reopen # 16 ap
+fit reopen # 23 ap
+fit reopen # 3 ap
+fit reopen # 15 ap
+fit reopen # 29 ap
+fit reopen # 24 ap
+fit reopen # 17 ap
+fit reopen # 28 ap
+fit reopen # 8 ap
+fit reopen # 14 ap
+fit reopen # 20 ap
+fit reopen # 13 ap
+fit reopen # 19 ap
+fit reopen # 22 ap
+fit reopen # 1 ap
+fit reopen # 21 ap
+fit reopen # 12 ap
+fit reopen # 4 ap
+fit reopen # 18 ap
+fit reopen # 5 ap
+fit init # 7 ct
+fit init # 13 ct
+fit init # 9 ct
+fit init # 1 ct
+fit init # 0 ct
+fit init # 16 ct
+fit init # 23 ct
+fit init # 29 ct
+fit init # 17 ct
+fit init # 4 ct
+fit init # 3 ct
+fit init # 21 ct
+fit init # 6 ct
+fit init # 24 ct
+fit init # 19 ct
+fit init # 8 ct
+fit init # 14 ct
+fit init # 28 ct
+fit init # 5 ct
+fit init # 25 ct
+fit init # 22 ct
+fit init # 12 ct
+fit init # 20 ct
+fit init # 18 ct
+fit init # 15 ct
+fit init # 26 ct
+fit init # 11 ct
+fit init # 27 ct
+fit init # 2 ct
+fit init # 10 ct
+ct initial #1 loss=-0.9726294927208319
+ct initial #2 loss=-0.9728303975915567
+ct initial #3 loss=-0.9793656687126318
+ct initial #4
+ct initial #5
+ct initial #6
+ct initial #7
+ct initial #8
+ct initial #9
+ct initial #10
+ct initial #11
+ct initial #12
+ct initial #13
+ct initial #14
+ct initial #15
+ct initial #16
+ct initial #17
+ct initial #18
+ct initial #19
+ct initial #20
+ct initial #21
+ct initial #22
+ct initial #23
+ct initial #24
+ct initial #25 loss=-0.979373627783906
+ct initial #26
+ct initial #27
+ct initial #28
+ct initial #29 loss=-0.9798161190232013
+ct initial #30
+MT fitting reopen ct
+fit reopen # 21 ut
+fit reopen # 16 ut
+fit reopen # 26 ut
+fit reopen # 8 ut
+fit reopen # 29 ut
+fit reopen # 14 ut
+fit reopen # 7 ut
+fit reopen # 19 ut
+fit reopen # 22 ut
+fit reopen # 5 ut
+fit reopen # 10 ut
+fit reopen # 0 ut
+fit reopen # 3 ut
+fit reopen # 20 ut
+fit reopen # 11 ut
+fit reopen # 6 ut
+fit reopen # 9 ut
+fit reopen # 2 ut
+fit reopen # 27 ut
+fit reopen # 25 ut
+fit reopen # 13 ut
+fit reopen # 17 ut
+fit reopen # 12 ut
+fit reopen # 28 ut
+fit reopen # 24 ut
+fit reopen # 23 ut
+fit reopen # 15 ut
+fit reopen # 4 ut
+fit reopen # 18 ut
+fit reopen # 1 ut
+fit reopen # 9 ml
+fit reopen # 29 ml
+fit reopen # 7 ml
+fit reopen # 25 ml
+fit reopen # 22 ml
+fit reopen # 23 ml
+fit reopen # 2 ml
+fit reopen # 13 ml
+fit reopen # 24 ml
+fit reopen # 3 ml
+fit reopen # 17 ml
+fit reopen # 18 ml
+fit reopen # 19 ml
+fit reopen # 10 ml
+fit reopen # 27 ml
+fit reopen # 8 ml
+fit reopen # 14 ml
+fit reopen # 20 ml
+fit reopen # 28 ml
+fit reopen # 6 ml
+fit reopen # 4 ml
+fit reopen # 1 ml
+fit reopen # 11 ml
+fit reopen # 26 ml
+fit reopen # 16 ml
+fit reopen # 15 ml
+fit reopen # 5 ml
+fit reopen # 0 ml
+fit reopen # 21 ml
+fit reopen # 12 ml
+fit reopen # 15 rj
+fit reopen # 27 rj
+fit reopen # 20 rj
+fit reopen # 13 rj
+fit reopen # 29 rj
+fit reopen # 7 rj
+fit reopen # 2 rj
+fit reopen # 18 rj
+fit reopen # 3 rj
+fit reopen # 19 rj
+fit reopen # 14 rj
+fit reopen # 0 rj
+fit reopen # 4 rj
+fit reopen # 28 rj
+fit reopen # 10 rj
+fit reopen # 21 rj
+fit reopen # 6 rj
+fit reopen # 9 rj
+fit reopen # 11 rj
+fit reopen # 17 rj
+fit reopen # 24 rj
+fit reopen # 8 rj
+fit reopen # 23 rj
+fit reopen # 26 rj
+fit reopen # 22 rj
+fit reopen # 1 rj
+fit reopen # 5 rj
+fit reopen # 25 rj
+fit reopen # 16 rj
+fit reopen # 12 rj
+fit reopen # 5 br
+fit reopen # 19 br
+fit reopen # 25 br
+fit reopen # 26 br
+fit reopen # 29 br
+fit reopen # 20 br
+fit reopen # 28 br
+fit reopen # 3 br
+fit reopen # 16 br
+fit reopen # 17 br
+fit reopen # 21 br
+fit reopen # 1 br
+fit reopen # 22 br
+fit reopen # 10 br
+fit reopen # 24 br
+fit reopen # 2 br
+fit reopen # 18 br
+fit reopen # 11 br
+fit reopen # 6 br
+fit reopen # 14 br
+fit reopen # 12 br
+fit reopen # 23 br
+fit reopen # 7 br
+fit reopen # 0 br
+fit reopen # 8 br
+fit reopen # 4 br
+fit reopen # 13 br
+fit reopen # 27 br
+fit reopen # 15 br
+fit reopen # 9 br
+fit reopen # 5 py
+fit reopen # 4 py
+fit reopen # 8 py
+fit reopen # 13 py
+fit reopen # 26 py
+fit reopen # 6 py
+fit reopen # 12 py
+fit reopen # 23 py
+fit reopen # 21 py
+fit reopen # 22 py
+fit reopen # 16 py
+fit reopen # 28 py
+fit reopen # 1 py
+fit reopen # 18 py
+fit reopen # 14 py
+fit reopen # 17 py
+fit reopen # 20 py
+fit reopen # 15 py
+fit reopen # 19 py
+fit reopen # 24 py
+fit reopen # 11 py
+fit reopen # 25 py
+fit reopen # 7 py
+fit reopen # 3 py
+fit reopen # 0 py
+fit reopen # 10 py
+fit reopen # 9 py
+fit reopen # 2 py
+fit reopen # 29 py
+fit reopen # 27 py
+fit reopen # 28 mz
+fit reopen # 6 mz
+fit reopen # 7 mz
+fit reopen # 21 mz
+fit reopen # 13 mz
+fit reopen # 24 mz
+fit reopen # 25 mz
+fit reopen # 12 mz
+fit reopen # 20 mz
+fit reopen # 18 mz
+fit reopen # 29 mz
+fit reopen # 17 mz
+fit reopen # 14 mz
+fit reopen # 11 mz
+fit reopen # 19 mz
+fit reopen # 27 mz
+fit reopen # 1 mz
+fit reopen # 8 mz
+fit reopen # 0 mz
+fit reopen # 10 mz
+fit reopen # 15 mz
+fit reopen # 22 mz
+fit reopen # 3 mz
+fit reopen # 23 mz
+fit reopen # 26 mz
+fit reopen # 5 mz
+fit reopen # 16 mz
+fit reopen # 2 mz
+fit reopen # 9 mz
+fit reopen # 4 mz
+fit reopen # 17 kl
+fit reopen # 11 kl
+fit reopen # 12 kl
+fit reopen # 20 kl
+fit reopen # 16 kl
+fit reopen # 3 kl
+fit reopen # 1 kl
+fit reopen # 7 kl
+fit reopen # 13 kl
+fit reopen # 23 kl
+fit reopen # 18 kl
+fit reopen # 28 kl
+fit reopen # 21 kl
+fit reopen # 15 kl
+fit reopen # 10 kl
+fit reopen # 27 kl
+fit reopen # 14 kl
+fit reopen # 2 kl
+fit reopen # 0 kl
+fit reopen # 6 kl
+fit reopen # 22 kl
+fit reopen # 24 kl
+fit reopen # 29 kl
+fit reopen # 4 kl
+fit reopen # 5 kl
+fit reopen # 9 kl
+fit reopen # 8 kl
+fit reopen # 19 kl
+fit reopen # 26 kl
+fit reopen # 25 kl
+fit reopen # 3 jh
+fit reopen # 10 jh
+fit reopen # 0 jh
+fit reopen # 17 jh
+fit reopen # 14 jh
+fit reopen # 24 jh
+fit reopen # 4 jh
+fit reopen # 9 jh
+fit reopen # 6 jh
+fit reopen # 2 jh
+fit reopen # 28 jh
+fit reopen # 20 jh
+fit reopen # 8 jh
+fit reopen # 25 jh
+fit reopen # 19 jh
+fit reopen # 21 jh
+fit reopen # 12 jh
+fit reopen # 18 jh
+fit reopen # 26 jh
+fit reopen # 13 jh
+fit reopen # 5 jh
+fit reopen # 7 jh
+fit reopen # 23 jh
+fit reopen # 11 jh
+fit reopen # 29 jh
+fit reopen # 22 jh
+fit reopen # 1 jh
+fit reopen # 15 jh
+fit reopen # 27 jh
+fit reopen # 16 jh
+fit reopen # 8 dn_dd
+fit reopen # 22 dn_dd
+fit reopen # 18 dn_dd
+fit reopen # 23 dn_dd
+fit reopen # 20 dn_dd
+fit reopen # 14 dn_dd
+fit reopen # 11 dn_dd
+fit reopen # 13 dn_dd
+fit reopen # 3 dn_dd
+fit reopen # 15 dn_dd
+fit reopen # 21 dn_dd
+fit reopen # 10 dn_dd
+fit reopen # 0 dn_dd
+fit reopen # 9 dn_dd
+fit reopen # 6 dn_dd
+fit reopen # 7 dn_dd
+fit reopen # 4 dn_dd
+fit reopen # 28 dn_dd
+fit reopen # 16 dn_dd
+fit reopen # 2 dn_dd
+fit reopen # 19 dn_dd
+fit reopen # 29 dn_dd
+fit reopen # 17 dn_dd
+fit reopen # 12 dn_dd
+fit reopen # 1 dn_dd
+fit reopen # 5 dn_dd
+fit reopen # 26 dn_dd
+fit reopen # 24 dn_dd
+fit reopen # 27 dn_dd
+fit reopen # 25 dn_dd
+fit reopen # 9 or
+fit reopen # 6 or
+fit reopen # 15 or
+fit reopen # 17 or
+fit reopen # 3 or
+fit reopen # 26 or
+fit reopen # 22 or
+fit reopen # 4 or
+fit reopen # 12 or
+fit reopen # 13 or
+fit reopen # 25 or
+fit reopen # 20 or
+fit reopen # 24 or
+fit reopen # 21 or
+fit reopen # 29 or
+fit reopen # 19 or
+fit reopen # 27 or
+fit reopen # 10 or
+fit reopen # 11 or
+fit reopen # 8 or
+fit reopen # 28 or
+fit reopen # 14 or
+fit reopen # 5 or
+fit reopen # 18 or
+fit reopen # 2 or
+fit reopen # 16 or
+fit reopen # 7 or
+fit reopen # 1 or
+fit reopen # 0 or
+fit reopen # 23 or
+fit reopen # 26 ld
+fit reopen # 21 ld
+fit reopen # 14 ld
+fit reopen # 3 ld
+fit reopen # 18 ld
+fit reopen # 6 ld
+fit reopen # 9 ld
+fit reopen # 13 ld
+fit reopen # 11 ld
+fit reopen # 23 ld
+fit reopen # 17 ld
+fit reopen # 16 ld
+fit reopen # 24 ld
+fit reopen # 5 ld
+fit reopen # 22 ld
+fit reopen # 10 ld
+fit reopen # 27 ld
+fit reopen # 1 ld
+fit reopen # 2 ld
+fit reopen # 28 ld
+fit reopen # 0 ld
+fit reopen # 29 ld
+fit reopen # 4 ld
+fit reopen # 15 ld
+fit reopen # 8 ld
+fit reopen # 20 ld
+fit reopen # 25 ld
+fit reopen # 12 ld
+fit reopen # 19 ld
+fit reopen # 7 ld
+fit reopen # 0 sk
+fit reopen # 10 sk
+fit reopen # 26 sk
+fit reopen # 25 sk
+fit reopen # 4 sk
+fit reopen # 15 sk
+fit reopen # 8 sk
+fit reopen # 24 sk
+fit reopen # 2 sk
+fit reopen # 18 sk
+fit reopen # 19 sk
+fit reopen # 21 sk
+fit reopen # 29 sk
+fit reopen # 7 sk
+fit reopen # 9 sk
+fit reopen # 13 sk
+fit reopen # 12 sk
+fit reopen # 16 sk
+fit reopen # 3 sk
+fit reopen # 20 sk
+fit reopen # 22 sk
+fit reopen # 5 sk
+fit reopen # 17 sk
+fit reopen # 23 sk
+fit reopen # 14 sk
+fit reopen # 27 sk
+fit reopen # 6 sk
+fit reopen # 28 sk
+fit reopen # 11 sk
+fit reopen # 1 sk
+fit reopen # 27 mp
+fit reopen # 17 mp
+fit reopen # 13 mp
+fit reopen # 5 mp
+fit reopen # 7 mp
+fit reopen # 12 mp
+fit reopen # 2 mp
+fit reopen # 20 mp
+fit reopen # 10 mp
+fit reopen # 6 mp
+fit reopen # 23 mp
+fit reopen # 11 mp
+fit reopen # 15 mp
+fit reopen # 21 mp
+fit reopen # 19 mp
+fit reopen # 9 mp
+fit reopen # 4 mp
+fit reopen # 24 mp
+fit reopen # 29 mp
+fit reopen # 0 mp
+fit reopen # 28 mp
+fit reopen # 16 mp
+fit reopen # 14 mp
+fit reopen # 1 mp
+fit reopen # 22 mp
+fit reopen # 26 mp
+fit reopen # 18 mp
+fit reopen # 8 mp
+fit reopen # 3 mp
+fit reopen # 25 mp
+fit reopen # 0 up
+fit reopen # 21 up
+fit reopen # 24 up
+fit reopen # 25 up
+fit reopen # 14 up
+fit reopen # 6 up
+fit reopen # 4 up
+fit reopen # 9 up
+fit reopen # 20 up
+fit reopen # 27 up
+fit reopen # 26 up
+fit reopen # 1 up
+fit reopen # 17 up
+fit reopen # 28 up
+fit reopen # 5 up
+fit reopen # 12 up
+fit reopen # 19 up
+fit reopen # 22 up
+fit reopen # 18 up
+fit reopen # 29 up
+fit reopen # 23 up
+fit reopen # 10 up
+fit reopen # 8 up
+fit reopen # 15 up
+fit reopen # 13 up
+fit reopen # 3 up
+fit reopen # 11 up
+fit reopen # 16 up
+fit reopen # 2 up
+fit reopen # 7 up
+fit reopen # 5 jk
+fit reopen # 6 jk
+fit reopen # 11 jk
+fit reopen # 17 jk
+fit reopen # 19 jk
+fit reopen # 16 jk
+fit reopen # 26 jk
+fit reopen # 29 jk
+fit reopen # 25 jk
+fit reopen # 24 jk
+fit reopen # 10 jk
+fit reopen # 13 jk
+fit reopen # 8 jk
+fit reopen # 28 jk
+fit reopen # 23 jk
+fit reopen # 14 jk
+fit reopen # 4 jk
+fit reopen # 1 jk
+fit reopen # 2 jk
+fit reopen # 9 jk
+fit reopen # 7 jk
+fit reopen # 18 jk
+fit reopen # 21 jk
+fit reopen # 15 jk
+fit reopen # 27 jk
+fit reopen # 12 jk
+fit reopen # 3 jk
+fit reopen # 0 jk
+fit reopen # 20 jk
+fit reopen # 22 jk
+fit reopen # 15 wb
+fit reopen # 13 wb
+fit reopen # 3 wb
+fit reopen # 27 wb
+fit reopen # 23 wb
+fit reopen # 10 wb
+fit reopen # 0 wb
+fit reopen # 8 wb
+fit reopen # 17 wb
+fit reopen # 25 wb
+fit reopen # 4 wb
+fit reopen # 20 wb
+fit reopen # 12 wb
+fit reopen # 2 wb
+fit reopen # 16 wb
+fit reopen # 1 wb
+fit reopen # 11 wb
+fit reopen # 9 wb
+fit reopen # 28 wb
+fit reopen # 24 wb
+fit reopen # 18 wb
+fit reopen # 6 wb
+fit reopen # 7 wb
+fit reopen # 29 wb
+fit reopen # 21 wb
+fit reopen # 5 wb
+fit reopen # 26 wb
+fit reopen # 14 wb
+fit reopen # 19 wb
+fit reopen # 22 wb
+fit reopen # 25 tn
+fit reopen # 11 tn
+fit reopen # 14 tn
+fit reopen # 16 tn
+fit reopen # 20 tn
+fit reopen # 24 tn
+fit reopen # 3 tn
+fit reopen # 19 tn
+fit reopen # 15 tn
+fit reopen # 10 tn
+fit reopen # 27 tn
+fit reopen # 5 tn
+fit reopen # 4 tn
+fit reopen # 21 tn
+fit reopen # 23 tn
+fit reopen # 28 tn
+fit reopen # 29 tn
+fit reopen # 12 tn
+fit reopen # 2 tn
+fit reopen # 8 tn
+fit reopen # 0 tn
+fit reopen # 1 tn
+fit reopen # 13 tn
+fit reopen # 18 tn
+fit reopen # 9 tn
+fit reopen # 22 tn
+fit reopen # 6 tn
+fit reopen # 7 tn
+fit reopen # 17 tn
+fit reopen # 26 tn
+fit reopen # 8 ka
+fit reopen # 5 ka
+fit reopen # 13 ka
+fit reopen # 11 ka
+fit reopen # 7 ka
+fit reopen # 27 ka
+fit reopen # 9 ka
+fit reopen # 16 ka
+fit reopen # 20 ka
+fit reopen # 6 ka
+fit reopen # 21 ka
+fit reopen # 25 ka
+fit reopen # 0 ka
+fit reopen # 24 ka
+fit reopen # 26 ka
+fit reopen # 18 ka
+fit reopen # 4 ka
+fit reopen # 14 ka
+fit reopen # 1 ka
+fit reopen # 29 ka
+fit reopen # 19 ka
+fit reopen # 2 ka
+fit reopen # 17 ka
+fit reopen # 23 ka
+fit reopen # 12 ka
+fit reopen # 15 ka
+fit reopen # 28 ka
+fit reopen # 22 ka
+fit reopen # 10 ka
+fit reopen # 3 ka
+fit reopen # 12 as
+fit reopen # 13 as
+fit reopen # 11 as
+fit reopen # 18 as
+fit reopen # 16 as
+fit reopen # 24 as
+fit reopen # 29 as
+fit reopen # 1 as
+fit reopen # 17 as
+fit reopen # 28 as
+fit reopen # 4 as
+fit reopen # 14 as
+fit reopen # 23 as
+fit reopen # 8 as
+fit reopen # 6 as
+fit reopen # 25 as
+fit reopen # 20 as
+fit reopen # 19 as
+fit reopen # 0 as
+fit reopen # 2 as
+fit reopen # 10 as
+fit reopen # 3 as
+fit reopen # 26 as
+fit reopen # 27 as
+fit reopen # 9 as
+fit reopen # 7 as
+fit reopen # 22 as
+fit reopen # 5 as
+fit reopen # 15 as
+fit reopen # 21 as
+fit reopen # 10 pb
+fit reopen # 13 pb
+fit reopen # 24 pb
+fit reopen # 17 pb
+fit reopen # 7 pb
+fit reopen # 28 pb
+fit reopen # 25 pb
+fit reopen # 14 pb
+fit reopen # 16 pb
+fit reopen # 29 pb
+fit reopen # 5 pb
+fit reopen # 8 pb
+fit reopen # 21 pb
+fit reopen # 23 pb
+fit reopen # 27 pb
+fit reopen # 9 pb
+fit reopen # 12 pb
+fit reopen # 22 pb
+fit reopen # 2 pb
+fit reopen # 20 pb
+fit reopen # 26 pb
+fit reopen # 18 pb
+fit reopen # 1 pb
+fit reopen # 3 pb
+fit reopen # 0 pb
+fit reopen # 19 pb
+fit reopen # 6 pb
+fit reopen # 11 pb
+fit reopen # 15 pb
+fit reopen # 4 pb
+fit reopen # 14 nl
+fit reopen # 2 nl
+fit reopen # 3 nl
+fit reopen # 29 nl
+fit reopen # 9 nl
+fit reopen # 8 nl
+fit reopen # 6 nl
+fit reopen # 12 nl
+fit reopen # 7 nl
+fit reopen # 19 nl
+fit reopen # 5 nl
+fit reopen # 13 nl
+fit reopen # 10 nl
+fit reopen # 20 nl
+fit reopen # 0 nl
+fit reopen # 1 nl
+fit reopen # 23 nl
+fit reopen # 11 nl
+fit reopen # 25 nl
+fit reopen # 4 nl
+fit reopen # 22 nl
+fit reopen # 26 nl
+fit reopen # 21 nl
+fit reopen # 18 nl
+fit reopen # 24 nl
+fit reopen # 16 nl
+fit reopen # 27 nl
+fit reopen # 28 nl
+fit reopen # 15 nl
+fit reopen # 17 nl
+fit reopen # 16 mn
+fit reopen # 26 mn
+fit reopen # 8 mn
+fit reopen # 23 mn
+fit reopen # 24 mn
+fit reopen # 21 mn
+fit reopen # 22 mn
+fit reopen # 29 mn
+fit reopen # 3 mn
+fit reopen # 15 mn
+fit reopen # 12 mn
+fit reopen # 28 mn
+fit reopen # 20 mn
+fit reopen # 18 mn
+fit reopen # 25 mn
+fit reopen # 7 mn
+fit reopen # 9 mn
+fit reopen # 1 mn
+fit reopen # 5 mn
+fit reopen # 2 mn
+fit reopen # 27 mn
+fit reopen # 6 mn
+fit reopen # 17 mn
+fit reopen # 19 mn
+fit reopen # 10 mn
+fit reopen # 14 mn
+fit reopen # 4 mn
+fit reopen # 13 mn
+fit reopen # 0 mn
+fit reopen # 11 mn
+fit reopen # 25 mh
+fit reopen # 23 mh
+fit reopen # 12 mh
+fit reopen # 26 mh
+fit reopen # 2 mh
+fit reopen # 3 mh
+fit reopen # 16 mh
+fit reopen # 6 mh
+fit reopen # 20 mh
+fit reopen # 1 mh
+fit reopen # 13 mh
+fit reopen # 9 mh
+fit reopen # 24 mh
+fit reopen # 17 mh
+fit reopen # 14 mh
+fit reopen # 4 mh
+fit reopen # 0 mh
+fit reopen # 19 mh
+fit reopen # 7 mh
+fit reopen # 22 mh
+fit reopen # 27 mh
+fit reopen # 8 mh
+fit reopen # 18 mh
+fit reopen # 11 mh
+fit reopen # 21 mh
+fit reopen # 10 mh
+fit reopen # 28 mh
+fit reopen # 15 mh
+fit reopen # 29 mh
+fit reopen # 5 mh
+fit reopen # 7 tg
+fit reopen # 10 tg
+fit reopen # 0 tg
+fit reopen # 1 tg
+fit reopen # 18 tg
+fit reopen # 24 tg
+fit reopen # 4 tg
+fit reopen # 23 tg
+fit reopen # 2 tg
+fit reopen # 25 tg
+fit reopen # 17 tg
+fit reopen # 11 tg
+fit reopen # 26 tg
+fit reopen # 28 tg
+fit reopen # 12 tg
+fit reopen # 13 tg
+fit reopen # 8 tg
+fit reopen # 3 tg
+fit reopen # 20 tg
+fit reopen # 22 tg
+fit reopen # 27 tg
+fit reopen # 14 tg
+fit reopen # 16 tg
+fit reopen # 6 tg
+fit reopen # 21 tg
+fit reopen # 29 tg
+fit reopen # 5 tg
+fit reopen # 15 tg
+fit reopen # 19 tg
+fit reopen # 9 tg
+fit reopen # 21 ar
+fit reopen # 4 ar
+fit reopen # 1 ar
+fit reopen # 10 ar
+fit reopen # 28 ar
+fit reopen # 11 ar
+fit reopen # 14 ar
+fit reopen # 27 ar
+fit reopen # 24 ar
+fit reopen # 13 ar
+fit reopen # 20 ar
+fit reopen # 2 ar
+fit reopen # 5 ar
+fit reopen # 23 ar
+fit reopen # 0 ar
+fit reopen # 17 ar
+fit reopen # 7 ar
+fit reopen # 12 ar
+fit reopen # 29 ar
+fit reopen # 22 ar
+fit reopen # 26 ar
+fit reopen # 16 ar
+fit reopen # 9 ar
+fit reopen # 18 ar
+fit reopen # 8 ar
+fit reopen # 3 ar
+fit reopen # 15 ar
+fit reopen # 19 ar
+fit reopen # 6 ar
+fit reopen # 25 ar
+fit reopen # 1 tr
+fit reopen # 21 tr
+fit reopen # 28 tr
+fit reopen # 0 tr
+fit reopen # 10 tr
+fit reopen # 2 tr
+fit reopen # 9 tr
+fit reopen # 15 tr
+fit reopen # 26 tr
+fit reopen # 4 tr
+fit reopen # 23 tr
+fit reopen # 14 tr
+fit reopen # 8 tr
+fit reopen # 20 tr
+fit reopen # 22 tr
+fit reopen # 12 tr
+fit reopen # 19 tr
+fit reopen # 5 tr
+fit reopen # 25 tr
+fit reopen # 16 tr
+fit reopen # 24 tr
+fit reopen # 27 tr
+fit reopen # 29 tr
+fit reopen # 18 tr
+fit reopen # 17 tr
+fit reopen # 3 tr
+fit reopen # 11 tr
+fit reopen # 6 tr
+fit reopen # 13 tr
+fit reopen # 7 tr
+fit reopen # 3 ct
+fit reopen # 1 ct
+fit reopen # 19 ct
+fit reopen # 14 ct
+fit reopen # 28 ct
+fit reopen # 4 ct
+fit reopen # 21 ct
+fit reopen # 2 ct
+fit reopen # 17 ct
+fit reopen # 13 ct
+fit reopen # 18 ct
+fit reopen # 22 ct
+fit reopen # 5 ct
+fit reopen # 9 ct
+fit reopen # 20 ct
+fit reopen # 10 ct
+fit reopen # 26 ct
+fit reopen # 8 ct
+fit reopen # 16 ct
+fit reopen # 7 ct
+fit reopen # 11 ct
+fit reopen # 27 ct
+fit reopen # 12 ct
+fit reopen # 0 ct
+fit reopen # 29 ct
+fit reopen # 24 ct
+fit reopen # 25 ct
+fit reopen # 15 ct
+fit reopen # 6 ct
+fit reopen # 23 ct
+fit reopen # 5 la
+fit reopen # 3 la
+fit reopen # 26 la
+fit reopen # 12 la
+fit reopen # 10 la
+fit reopen # 23 la
+fit reopen # 11 la
+fit reopen # 17 la
+fit reopen # 18 la
+fit reopen # 21 la
+fit reopen # 20 la
+fit reopen # 15 la
+fit reopen # 2 la
+fit reopen # 14 la
+fit reopen # 27 la
+fit reopen # 0 la
+fit reopen # 8 la
+fit reopen # 4 la
+fit reopen # 24 la
+fit reopen # 28 la
+fit reopen # 29 la
+fit reopen # 1 la
+fit reopen # 9 la
+fit reopen # 19 la
+fit reopen # 13 la
+fit reopen # 7 la
+fit reopen # 16 la
+fit reopen # 22 la
+fit reopen # 25 la
+fit reopen # 6 la
+hr reopen #1 loss=-0.8583431494996536
+hr reopen #2
+hr reopen #3 loss=-0.8583432270329425
+hr reopen #4
+hr reopen #5
+hr reopen #6
+hr reopen #7
+hr reopen #8
+hr reopen #9
+hr reopen #10
+hr reopen #11
+hr reopen #12 loss=-0.8583434179001428
+hr reopen #13
+hr reopen #14
+hr reopen #15
+hr reopen #16
+hr reopen #17
+hr reopen #18
+hr reopen #19
+hr reopen #20
+hr reopen #21
+hr reopen #22
+hr reopen #23
+hr reopen #24
+hr reopen #25
+hr reopen #26
+hr reopen #27
+hr reopen #28
+hr reopen #29
+hr reopen #30
+inside plot state = hr
+
+90.0 minutes in total for hr
+
+an reopen #1 loss=0.5432171079658296
+an reopen #2 loss=0.5418804067756281
+an reopen #3 loss=0.5416797560738392
+an reopen #4
+an reopen #5
+an reopen #6
+an reopen #7
+an reopen #8
+an reopen #9
+an reopen #10
+an reopen #11
+an reopen #12
+an reopen #13
+an reopen #14 loss=0.5416797404709863
+an reopen #15
+an reopen #16
+an reopen #17
+an reopen #18
+an reopen #19
+an reopen #20
+an reopen #21
+an reopen #22
+an reopen #23
+an reopen #24
+an reopen #25
+an reopen #26
+an reopen #27
+an reopen #28
+an reopen #29
+an reopen #30
+inside plot state = an
+
+177.3 minutes in total for an
+
+ch reopen #1 loss=-0.5285948486379098
+ch reopen #2 loss=-0.5286015446492386
+ch reopen #3 loss=-0.5286026612950787
+ch reopen #4
+ch reopen #5
+ch reopen #6
+ch reopen #7
+ch reopen #8 loss=-0.5286068134325621
+ch reopen #9
+ch reopen #10
+ch reopen #11
+ch reopen #12
+ch reopen #13
+ch reopen #14
+ch reopen #15
+ch reopen #16
+ch reopen #17
+ch reopen #18
+ch reopen #19
+ch reopen #20
+ch reopen #21
+ch reopen #22
+ch reopen #23
+ch reopen #24
+ch reopen #25
+ch reopen #26
+ch reopen #27
+ch reopen #28
+ch reopen #29
+ch reopen #30
+inside plot state = ch
+
+221.3 minutes in total for ch
+
+gj reopen #1 loss=-0.9027307642709556
+gj reopen #2 loss=-0.9027307648429375
+gj reopen #3
+gj reopen #4
+gj reopen #5
+gj reopen #6
+gj reopen #7 loss=-0.9027307648429659
+gj reopen #8
+gj reopen #9 loss=-0.9027431082008295
+gj reopen #10
+gj reopen #11
+gj reopen #12 loss=-0.9027431083458924
+gj reopen #13
+gj reopen #14
+gj reopen #15
+gj reopen #16
+gj reopen #17
+gj reopen #18
+gj reopen #19
+gj reopen #20
+gj reopen #21
+gj reopen #22
+gj reopen #23
+gj reopen #24 loss=-0.9027431084461077
+gj reopen #25
+gj reopen #26
+gj reopen #27
+gj reopen #28
+gj reopen #29
+gj reopen #30
+inside plot state = gj
+
+222.8 minutes in total for gj
+
+hp reopen #1 loss=-0.832274647436032
+hp reopen #2 loss=-0.8322746474360363
+hp reopen #3 loss=-0.8322746474360757
+hp reopen #4
+hp reopen #5
+hp reopen #6 loss=-0.8322746474361118
+hp reopen #7
+hp reopen #8
+hp reopen #9
+hp reopen #10
+hp reopen #11
+hp reopen #12
+hp reopen #13
+hp reopen #14
+hp reopen #15
+hp reopen #16
+hp reopen #17
+hp reopen #18
+hp reopen #19
+hp reopen #20
+hp reopen #21
+hp reopen #22
+hp reopen #23
+hp reopen #24
+hp reopen #25
+hp reopen #26
+hp reopen #27
+hp reopen #28
+hp reopen #29
+hp reopen #30
+inside plot state = hp
+
+211.5 minutes in total for hp
+
+dl reopen #1 loss=-0.6197416102561262
+dl reopen #2 loss=-0.652306684791498
+dl reopen #3
+dl reopen #4 loss=-0.6540849043111557
+dl reopen #5
+dl reopen #6
+dl reopen #7
+dl reopen #8 loss=-0.6571644529785237
+dl reopen #9
+dl reopen #10
+dl reopen #11
+dl reopen #12
+dl reopen #13
+dl reopen #14
+dl reopen #15
+dl reopen #16 loss=-0.6613328076797887
+dl reopen #17 loss=-0.6665042271209152
+dl reopen #18
+dl reopen #19
+dl reopen #20
+dl reopen #21
+dl reopen #22 loss=-0.6679515834761767
+dl reopen #23
+dl reopen #24
+dl reopen #25
+dl reopen #26
+dl reopen #27
+dl reopen #28
+dl reopen #29
+dl reopen #30
+inside plot state = dl
+
+181.4 minutes in total for dl
+
+ga reopen #1 loss=-0.7677859724927103
+ga reopen #2
+ga reopen #3
+ga reopen #4
+ga reopen #5
+ga reopen #6
+ga reopen #7
+ga reopen #8
+ga reopen #9 loss=-0.7677904868055109
+ga reopen #10 loss=-0.767791261398844
+ga reopen #11
+ga reopen #12
+ga reopen #13
+ga reopen #14 loss=-0.7677913367909263
+ga reopen #15
+ga reopen #16
+ga reopen #17
+ga reopen #18
+ga reopen #19
+ga reopen #20
+ga reopen #21
+ga reopen #22
+ga reopen #23
+ga reopen #24
+ga reopen #25
+ga reopen #26
+ga reopen #27
+ga reopen #28
+ga reopen #29
+ga reopen #30
+inside plot state = ga
+
+176.1 minutes in total for ga
+
+ml reopen #1 loss=-0.4748266904785298
+ml reopen #2 loss=-0.47482669047864434
+ml reopen #3
+ml reopen #4
+ml reopen #5
+ml reopen #6 loss=-0.47482669047891035
+ml reopen #7
+ml reopen #8
+ml reopen #9
+ml reopen #10
+ml reopen #11
+ml reopen #12
+ml reopen #13
+ml reopen #14
+ml reopen #15
+ml reopen #16
+ml reopen #17
+ml reopen #18 loss=-0.47482669047899423
+ml reopen #19
+ml reopen #20
+ml reopen #21
+ml reopen #22
+ml reopen #23
+ml reopen #24
+ml reopen #25
+ml reopen #26
+ml reopen #27
+ml reopen #28
+ml reopen #29
+ml reopen #30
+inside plot state = ml
+
+227.9 minutes in total for ml
+
+mz reopen #1 loss=-0.4708237017169149
+mz reopen #2 loss=-0.4727498228088057
+mz reopen #3
+mz reopen #4 loss=-0.47453447056026615
+mz reopen #5
+mz reopen #6
+mz reopen #7
+mz reopen #8
+mz reopen #9
+mz reopen #10
+mz reopen #11
+mz reopen #12
+mz reopen #13 loss=-0.4745345372567317
+mz reopen #14
+mz reopen #15
+mz reopen #16
+mz reopen #17
+mz reopen #18
+mz reopen #19 loss=-0.4745345895942165
+mz reopen #20
+mz reopen #21
+mz reopen #22
+mz reopen #23
+mz reopen #24
+mz reopen #25
+mz reopen #26
+mz reopen #27
+mz reopen #28
+mz reopen #29
+mz reopen #30
+inside plot state = mz
+
+236.5 minutes in total for mz
+
+br reopen #1 loss=-0.6877912105213959
+br reopen #2
+br reopen #3 loss=-0.6877986373925643
+br reopen #4 loss=-0.7011742957274162
+br reopen #5
+br reopen #6
+br reopen #7
+br reopen #8
+br reopen #9
+br reopen #10
+br reopen #11
+br reopen #12 loss=-0.7078546246892653
+br reopen #13
+br reopen #14
+br reopen #15
+br reopen #16
+br reopen #17
+br reopen #18
+br reopen #19
+br reopen #20
+br reopen #21
+br reopen #22
+br reopen #23
+br reopen #24
+br reopen #25
+br reopen #26
+br reopen #27
+br reopen #28
+br reopen #29
+br reopen #30
+inside plot state = br
+
+232.0 minutes in total for br
+
+py reopen #1 loss=-0.7359227995156361
+py reopen #2 loss=-0.7359227995174069
+py reopen #3
+py reopen #4
+py reopen #5 loss=-0.7359227995176737
+py reopen #6
+py reopen #7
+py reopen #8
+py reopen #9
+py reopen #10
+py reopen #11
+py reopen #12
+py reopen #13
+py reopen #14
+py reopen #15
+py reopen #16 loss=-0.7359227995177683
+py reopen #17
+py reopen #18
+py reopen #19
+py reopen #20
+py reopen #21
+py reopen #22
+py reopen #23
+py reopen #24
+py reopen #25
+py reopen #26
+py reopen #27
+py reopen #28
+py reopen #29
+py reopen #30
+inside plot state = py
+
+233.9 minutes in total for py
+
+rj reopen #1 loss=-0.8512358559218101
+rj reopen #2 loss=-0.8512979743351997
+rj reopen #3
+rj reopen #4 loss=-0.8512980438653602
+rj reopen #5 loss=-0.8512980503410028
+rj reopen #6
+rj reopen #7
+rj reopen #8
+rj reopen #9
+rj reopen #10
+rj reopen #11
+rj reopen #12
+rj reopen #13
+rj reopen #14
+rj reopen #15
+rj reopen #16
+rj reopen #17
+rj reopen #18
+rj reopen #19
+rj reopen #20
+rj reopen #21
+rj reopen #22
+rj reopen #23
+rj reopen #24
+rj reopen #25
+rj reopen #26
+rj reopen #27
+rj reopen #28
+rj reopen #29
+rj reopen #30
+inside plot state = rj
+
+229.4 minutes in total for rj
+
+jh reopen #1 loss=-0.7853841118667211
+jh reopen #2 loss=-0.7853841140023082
+jh reopen #3
+jh reopen #4 loss=-0.7853841140067841
+jh reopen #5
+jh reopen #6
+jh reopen #7 loss=-0.7853841140256421
+jh reopen #8
+jh reopen #9
+jh reopen #10
+jh reopen #11
+jh reopen #12
+jh reopen #13
+jh reopen #14
+jh reopen #15
+jh reopen #16
+jh reopen #17
+jh reopen #18
+jh reopen #19
+jh reopen #20
+jh reopen #21
+jh reopen #22
+jh reopen #23
+jh reopen #24 loss=-0.7853841140307286
+jh reopen #25
+jh reopen #26
+jh reopen #27
+jh reopen #28
+jh reopen #29
+jh reopen #30
+inside plot state = jh
+
+241.3 minutes in total for jh
+
+dn_dd reopen #1 loss=-0.5160371932154121
+dn_dd reopen #2 loss=-0.5160852318835079
+dn_dd reopen #3
+dn_dd reopen #4
+dn_dd reopen #5
+dn_dd reopen #6
+dn_dd reopen #7
+dn_dd reopen #8
+dn_dd reopen #9
+dn_dd reopen #10
+dn_dd reopen #11
+dn_dd reopen #12
+dn_dd reopen #13
+dn_dd reopen #14
+dn_dd reopen #15
+dn_dd reopen #16
+dn_dd reopen #17
+dn_dd reopen #18 loss=-0.516085520338991
+dn_dd reopen #19 loss=-0.5160859857293769
+dn_dd reopen #20
+dn_dd reopen #21
+dn_dd reopen #22
+dn_dd reopen #23 loss=-0.5160860048731986
+dn_dd reopen #24 loss=-0.5160860866304102
+dn_dd reopen #25
+dn_dd reopen #26
+dn_dd reopen #27
+dn_dd reopen #28
+dn_dd reopen #29
+dn_dd reopen #30
+inside plot state = dn_dd
+
+241.4 minutes in total for dn_dd
+
+or reopen #1 loss=-0.6633861012120278
+or reopen #2 loss=-0.6633879501612777
+or reopen #3
+or reopen #4
+or reopen #5 loss=-0.6633886869457762
+or reopen #6
+or reopen #7
+or reopen #8
+or reopen #9
+or reopen #10
+or reopen #11
+or reopen #12
+or reopen #13
+or reopen #14
+or reopen #15
+or reopen #16
+or reopen #17
+or reopen #18
+or reopen #19
+or reopen #20
+or reopen #21
+or reopen #22
+or reopen #23
+or reopen #24 loss=-0.6633887196208034
+or reopen #25
+or reopen #26
+or reopen #27
+or reopen #28
+or reopen #29
+or reopen #30
+inside plot state = or
+
+245.6 minutes in total for or
+
+ap reopen #1 loss=-0.598899591336474
+ap reopen #2
+ap reopen #3
+ap reopen #4
+ap reopen #5
+ap reopen #6
+ap reopen #7
+ap reopen #8
+ap reopen #9
+ap reopen #10 loss=-0.5988995913365281
+ap reopen #11
+ap reopen #12
+ap reopen #13
+ap reopen #14
+ap reopen #15
+ap reopen #16
+ap reopen #17
+ap reopen #18
+ap reopen #19
+ap reopen #20
+ap reopen #21
+ap reopen #22
+ap reopen #23
+ap reopen #24
+ap reopen #25
+ap reopen #26
+ap reopen #27
+ap reopen #28
+ap reopen #29
+ap reopen #30
+inside plot state = ap
+
+223.0 minutes in total for ap
+
+ld reopen #1 loss=-0.510807785143515
+ld reopen #2 loss=-0.5108077851557101
+ld reopen #3
+ld reopen #4
+ld reopen #5
+ld reopen #6 loss=-0.5108077852369496
+ld reopen #7
+ld reopen #8
+ld reopen #9
+ld reopen #10 loss=-0.5108077852786953
+ld reopen #11
+ld reopen #12
+ld reopen #13
+ld reopen #14
+ld reopen #15
+ld reopen #16
+ld reopen #17
+ld reopen #18
+ld reopen #19
+ld reopen #20
+ld reopen #21
+ld reopen #22
+ld reopen #23
+ld reopen #24
+ld reopen #25
+ld reopen #26
+ld reopen #27
+ld reopen #28
+ld reopen #29
+ld reopen #30
+inside plot state = ld
+
+246.4 minutes in total for ld
+
+mp reopen #1 loss=-0.8269619344516447
+mp reopen #2 loss=-0.8269917601179747
+mp reopen #3
+mp reopen #4
+mp reopen #5
+mp reopen #6
+mp reopen #7
+mp reopen #8
+mp reopen #9
+mp reopen #10
+mp reopen #11
+mp reopen #12
+mp reopen #13 loss=-0.8269917601354662
+mp reopen #14
+mp reopen #15
+mp reopen #16
+mp reopen #17
+mp reopen #18
+mp reopen #19
+mp reopen #20
+mp reopen #21
+mp reopen #22
+mp reopen #23
+mp reopen #24
+mp reopen #25
+mp reopen #26
+mp reopen #27
+mp reopen #28
+mp reopen #29
+mp reopen #30
+inside plot state = mp
+
+247.0 minutes in total for mp
+
+ut reopen #1 loss=-0.7562799401727932
+ut reopen #2 loss=-0.7563343190335341
+ut reopen #3
+ut reopen #4
+ut reopen #5 loss=-0.756334543695747
+ut reopen #6
+ut reopen #7
+ut reopen #8
+ut reopen #9
+ut reopen #10
+ut reopen #11
+ut reopen #12
+ut reopen #13
+ut reopen #14
+ut reopen #15
+ut reopen #16 loss=-0.7563345774302177
+ut reopen #17
+ut reopen #18
+ut reopen #19
+ut reopen #20
+ut reopen #21
+ut reopen #22
+ut reopen #23
+ut reopen #24
+ut reopen #25
+ut reopen #26
+ut reopen #27
+ut reopen #28
+ut reopen #29
+ut reopen #30
+inside plot state = ut
+
+225.7 minutes in total for ut
+
+wb reopen #1 loss=-0.9373146551417819
+wb reopen #2 loss=-0.937323901710434
+wb reopen #3
+wb reopen #4 loss=-0.9373239017105932
+wb reopen #5
+wb reopen #6
+wb reopen #7
+wb reopen #8
+wb reopen #9
+wb reopen #10
+wb reopen #11
+wb reopen #12
+wb reopen #13
+wb reopen #14 loss=-0.9373239017109913
+wb reopen #15
+wb reopen #16
+wb reopen #17 loss=-0.9373239017111157
+wb reopen #18
+wb reopen #19 loss=-0.9373239017112808
+wb reopen #20
+wb reopen #21 loss=-0.9373239017119478
+wb reopen #22
+wb reopen #23
+wb reopen #24
+wb reopen #25
+wb reopen #26
+wb reopen #27
+wb reopen #28
+wb reopen #29
+wb reopen #30
+inside plot state = wb
+
+248.7 minutes in total for wb
+
+up reopen #1 loss=-0.7549752015939701
+up reopen #2 loss=-0.7553794729899405
+up reopen #3 loss=-0.7554793318499183
+up reopen #4 loss=-0.7554799350148719
+up reopen #5
+up reopen #6 loss=-0.7555003606842272
+up reopen #7
+up reopen #8
+up reopen #9
+up reopen #10
+up reopen #11
+up reopen #12
+up reopen #13
+up reopen #14
+up reopen #15
+up reopen #16
+up reopen #17
+up reopen #18
+up reopen #19
+up reopen #20
+up reopen #21
+up reopen #22
+up reopen #23
+up reopen #24 loss=-0.7555027847941629
+up reopen #25
+up reopen #26
+up reopen #27
+up reopen #28
+up reopen #29
+up reopen #30
+inside plot state = up
+
+248.1 minutes in total for up
+
+kl reopen #1 loss=-0.6394166552108713
+kl reopen #2 loss=-0.640269480926106
+kl reopen #3 loss=-0.6407412119461448
+kl reopen #4 loss=-0.6412451382207536
+kl reopen #5
+kl reopen #6
+kl reopen #7
+kl reopen #8
+kl reopen #9 loss=-0.6412451382210638
+kl reopen #10
+kl reopen #11
+kl reopen #12
+kl reopen #13
+kl reopen #14
+kl reopen #15
+kl reopen #16
+kl reopen #17
+kl reopen #18
+kl reopen #19
+kl reopen #20
+kl reopen #21 loss=-0.6412451382210723
+kl reopen #22
+kl reopen #23
+kl reopen #24
+kl reopen #25
+kl reopen #26
+kl reopen #27
+kl reopen #28
+kl reopen #29
+kl reopen #30
+inside plot state = kl
+
+237.6 minutes in total for kl
+
+jk reopen #1 loss=-0.9218920539085141
+jk reopen #2
+jk reopen #3
+jk reopen #4 loss=-0.9218921637742431
+jk reopen #5
+jk reopen #6
+jk reopen #7
+jk reopen #8
+jk reopen #9
+jk reopen #10
+jk reopen #11
+jk reopen #12
+jk reopen #13
+jk reopen #14
+jk reopen #15
+jk reopen #16
+jk reopen #17
+jk reopen #18
+jk reopen #19
+jk reopen #20
+jk reopen #21
+jk reopen #22
+jk reopen #23
+jk reopen #24
+jk reopen #25
+jk reopen #26
+jk reopen #27
+jk reopen #28 loss=-0.921892165870754
+jk reopen #29
+jk reopen #30
+inside plot state = jk
+
+248.2 minutes in total for jk
+
+pb reopen #1 loss=-0.8335092591857534
+pb reopen #2 loss=-0.8335796450592234
+pb reopen #3 loss=-0.833579645374989
+pb reopen #4
+pb reopen #5 loss=-0.8335796454784804
+pb reopen #6
+pb reopen #7
+pb reopen #8
+pb reopen #9
+pb reopen #10
+pb reopen #11
+pb reopen #12
+pb reopen #13
+pb reopen #14
+pb reopen #15
+pb reopen #16
+pb reopen #17
+pb reopen #18 loss=-0.8335796454793536
+pb reopen #19
+pb reopen #20 loss=-0.833579645482994
+pb reopen #21
+pb reopen #22
+pb reopen #23
+pb reopen #24
+pb reopen #25
+pb reopen #26
+pb reopen #27
+pb reopen #28
+pb reopen #29
+pb reopen #30
+inside plot state = pb
+
+250.7 minutes in total for pb
+
+as reopen #1 loss=-0.7881432462500119
+as reopen #2 loss=-0.7883218852713622
+as reopen #3
+as reopen #4
+as reopen #5
+as reopen #6
+as reopen #7 loss=-0.7883408013351704
+as reopen #8
+as reopen #9
+as reopen #10
+as reopen #11
+as reopen #12 loss=-0.7883409586390736
+as reopen #13
+as reopen #14
+as reopen #15
+as reopen #16
+as reopen #17
+as reopen #18
+as reopen #19
+as reopen #20
+as reopen #21
+as reopen #22
+as reopen #23
+as reopen #24
+as reopen #25
+as reopen #26
+as reopen #27
+as reopen #28
+as reopen #29
+as reopen #30
+inside plot state = as
+
+250.2 minutes in total for as
+
+ka reopen #1 loss=-0.7970692673930764
+ka reopen #2
+ka reopen #3
+ka reopen #4
+ka reopen #5 loss=-0.7970701816264667
+ka reopen #6 loss=-0.7970702071005678
+ka reopen #7
+ka reopen #8
+ka reopen #9
+ka reopen #10
+ka reopen #11 loss=-0.797070213365686
+ka reopen #12
+ka reopen #13
+ka reopen #14
+ka reopen #15
+ka reopen #16
+ka reopen #17
+ka reopen #18
+ka reopen #19
+ka reopen #20
+ka reopen #21
+ka reopen #22
+ka reopen #23
+ka reopen #24
+ka reopen #25
+ka reopen #26
+ka reopen #27
+ka reopen #28
+ka reopen #29
+ka reopen #30
+inside plot state = ka
+
+249.6 minutes in total for ka
+
+tg reopen #1 loss=-0.923590631075217
+tg reopen #2 loss=-0.9236901290794861
+tg reopen #3
+tg reopen #4
+tg reopen #5
+tg reopen #6
+tg reopen #7
+tg reopen #8
+tg reopen #9
+tg reopen #10
+tg reopen #11
+tg reopen #12
+tg reopen #13
+tg reopen #14
+tg reopen #15
+tg reopen #16
+tg reopen #17
+tg reopen #18
+tg reopen #19
+tg reopen #20
+tg reopen #21
+tg reopen #22
+tg reopen #23
+tg reopen #24
+tg reopen #25
+tg reopen #26
+tg reopen #27 loss=-0.9236903547021502
+tg reopen #28
+tg reopen #29
+tg reopen #30
+inside plot state = tg
+
+251.4 minutes in total for tg
+
+mn reopen #1 loss=-0.5021688338999434
+mn reopen #2 loss=-0.5021688339011563
+mn reopen #3
+mn reopen #4 loss=-0.5021688339016874
+mn reopen #5
+mn reopen #6
+mn reopen #7
+mn reopen #8
+mn reopen #9
+mn reopen #10 loss=-0.5021688339018111
+mn reopen #11 loss=-0.5021688339018218
+mn reopen #12 loss=-0.5021688339018389
+mn reopen #13
+mn reopen #14
+mn reopen #15
+mn reopen #16
+mn reopen #17
+mn reopen #18
+mn reopen #19
+mn reopen #20
+mn reopen #21
+mn reopen #22
+mn reopen #23
+mn reopen #24
+mn reopen #25
+mn reopen #26
+mn reopen #27
+mn reopen #28
+mn reopen #29
+mn reopen #30 loss=-0.5021688339018511
+inside plot state = mn
+
+251.2 minutes in total for mn
+
+ct reopen #1 loss=-0.817711407709162
+ct reopen #2 loss=-0.81771148246049
+ct reopen #3 loss=-0.817711497029013
+ct reopen #4
+ct reopen #5
+ct reopen #6
+ct reopen #7
+ct reopen #8
+ct reopen #9
+ct reopen #10
+ct reopen #11
+ct reopen #12
+ct reopen #13
+ct reopen #14
+ct reopen #15
+ct reopen #16 loss=-0.8177114980505147
+ct reopen #17
+ct reopen #18
+ct reopen #19
+ct reopen #20
+ct reopen #21
+ct reopen #22
+ct reopen #23
+ct reopen #24
+ct reopen #25
+ct reopen #26
+ct reopen #27
+ct reopen #28
+ct reopen #29
+ct reopen #30
+inside plot state = ct
+
+252.6 minutes in total for ct
+
+mh reopen #1 loss=-0.6798639619861115
+mh reopen #2 loss=-0.6798639619899683
+mh reopen #3 loss=-0.6798751781712569
+mh reopen #4
+mh reopen #5
+mh reopen #6
+mh reopen #7
+mh reopen #8
+mh reopen #9
+mh reopen #10
+mh reopen #11 loss=-0.6798751781749373
+mh reopen #12
+mh reopen #13
+mh reopen #14
+mh reopen #15
+mh reopen #16
+mh reopen #17
+mh reopen #18
+mh reopen #19
+mh reopen #20
+mh reopen #21 loss=-0.6798751781755764
+mh reopen #22
+mh reopen #23
+mh reopen #24
+mh reopen #25
+mh reopen #26
+mh reopen #27
+mh reopen #28
+mh reopen #29
+mh reopen #30
+inside plot state = mh
+
+251.3 minutes in total for mh
+
+sk reopen #1 loss=-0.5058704148636063
+sk reopen #2 loss=-0.506511915578734
+sk reopen #3 loss=-0.5065119156460722
+sk reopen #4 loss=-0.5065119156492415
+sk reopen #5
+sk reopen #6
+sk reopen #7 loss=-0.5065119156493456
+sk reopen #8
+sk reopen #9
+sk reopen #10
+sk reopen #11
+sk reopen #12
+sk reopen #13
+sk reopen #14
+sk reopen #15
+sk reopen #16
+sk reopen #17 loss=-0.5065119156494623
+sk reopen #18
+sk reopen #19
+sk reopen #20
+sk reopen #21
+sk reopen #22 loss=-0.5065119156494762
+sk reopen #23
+sk reopen #24
+sk reopen #25
+sk reopen #26
+sk reopen #27
+sk reopen #28
+sk reopen #29
+sk reopen #30
+inside plot state = sk
+
+246.5 minutes in total for sk
+
+ar reopen #1 loss=-0.5155384273646112
+ar reopen #2
+ar reopen #3 loss=-0.515538429465559
+ar reopen #4 loss=-0.5155384297206091
+ar reopen #5
+ar reopen #6
+ar reopen #7 loss=-0.5155384302473955
+ar reopen #8 loss=-0.5155384303534131
+ar reopen #9 loss=-0.5155384310755102
+ar reopen #10
+ar reopen #11
+ar reopen #12
+ar reopen #13
+ar reopen #14
+ar reopen #15
+ar reopen #16
+ar reopen #17 loss=-0.515538431120882
+ar reopen #18
+ar reopen #19 loss=-0.5155384317207601
+ar reopen #20
+ar reopen #21
+ar reopen #22 loss=-0.5155384324312484
+ar reopen #23
+ar reopen #24
+ar reopen #25
+ar reopen #26
+ar reopen #27
+ar reopen #28
+ar reopen #29
+ar reopen #30
+inside plot state = ar
+
+251.6 minutes in total for ar
+
+nl reopen #1 loss=-0.590396717415139
+nl reopen #2
+nl reopen #3
+nl reopen #4
+nl reopen #5
+nl reopen #6
+nl reopen #7
+nl reopen #8 loss=-0.5903967174152156
+nl reopen #9
+nl reopen #10
+nl reopen #11
+nl reopen #12
+nl reopen #13
+nl reopen #14
+nl reopen #15
+nl reopen #16
+nl reopen #17
+nl reopen #18
+nl reopen #19 loss=-0.5903967174152475
+nl reopen #20
+nl reopen #21
+nl reopen #22
+nl reopen #23
+nl reopen #24
+nl reopen #25
+nl reopen #26
+nl reopen #27
+nl reopen #28
+nl reopen #29
+nl reopen #30
+inside plot state = nl
+
+250.9 minutes in total for nl
+
+tr reopen #1 loss=-0.430852298305644
+tr reopen #2 loss=-0.4308779282606988
+tr reopen #3 loss=-0.43091101640273394
+tr reopen #4
+tr reopen #5 loss=-0.4309110261190445
+tr reopen #6
+tr reopen #7
+tr reopen #8
+tr reopen #9
+tr reopen #10
+tr reopen #11
+tr reopen #12
+tr reopen #13
+tr reopen #14
+tr reopen #15
+tr reopen #16
+tr reopen #17
+tr reopen #18
+tr reopen #19
+tr reopen #20 loss=-0.43091104295764593
+tr reopen #21
+tr reopen #22
+tr reopen #23
+tr reopen #24
+tr reopen #25
+tr reopen #26
+tr reopen #27
+tr reopen #28
+tr reopen #29
+tr reopen #30
+inside plot state = tr
+
+251.7 minutes in total for tr
+
+tn reopen #1 loss=-0.905124531509908
+tn reopen #2 loss=-0.905219974556013
+tn reopen #3
+tn reopen #4
+tn reopen #5 loss=-0.9052199745585118
+tn reopen #6
+tn reopen #7
+tn reopen #8
+tn reopen #9
+tn reopen #10
+tn reopen #11
+tn reopen #12
+tn reopen #13
+tn reopen #14
+tn reopen #15
+tn reopen #16
+tn reopen #17
+tn reopen #18 loss=-0.9052199745596844
+tn reopen #19
+tn reopen #20
+tn reopen #21 loss=-0.9052199745619686
+tn reopen #22
+tn reopen #23
+tn reopen #24
+tn reopen #25
+tn reopen #26
+tn reopen #27
+tn reopen #28
+tn reopen #29
+tn reopen #30
+inside plot state = tn
+
+249.3 minutes in total for tn
+
+la reopen #1 loss=-0.8190180748831339
+la reopen #2
+la reopen #3 loss=-0.8190180748871413
+la reopen #4
+la reopen #5
+la reopen #6
+la reopen #7
+la reopen #8
+la reopen #9
+la reopen #10
+la reopen #11
+la reopen #12
+la reopen #13 loss=-0.8190180748879057
+la reopen #14
+la reopen #15
+la reopen #16
+la reopen #17
+la reopen #18
+la reopen #19
+la reopen #20
+la reopen #21 loss=-0.8190180748879275
+la reopen #22
+la reopen #23
+la reopen #24
+la reopen #25
+la reopen #26
+la reopen #27
+la reopen #28
+la reopen #29
+la reopen #30
+inside plot state = la
+
+252.9 minutes in total for la
+
+252.879 minutes for all states ending on 2021-12-15
