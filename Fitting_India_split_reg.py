@@ -126,8 +126,8 @@ VAC_EFF_OM = 0.5  # Two values to be used 0.5 and 0.75
 # meta-analysis,
 # International Journal of Infectious Diseases, Volume 116, 2022, Pages 59-67, ISSN 1201-9712,
 # https://doi.org/10.1016/j.ijid.2021.12.353.
-ANTIBODY_RATIO = 0.40
-# ANTIBODY_RATIO = 0.20
+# ANTIBODY_RATIO = 0.40
+ANTIBODY_RATIO = 0.20
 
 # Multiplier on beta for Omicron variant-obtained from fitting the two different variants in South Africa
 beta_om_fac = 1.7
@@ -3798,8 +3798,8 @@ def initial_fitting_and_error():
     # global states
     # states_global = states.copy()
     init_end_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
-    init_paths = [f'india/T{num_threads}_newRange_init_{init_end_date}' for init_end_date in init_end_dates]
-    error_path = 'india/init_error_newRange'
+    init_paths = [f'AB/T{num_threads}_init_{init_end_date}' for init_end_date in init_end_dates]
+    error_path = 'AB/init_error_newRange'
 
     for init_end_date, init_path in zip(init_end_dates, init_paths):
         # if init_end_date == init_end_dates[0]:
