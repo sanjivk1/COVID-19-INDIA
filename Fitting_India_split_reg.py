@@ -3824,9 +3824,9 @@ def full_fitting_and_error():
 
 
 def main():
-    # initial_fitting_and_error()
+    initial_fitting_and_error()
 
-    full_fitting_and_error()
+    # full_fitting_and_error()
 
     # compareVacRatesExtended()
 
