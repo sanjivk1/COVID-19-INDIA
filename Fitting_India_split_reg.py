@@ -911,7 +911,7 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     h1 = point[12]
     Hiding_init1 = point[13]
     if eta * (1 + Hiding_init1) > 1:
-        return 10
+        return 10000
 
     # prepare the initial conditions
     S = [n_0 * eta]
@@ -947,7 +947,7 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
                                    v_eff2, releases)
 
     if not result:
-        return 1000
+        return 10000
 
     # prepare the geometric weightings
     size1 = reopen_day1
@@ -1129,11 +1129,12 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
     size = len(confirmed)
     c_max = 0
     min_loss = 10000
-
+    num_fails = 0
+    total_trial = 0
     # reopen_day1_gov is the government announced reopening date. we try all dates within one week after it to start the
     # actual reopening process
     for reopen_day1 in range(reopen_day1_gov, reopen_day1_gov + 8):
-
+        total_trial += 1
         # try different c1 values within the range
         for c1 in np.arange(c1_range[0], c1_range[1], 0.01):
 
@@ -1169,7 +1170,8 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
                                        h1_range,
                                        Hiding_init1_range])
             current_loss = loss_init(optimal.x, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1)
-
+            if current_loss == 10000:
+                num_fails += 1
             # record the parameters if the loss function is better
             if current_loss < min_loss:
                 min_loss = current_loss
@@ -1189,7 +1191,9 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
                 I_initial = optimal.x[11]
                 h1 = optimal.x[12]
                 Hiding_init1 = optimal.x[13]
-
+    print(f'fit init #{thread} {state} {num_fails}/{total_trial} fails')
+    if min_loss == 10000:
+        print(f'fit init {state} #{thread} failed')
     # prepare the initial conditions
     c1 = c_max
     reopen_day1 = reopen_day1_best
