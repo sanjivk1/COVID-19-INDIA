@@ -3827,8 +3827,27 @@ def full_fitting_and_error():
     return
 
 
+def fail_count():
+    num_fail = 0
+    num_trial = 0
+    with open('out_reg.txt', 'r')as file:
+        # lines = file.readline()
+        for line in file:
+            if 'fails' not in line:
+                continue
+            # print(line)
+            num_trial += 160
+            cur_fail = line.split(' ')[-2]
+            cur_fail = int(cur_fail.split('/')[0])
+            num_fail += cur_fail
+
+    print(f'failure rate {num_fail * 100 / num_trial:.2f}%')
+    return
+
+
 def main():
-    initial_fitting_and_error()
+    # initial_fitting_and_error()
+    fail_count()
 
     # full_fitting_and_error()
 
