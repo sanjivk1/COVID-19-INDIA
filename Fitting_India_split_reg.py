@@ -3831,7 +3831,6 @@ def fail_count():
     num_fail = 0
     num_trial = 0
     with open('out_reg.txt', 'r')as file:
-        # lines = file.readline()
         for line in file:
             if 'fails' not in line:
                 continue
