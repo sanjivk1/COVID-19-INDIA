@@ -914,8 +914,8 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     I_initial = point[11]
     h1 = point[12]
     Hiding_init1 = point[13]
-    if eta * (1 + Hiding_init1) > 1:
-        return 10
+    # if eta * (1 + Hiding_init1) > 1:
+    #     return 10
 
     # prepare the initial conditions
     S = [n_0 * eta]
@@ -1018,8 +1018,8 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
      reopen_day1, metric_antibody] = para_init
 
-    if eta * (1 + Hiding_init1 + Hiding_init2) > 1:
-        return 10
+    # if eta * (1 + Hiding_init1 + Hiding_init2) > 1:
+    #     return 10
 
     # prepare the initial conditions
     S = [n_0 * eta]
