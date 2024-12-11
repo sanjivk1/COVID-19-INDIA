@@ -3648,14 +3648,14 @@ def save_para_all_init(fitting_folder):
 def init_extension_error(sim_dates, sim_paths, error_path):
     if not os.path.exists(error_path):
         os.makedirs(error_path)
-    cols = ['Fitting Date', '1 week', '2 weeks', '3 weeks', '4 weeks']
+    cols = ['Fitting Date', '1 week', '2 weeks', '3 weeks', '4 weeks', 'week 1', 'week 2', 'week 3', 'week 4']
     df_G = pd.DataFrame(columns=cols)
     df_D = pd.DataFrame(columns=cols)
 
     for sim_date, sim_path in zip(sim_dates, sim_paths):
-        dG_err, dD_err = extend_all_init(sim_date, sim_path, error_path)
-        df_G.loc[len(df_G)] = [sim_date] + dG_err
-        df_D.loc[len(df_D)] = [sim_date] + dD_err
+        dG_err, dD_err, dGW_err, dDW_err = extend_all_init(sim_date, sim_path, error_path)
+        df_G.loc[len(df_G)] = [sim_date] + dG_err + dGW_err
+        df_D.loc[len(df_D)] = [sim_date] + dD_err + dDW_err
 
     df_G.to_csv(f'{error_path}/G_error.csv', index=False)
     df_D.to_csv(f'{error_path}/D_error.csv', index=False)
@@ -3710,15 +3710,23 @@ def extend_all_init(end_date, sim_path, error_path):
     ax2.set_xlim(days_full[0], days_full[-1])
     fig.autofmt_xdate()
     fig.savefig(f'{error_path}/{end_date}.png', bbox_inches="tight")
-    dG_err = [np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-21])]),
+    dGW_err = [np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-21])]),
               np.mean([abs(x - y) / y for x, y in zip(dG[-21:-14], dConfirmed[-21:-14])]),
               np.mean([abs(x - y) / y for x, y in zip(dG[-14:-7], dConfirmed[-14:-7])]),
               np.mean([abs(x - y) / y for x, y in zip(dG[-7:], dConfirmed[-7:])])]
-    dD_err = [np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:-21])]),
+    dDW_err = [np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:-21])]),
               np.mean([abs(x - y) / y for x, y in zip(dD[-21:-14], dDeath[-21:-14])]),
               np.mean([abs(x - y) / y for x, y in zip(dD[-14:-7], dDeath[-14:-7])]),
               np.mean([abs(x - y) / y for x, y in zip(dD[-7:], dDeath[-7:])])]
-    return dG_err, dD_err
+    dG_err = [np.mean([abs(x - y) / y for x, y in zip(dG[-28:-21], dConfirmed[-28:-21])]),
+              np.mean([abs(x - y) / y for x, y in zip(dG[-28:-14], dConfirmed[-28:-14])]),
+              np.mean([abs(x - y) / y for x, y in zip(dG[-28:-7], dConfirmed[-28:-7])]),
+              np.mean([abs(x - y) / y for x, y in zip(dG[-28:], dConfirmed[-28:])])]
+    dD_err = [np.mean([abs(x - y) / y for x, y in zip(dD[-28:-21], dDeath[-28:-21])]),
+              np.mean([abs(x - y) / y for x, y in zip(dD[-28:-14], dDeath[-28:-14])]),
+              np.mean([abs(x - y) / y for x, y in zip(dD[-28:-7], dDeath[-28:-7])]),
+              np.mean([abs(x - y) / y for x, y in zip(dD[-28:], dDeath[-28:])])]
+    return dG_err, dD_err, dGW_err, dDW_err
 
 
 def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path):
