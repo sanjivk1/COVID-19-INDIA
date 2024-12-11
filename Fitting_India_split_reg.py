@@ -192,6 +192,9 @@ num_para = 14
 start_dev = 0
 HIDING_DELAY = 360  # Set it to 360 to remove lockdown. Not used in the paper
 
+# initial fitting only
+INIT_FITTING = False
+
 
 def simulate_vac(size, S, E, I, A, IH, IN, D, R, G, H, beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1,
                  n_0, vaccine_speeds, vac_period1, vac_period2, vac_eff1, vac_eff2, releases):
@@ -1001,7 +1004,10 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     # para_er = 0
     para_er = bound_range(point)
     # final value of the loss function
-    return -(0.65 * metricf0 + 0.25 * metricf1 + 0.10 * metric_antibody) + para_er
+    if INIT_FITTING:
+        return -(0.7 * metricf0 + 0.3 * metricf1) + para_er
+    else:
+        return -(0.65 * metricf0 + 0.25 * metricf1 + 0.10 * metric_antibody) + para_er
     # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
     # return -(0.92 * metricf0 + 0.05 * metricf1 + 0.03 * metric_antibody) + para_er
     # return -(0.8 * metricf0 + 0.2 * metricf1) + para_er
@@ -3801,17 +3807,13 @@ def initial_fitting_and_error():
     # global states
     # states_global = states.copy()
     init_end_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
-    init_paths = [f'india/T{num_threads}_newRange_init_{init_end_date}' for init_end_date in init_end_dates]
-    error_path = 'india/init_error_newRange'
+    init_paths = [f'india/init_only/T{num_threads}_init_{init_end_date}' for init_end_date in init_end_dates]
+    error_path = 'india/init_only/init_error'
+
+    global INIT_FITTING
+    INIT_FITTING = True
 
     for init_end_date, init_path in zip(init_end_dates, init_paths):
-        # if init_end_date == init_end_dates[0]:
-        #     states = ['an']
-        #     fit_all_init(init_end_date, init_path)
-        #     states = states_global
-        # else:
-        #     fit_all_init(init_end_date, init_path)
-
         fit_all_init(init_end_date, init_path)
         RMSE_all_init(init_end_date, init_path)
 
@@ -3827,9 +3829,9 @@ def full_fitting_and_error():
 
 
 def main():
-    # initial_fitting_and_error()
+    initial_fitting_and_error()
 
-    full_fitting_and_error()
+    # full_fitting_and_error()
 
     # compareVacRatesExtended()
 
