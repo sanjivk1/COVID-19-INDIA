@@ -3820,6 +3820,7 @@ def initial_fitting_and_error():
     error_path = 'india/init_only/init_error'
 
     global INIT_FITTING
+
     INIT_FITTING = True
 
     for init_end_date, init_path in zip(init_end_dates, init_paths):
