@@ -3814,8 +3814,7 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
 def initial_fitting_and_error():
     # global states
     # states_global = states.copy()
-    init_end_dates = ['2021-04-11']
-    # , '2021-04-18', '2021-04-24', '2021-04-30']
+    init_end_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
     init_paths = [f'india/init_only/T{num_threads}_init_{init_end_date}' for init_end_date in init_end_dates]
     error_path = 'india/init_only/init_error'
 
