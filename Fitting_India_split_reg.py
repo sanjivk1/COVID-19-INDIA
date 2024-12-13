@@ -1005,7 +1005,7 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     para_er = bound_range(point)
     # final value of the loss function
     if INIT_FITTING:
-        return -(0.75 * metricf0 + 0.25 * metricf1) + para_er
+        return -(0.90 * metricf0 + 0.10 * metricf1) + para_er
     else:
         return -(0.65 * metricf0 + 0.25 * metricf1 + 0.10 * metric_antibody) + para_er
     # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
@@ -3814,7 +3814,8 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
 def initial_fitting_and_error():
     # global states
     # states_global = states.copy()
-    init_end_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
+    init_end_dates = ['2021-04-11']
+    # , '2021-04-18', '2021-04-24', '2021-04-30']
     init_paths = [f'india/init_only/T{num_threads}_init_{init_end_date}' for init_end_date in init_end_dates]
     error_path = 'india/init_only/init_error'
 
