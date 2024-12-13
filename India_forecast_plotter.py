@@ -485,9 +485,8 @@ def make_confirmed():
 	return df
 
 
-def scenario_comparison():
+def scenario_comparison(path):
 	confirmed_df = make_confirmed()
-	path = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10'
 	csv_files = [
 		'india30_0_0.5.csv',
 		'india60_0_0.5.csv',
@@ -552,12 +551,13 @@ def scenario_comparison():
 
 
 def main():
-	plot_forecast()
-	plot_forecast_V2()
+	# plot_forecast()
+	# plot_forecast_V2()
 	# make_gif()
 	# make_mp4()
 	# forecast_accuracy()
-	scenario_comparison()
+	path = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10'
+	scenario_comparison(path)
 	return
 
 
