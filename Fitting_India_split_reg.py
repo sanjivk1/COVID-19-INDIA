@@ -114,12 +114,6 @@ v_eff2 = 0.8
 v_period3 = 120
 v_eff3 = 0.4
 
-# Lockdown parameter: 3 values used  0.15, 0.2 and 0.25  and 0 for no lockdown
-HIDING_FRACTION = 0
-
-# vaccine efficacy on Omicron
-VAC_EFF_OM = 0.5  # Two values to be used 0.5 and 0.75
-
 # average of the reported antibody ratio during the initial phase (ICMR survey reported 22% (urban areas-January) in
 # first wave
 # and 69% in July 2021 (second phase). Interpolated and averaged over fitting period in June (Feb-June: range of
@@ -190,7 +184,6 @@ fig_col = 3
 # not used in the paper
 num_para = 14
 start_dev = 0
-HIDING_DELAY = 360  # Set it to 360 to remove lockdown. Not used in the paper
 
 # initial fitting only
 INIT_FITTING = False
@@ -1861,7 +1854,8 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, sim_end
 
 
 def extend_release_allV2(
-        sim_enddate, sim_path, ext_path, ext_days, h3, Hiding_init3_range, reopen_date3, hiding_delay, hiding_frac):
+        sim_enddate, sim_path, ext_path, ext_days, h3, Hiding_init3_range, reopen_date3, hiding_delay, hiding_frac,
+        vac_eff_OM):
     """
     Simulate the forecast
     ext_days: number of days for the forecast after sim_enddate
@@ -1924,7 +1918,7 @@ def extend_release_allV2(
                 extend_state_split(state, 'india/indian_cases_confirmed_cases.csv',
                                    'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
                                    f'{sim_path}/{state}/para.csv', sim_enddate, data_enddate, ext_days,
-                                   h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac, VAC_EFF_OM)
+                                   h3, Hiding_init3, reopen_date3, boostVac, hiding_delay, hiding_frac, vac_eff_OM)
 
             if not state_results[state]:
                 # make the row of dates for the first state
@@ -2025,13 +2019,14 @@ def extend_release_allV2(
 
         # plot the forecast results
         fig_color = 'r' if Hiding_init3 == 0 else 'orange'
-        ax2.plot(days[1:len(India_dG)], [i / 1000 for i in India_dG[1:]], label=f'{round(Hiding_init3 * 100)}%',
+        ax2.plot(days[1:len(India_dG)], [i / 1000 for i in India_dG[1:]],
+                 label=f'{round(Hiding_init3 * 100)}%',
                  color=fig_color)
         ax3.plot(days[1:len(India_dG)], [(India_dG[i] + India_dG_Om[i]) / 1000 for i in range(1, len(India_dG))],
                  # label=f'{round(Hiding_init3 * 100)}%',
                  color=fig_color)
         if Hiding_init3 == 0:
-            ax3_peak = max([(India_dG[i] + India_dG_Om[i]) / 1000 for i in range(1, len(India_dG))])
+            ax3_peak = max([(India_dG[i] + India_dG_Om[i]) / 1000 for i in range(300, len(India_dG))])
             ax3.axhline(ax3_peak, color='grey', linestyle='--', label=f'peak={round(ax3_peak)}')
         ax1.plot(days[240:len(India_dG_Om)], [i / 1000 for i in India_dG_Om[240:]],
                  label=f'{round(Hiding_init3 * 100)}%',
@@ -2079,7 +2074,7 @@ def extend_release_allV2(
 
     # save the figure for India
     fig_India.savefig(
-        f'{ext_path}/India_{round(1 / h3)}_{HIDING_FRACTION}_{VAC_EFF_OM}.png', bbox_inches="tight")
+        f'{ext_path}/India_{round(1 / h3)}_{hiding_frac}_{vac_eff_OM}.png', bbox_inches="tight")
     plt.close(fig_India)
 
     # write the time series for India
@@ -2088,7 +2083,7 @@ def extend_release_allV2(
                     ['G0', 'G1', 'G2', 'G3', 'G4', 'D0', 'D1', 'D2', 'D3', 'D4', 'G', 'D', 'dG', 'dD', 'dG_Om']
                     * len(Hiding_init3_range))
     India_df.to_csv(
-        f'{ext_path}/india{round(1 / h3)}_{HIDING_FRACTION}_{VAC_EFF_OM}.csv', index=False)
+        f'{ext_path}/India_{round(1 / h3)}_{hiding_frac}_{vac_eff_OM}.csv', index=False)
 
     # write the time series for each state
     for state in states:
@@ -2100,18 +2095,15 @@ def extend_release_allV2(
         out_df.insert(0, 'series',
                       ['G0', 'G1', 'G2', 'G3', 'G4', 'D0', 'D1', 'D2', 'D3', 'D4', 'G', 'D', 'dG', 'dD', 'dG_Om']
                       * len(Hiding_init3_range))
-        out_df.to_csv(f'{state_ext_path}/{round(1 / h3)}.csv', index=False)
+        out_df.to_csv(f'{state_ext_path}/{round(1 / h3)}_{hiding_frac}_{vac_eff_OM}.csv', index=False)
 
     return
 
 
-def heatmap_all():
+def heatmap_all(sim_path):
     sim_date = fitting_enddate
-    # sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
-    sim_date = '2021-12-15'
-    sim_folder = f'india/T10_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
-
     Hiding_init3 = 0
+    hiding_delay = 23
     # release_speeds = [1 / i for i in range(30, 65, 5)]
     vac_eff_oms = [0.2, 0.3, 0.4, 0.5, 0.6, 0.7]
     hiding_fractions = [0.5, 0.4, 0.3, 0.2, 0.1, 0]
@@ -2120,8 +2112,8 @@ def heatmap_all():
     for vac_eff_om in vac_eff_oms:
         India_daily_peaks.append([])
         for hiding_fraction in hiding_fractions:
-            India_dG, days = extend_release_all_heatmap(sim_date, sim_folder, size_ext, Hiding_init3, reopen_date3,
-                                                        HIDING_DELAY, hiding_fraction, vac_eff_om)
+            India_dG, days = extend_release_all_heatmap(
+                sim_date, sim_path, size_ext, Hiding_init3, reopen_date3, hiding_delay, hiding_fraction, vac_eff_om)
             reopen_day3 = days.index(datetime.datetime.strptime(reopen_date3, '%Y-%m-%d'))
             India_dG = India_dG[reopen_day3:]
             # ax.plot(India_dG, label=f'{release_speed} {hiding_fraction}')
@@ -2130,7 +2122,7 @@ def heatmap_all():
     ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_fractions, yticklabels=vac_eff_oms,
                      cmap='autumn_r')
     ax.set(xlabel='Lockdown Percentage', ylabel='Vaccine Efficacy against Omicron', title='Peak Daily Infections')
-    plt.savefig(f'{sim_folder}/heatmap.png', bbox_inches='tight')
+    plt.savefig(f'{sim_path}/heatmap.png', bbox_inches='tight')
 
     fig = plt.figure()
     ax = fig.add_subplot()
@@ -2139,17 +2131,13 @@ def heatmap_all():
     ax.legend()
     ax.set_xlabel('Lockdown Percentage')
     ax.set_ylabel('Peak Daily Infections')
-    fig.savefig(f'{sim_folder}/peak_v_lockdown.png', bbox_inches='tight')
+    fig.savefig(f'{sim_path}/peak_v_lockdown.png', bbox_inches='tight')
 
     return
 
 
-def heatmap_all2():
+def heatmap_all2(sim_path):
     sim_date = fitting_enddate
-    # sim_folder = f'india/T{num_threads}_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
-    sim_date = '2021-12-15'
-    sim_folder = f'india/T10_fitting_split2C_{sim_date}_{reopen_date1}_{reopen_date2}'
-
     Hiding_init3 = 0
     # release_speeds = [1 / i for i in range(30, 65, 5)]
     vac_eff_oms = [0.2, 0.3, 0.4, 0.5, 0.6, 0.7]
@@ -2162,8 +2150,8 @@ def heatmap_all2():
     for hiding_fraction in hiding_fractions:
         India_daily_peaks.append([])
         for hiding_delay in hiding_delays:
-            India_dG, days = extend_release_all_heatmap(sim_date, sim_folder, size_ext, Hiding_init3, reopen_date3,
-                                                        hiding_delay, hiding_fraction, vac_eff_om)
+            India_dG, days = extend_release_all_heatmap(
+                sim_date, sim_path, size_ext, Hiding_init3, reopen_date3, hiding_delay, hiding_fraction, vac_eff_om)
             reopen_day3 = days.index(datetime.datetime.strptime(reopen_date3, '%Y-%m-%d'))
             India_dG = India_dG[reopen_day3:]
             # ax.plot(India_dG, label=f'{release_speed} {hiding_fraction}')
@@ -2172,16 +2160,16 @@ def heatmap_all2():
     ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_delays, yticklabels=hiding_fractions,
                      cmap='autumn_r')
     ax.set(xlabel='Lockdown Delay', ylabel='Lockdown Percentage', title='Peak Daily Infections')
-    plt.savefig(f'{sim_folder}/heatmap2.png', bbox_inches='tight')
+    plt.savefig(f'{sim_path}/heatmap2.png', bbox_inches='tight')
 
     fig = plt.figure()
     ax = fig.add_subplot()
     for i, hiding_fraction in enumerate(hiding_fractions):
-        ax.plot(hiding_delays, India_daily_peaks[i], label=f'Lockdown Percentage={hiding_fraction}')
+        ax.plot(hiding_delays, India_daily_peaks[i], label=f'Lockdown %={hiding_fraction}')
     ax.legend()
     ax.set_xlabel('Lockdown Delay')
     ax.set_ylabel('Peak Daily Infections')
-    fig.savefig(f'{sim_folder}/peak_v_delay.png', bbox_inches='tight')
+    fig.savefig(f'{sim_path}/peak_v_delay.png', bbox_inches='tight')
 
     return
 
@@ -2242,9 +2230,9 @@ def extend_release_all_heatmap(sim_enddate, sim_folder, ext_days, Hiding_init3, 
             India_dG = dG.copy()
             India_D = D.copy()
             India_dD = dD.copy()
-            India_confirmed = confirmed.copy()
+            India_confirmed = list(confirmed)
             India_d_confirmed = d_confirmed.copy()
-            India_death = death.copy()
+            India_death = list(death)
             India_d_death = d_death.copy()
 
             India_dG_Om = dG_Om.copy()
@@ -2263,9 +2251,9 @@ def extend_release_all_heatmap(sim_enddate, sim_folder, ext_days, Hiding_init3, 
             India_dG = [India_dG[i] + dG[i] for i in range(len(G))]
             India_D = [India_D[i] + D[i] for i in range(len(G))]
             India_dD = [India_dD[i] + dD[i] for i in range(len(G))]
-            India_confirmed = [India_confirmed[i] + confirmed[i] for i in range(len(confirmed))]
+            India_confirmed = [India_confirmed[i] + confirmed.iloc[i] for i in range(len(confirmed))]
             India_d_confirmed = [India_d_confirmed[i] + d_confirmed[i] for i in range(len(confirmed))]
-            India_death = [India_death[i] + death[i] for i in range(len(confirmed))]
+            India_death = [India_death[i] + death.iloc[i] for i in range(len(confirmed))]
             India_d_death = [India_d_death[i] + d_death[i] for i in range(len(confirmed))]
 
             India_dG_Om = [India_dG_Om[i] + dG_Om[i] for i in range(len(dG_Om))]
@@ -2663,36 +2651,33 @@ def compareVacRatesExtended(sim_path, ext_path):
 
 def Fig6_7(sim_date, sim_path, ext_path, Hiding_init3_range):
     # Figure 6 & 7:
-    # 30 and 60 days release, with vaccine efficacy 0.5 and 0.75. HIDING_FRACTION is 0
+    # 30 and 60 days release, with vaccine efficacy 0.5 and 0.75. hiding_fraction is 0
+    hiding_fraction = 0
     vaccine_efficacies_OM = [0.5, 0.75]
-    h3s = [1/30, 1/60]
-    global HIDING_FRACTION
-    HIDING_FRACTION = 0
-    global VAC_EFF_OM
-    VAC_EFF_OM = 0.5
+    h3s = [1 / 30, 1 / 60]
+    hiding_delay = 360  # set to 360 to disable lockdown
     global Y_LIM_UPPER
     Y_LIM_UPPER = 1250
-    for VAC_EFF_OM in vaccine_efficacies_OM:
+    for vac_eff_OM in vaccine_efficacies_OM:
         for h3 in h3s:
             extend_release_allV2(sim_date, sim_path, ext_path, size_ext, h3, Hiding_init3_range, reopen_date3,
-                                 HIDING_DELAY, HIDING_FRACTION)
+                                 hiding_delay, hiding_fraction, vac_eff_OM)
     return
 
 
 def Fig8_9(sim_date, sim_path, ext_path, Hiding_init3_range):
-    # Figure 6 & 7:
-    # 30 and 60 days release, with vaccine efficacy 0.5 and 0.75. HIDING_FRACTION is 0
+    # Figure 8 & 9:
+    # 30 days release, with vaccine efficacy 0.5 and 0.75. HIDING_FRACTION is 0.25, 0.2, 0.15
     hiding_fractions = [0.25, 0.2, 0.15]
     vaccine_efficacies_OM = [0.5, 0.75]
-    h3 = 1/30
-    global HIDING_FRACTION
-    global VAC_EFF_OM
+    h3 = 1 / 30
+    hiding_delay = 23  # from 12/16 to 1/8
     global Y_LIM_UPPER
-    Y_LIM_UPPER = 1250
-    for HIDING_FRACTION in hiding_fractions:
-        for VAC_EFF_OM in vaccine_efficacies_OM:
+    Y_LIM_UPPER = 650
+    for hiding_fraction in hiding_fractions:
+        for vac_eff_OM in vaccine_efficacies_OM:
             extend_release_allV2(sim_date, sim_path, ext_path, size_ext, h3, Hiding_init3_range, reopen_date3,
-                                 HIDING_DELAY, HIDING_FRACTION)
+                                 hiding_delay, hiding_fraction, vac_eff_OM)
 
     return
 
@@ -3332,8 +3317,7 @@ def box_all(sim_folder):
     return
 
 
-def grid_all(end_date):
-    path = f'india/T{num_threads}_fitting_split2C_{end_date}_{reopen_date1}_{reopen_date2}'
+def grid_all(path):
     fig = plt.figure(figsize=(16, 16))
     for i in range(len(states)):
         ax = fig.add_subplot(8, 5, i + 1)
@@ -3352,11 +3336,11 @@ def plot_state(state, ax, path):
     sim_df = pd.read_csv(f'{path}/{state}/sim.csv')
     dates = sim_df.columns[1:].tolist()
     G = sim_df[sim_df['series'] == 'G'].iloc[0, 1:]
-    dG = [G[i] - G[i - 1] for i in range(1, len(G))]
+    dG = [G.iloc[i] - G.iloc[i - 1] for i in range(1, len(G))]
     ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
     data_df = pd.read_csv(ConfirmFile)
     confirmed = data_df[data_df['state'] == state].iloc[0].loc[dates[0]:dates[-1]]
-    dconfirmed = [confirmed[i] - confirmed[i - 1] for i in range(1, len(confirmed))]
+    dconfirmed = [confirmed.iloc[i] - confirmed.iloc[i - 1] for i in range(1, len(confirmed))]
     dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in dates]
     ax.set_title(state_dict[state])
     ax.plot(dates[1:], dG, label='dG')
@@ -3881,16 +3865,17 @@ def main():
     # initial_fitting_and_error()
     # full_fitting_and_error(fitting_path)
 
-    compareVacRatesExtended(fitting_path, extension_path)
+    # compareVacRatesExtended(fitting_path, extension_path)
 
     # the following are routines related to plotting
-    # grid_all(fitting_enddate)
-    # dl_plotter()
+    grid_all(fitting_path)
     # box_all(fitting_path)
-    # heatmap_all()
-    # heatmap_all2()
+    # heatmap_all(fitting_path)
+    # heatmap_all2(fitting_path)
     # comparisonTable(fitting_enddate, reopen_date3)
     # IndiaCumulativeByVacGroup()
+
+    # dl_plotter()
     return
 
 
