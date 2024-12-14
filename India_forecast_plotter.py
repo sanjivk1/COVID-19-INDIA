@@ -6,6 +6,7 @@ import glob
 from PIL import Image
 import cv2
 from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_percentage_error
+from Fitting_India_split_reg import fitting_enddate, reopen_date1, reopen_date2
 
 
 def plot_forecast():
@@ -485,14 +486,13 @@ def make_confirmed():
 	return df
 
 
-def scenario_comparison():
+def scenario_comparison(path):
 	confirmed_df = make_confirmed()
-	path = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10'
 	csv_files = [
-		'india30_0_0.5.csv',
-		'india60_0_0.5.csv',
-		'india30_0_0.75.csv',
-		'india60_0_0.75.csv'
+		'India_30_0_0.5.csv',
+		'India_60_0_0.5.csv',
+		'India_30_0_0.75.csv',
+		'India_60_0_0.75.csv'
 	]
 	labels = [
 		'Fast Release,\n50% Efficacy',
@@ -552,12 +552,13 @@ def scenario_comparison():
 
 
 def main():
-	plot_forecast()
-	plot_forecast_V2()
+	extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
+	# plot_forecast()
+	# plot_forecast_V2()
 	# make_gif()
 	# make_mp4()
 	# forecast_accuracy()
-	scenario_comparison()
+	scenario_comparison(extension_path)
 	return
 
 
