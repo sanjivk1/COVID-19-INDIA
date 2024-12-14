@@ -1003,7 +1003,7 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     if INIT_FITTING:
         return -(0.90 * metricf0 + 0.10 * metricf1) + para_er
     else:
-        return -(0.5 * metricf0 + 0.4 * metricf1 + 0.10 * metric_antibody) + para_er
+        return -(0.60 * metricf0 + 0.30 * metricf1 + 0.10 * metric_antibody) + para_er
     # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
     # return -(0.92 * metricf0 + 0.05 * metricf1 + 0.03 * metric_antibody) + para_er
     # return -(0.8 * metricf0 + 0.2 * metricf1) + para_er
@@ -3855,14 +3855,24 @@ def initial_fitting_and_error():
 def full_fitting_and_error(fitting_path):
     fit_all_split(fitting_enddate, fitting_path)
     RMSE_all(fitting_enddate, fitting_path)
+
+    compareVacRatesExtended(fitting_path, extension_path)
+
+    # the following are routines related to plotting
+    grid_all(fitting_path)
+    box_all(fitting_path)
+    heatmap_all(fitting_path)
+    heatmap_all2(fitting_path)
     return
 
 
 def main():
     fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}'
     extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
-
+    # # INIT ONLY
     # initial_fitting_and_error()
+
+    ## FULLFITTING--below
     full_fitting_and_error(fitting_path)
 
     # compareVacRatesExtended(fitting_path, extension_path)
@@ -3872,6 +3882,8 @@ def main():
     # box_all(fitting_path)
     # heatmap_all(fitting_path)
     # heatmap_all2(fitting_path)
+    ##FULL-FITTING ENDS
+    ### Not NOW---
     # comparisonTable(fitting_enddate, reopen_date3)
     # IndiaCumulativeByVacGroup()
 
