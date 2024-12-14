@@ -3863,9 +3863,9 @@ def main():
     extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
 
     # initial_fitting_and_error()
-    # full_fitting_and_error(fitting_path)
+    full_fitting_and_error(fitting_path)
 
-    compareVacRatesExtended(fitting_path, extension_path)
+    # compareVacRatesExtended(fitting_path, extension_path)
 
     # the following are routines related to plotting
     # grid_all(fitting_path)
