@@ -3852,7 +3852,7 @@ def initial_fitting_and_error():
     return
 
 
-def full_fitting_and_error(fitting_path):
+def full_fitting_and_error(fitting_path, extension_path):
     fit_all_split(fitting_enddate, fitting_path)
     RMSE_all(fitting_enddate, fitting_path)
 
@@ -3873,7 +3873,7 @@ def main():
     # initial_fitting_and_error()
 
     ## FULLFITTING--below
-    full_fitting_and_error(fitting_path)
+    full_fitting_and_error(fitting_path, extension_path)
 
     # compareVacRatesExtended(fitting_path, extension_path)
 
