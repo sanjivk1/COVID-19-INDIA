@@ -1246,8 +1246,10 @@ def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov,
     r1 = r2_score(confirmed, G)
     r2 = r2_score(death, D)
 
+    R0 = beta * eta * ((1 - alpha) / (gamma + gamma2) + alpha / gamma3)
+
     return [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-            reopen_day1, sim_antibody_ratio, metric1, metric2, r1, r2], min_loss
+            reopen_day1, sim_antibody_ratio, R0, metric1, metric2, r1, r2], min_loss
 
 
 def fit_reopen(state, thread, confirmed0, death0, vaccine_speeds, reopen_day2_gov, n_0, para_init):
@@ -1529,7 +1531,7 @@ def fit_state_split(state, ConfirmFile, DeathFile, PopFile, end_date, path):
 
 def save_para_vac(paras, state_path):
     para_label = ['beta', 'gammaE', 'alpha', 'gamma', 'gamma2', 'gamma3', 'a1', 'a2', 'a3', 'eta', 'c1', 'E_initial',
-                  'I_initial', 'h1', 'Hiding_init1', 'reopen1', 'antibody ratio', 'h2', 'Hiding_init2', 'reopen2',
+                  'I_initial', 'h1', 'Hiding_init1', 'reopen1', 'antibody ratio', 'R0', 'h2', 'Hiding_init2', 'reopen2',
                   'metric1', 'metric2', 'r1', 'r2']
     df = pd.DataFrame(paras, columns=para_label)
     df.to_csv(f'{state_path}/para.csv', index=False, header=True)
@@ -1718,8 +1720,9 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, sim_end
 
     # read the parameters from the fitting result
     df = pd.read_csv(ParaFile)
-    beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1, \
-        reopen_day1, antibody_ratio, h2, Hiding_init2, reopen_day2, metric1, metric2, r1, r2 = df.iloc[0]
+    (beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
+     reopen_day1, antibody_ratio, R0, h2, Hiding_init2, reopen_day2, metric1, metric2, r1, r2) = \
+    df.iloc[0]
 
     # read the state population
     df = pd.read_csv(PopFile)
@@ -3639,7 +3642,8 @@ def plot_init(state, confirmed, death, days, n_0, para, state_path, vaccine_spee
 
 def save_para_init(paras, state_path):
     para_label = ['beta', 'gammaE', 'alpha', 'gamma', 'gamma2', 'gamma3', 'a1', 'a2', 'a3', 'eta', 'c1', 'E_initial',
-                  'I_initial', 'h1', 'Hiding_init1', 'reopen1', 'antibody ratio', 'metric1', 'metric2', 'r1', 'r2']
+                  'I_initial', 'h1', 'Hiding_init1', 'reopen1', 'antibody ratio', 'R0', 'metric1', 'metric2', 'r1',
+                  'r2']
     df = pd.DataFrame(paras, columns=para_label)
     df.to_csv(f'{state_path}/para.csv', index=False, header=True)
 
@@ -3758,7 +3762,7 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
     # read the parameters from the fitting result
     df = pd.read_csv(f'{sim_path}/{state}/para.csv')
     beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1, \
-        reopen_day1, antibody_ratio, metric1, metric2, r1, r2 = df.iloc[0]
+        reopen_day1, antibody_ratio, R0, metric1, metric2, r1, r2 = df.iloc[0]
 
     # read the state population
     df = pd.read_csv(PopFile)
