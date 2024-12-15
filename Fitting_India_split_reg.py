@@ -32,9 +32,10 @@ num_worker = None
 I_0 = 5
 # initial number of Omicron variant
 Om_Intital = 50
+Om_Intital = 5
 
 # ranges of each parameter for the optimizer
-beta_range = (0.1, 25)  # --changes from 50 to 25
+beta_range = (0.1, 30)  # --changes from 50 to 25
 # beta_range = (1, 50)
 alpha_range = (0.1, 0.9)
 
@@ -77,11 +78,13 @@ reopen_date2 = '2021-06-10'
 # ending date of the fitting
 fitting_enddate = '2021-12-15'
 
+fitting_enddate = '2021-11-01'
 # the new reopening date in the forecast. this should not be earlier than the fitting ending date
 reopen_date3 = '2021-12-16'
-
+reopen_date3 = '2021-12-01'
 # starting date of the Omicron variant
 Om_start_date = '2021-12-15'
+Om_start_date = '2021-12-01'
 
 # starting date and speed of the 1st vaccination period
 vac_date1 = '2021-02-01'
