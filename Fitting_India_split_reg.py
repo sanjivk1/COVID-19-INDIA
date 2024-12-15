@@ -1495,7 +1495,7 @@ def fit_state_split(state, ConfirmFile, DeathFile, PopFile, end_date, path):
     # [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
     # reopen_day1, sim_antibody_ratio] which are related to the infection
     para_init = MT_fitting_init(state, confirmed_init, death_init, n_0, vaccine_speeds, reopen_day1_gov)
-    para_init = para_init[:-4]
+    para_init = para_init[:-5]
 
     # reopen fitting with multiprocessing. the return parameters contain
     # [h2, Hiding_init2, reopen_day2, metric1, metric2, r1, r2] which are related to the reopening and error metrics
