@@ -3861,14 +3861,14 @@ def initial_fitting_and_error():
 
 
 def full_fitting_and_error(fitting_path, extension_path):
-    fit_all_split(fitting_enddate, fitting_path)
-    RMSE_all(fitting_enddate, fitting_path)
-
-    compareVacRatesExtended(fitting_path, extension_path)
-
-    # the following are routines related to plotting
-    grid_all(fitting_path)
-    box_all(fitting_path)
+    # fit_all_split(fitting_enddate, fitting_path)
+    # RMSE_all(fitting_enddate, fitting_path)
+    #
+    # compareVacRatesExtended(fitting_path, extension_path)
+    #
+    # # the following are routines related to plotting
+    # grid_all(fitting_path)
+    # box_all(fitting_path)
     heatmap_all(fitting_path)
     heatmap_all2(fitting_path)
     return
