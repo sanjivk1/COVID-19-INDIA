@@ -2123,7 +2123,8 @@ def heatmap_all(sim_path):
             India_dG = India_dG[reopen_day3:]
             # ax.plot(India_dG, label=f'{release_speed} {hiding_fraction}')
             India_daily_peaks[-1].append(max(India_dG))
-
+    plt.clf()
+    plt.close('all')
     ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_fractions, yticklabels=vac_eff_oms,
                      cmap='autumn_r')
     ax.set(xlabel='Lockdown Percentage', ylabel='Vaccine Efficacy against Omicron', title='Peak Daily Infections')
@@ -2137,7 +2138,7 @@ def heatmap_all(sim_path):
     ax.set_xlabel('Lockdown Percentage')
     ax.set_ylabel('Peak Daily Infections')
     fig.savefig(f'{sim_path}/peak_v_lockdown.png', bbox_inches='tight')
-
+    plt.close(fig)
     return
 
 
@@ -2161,7 +2162,8 @@ def heatmap_all2(sim_path):
             India_dG = India_dG[reopen_day3:]
             # ax.plot(India_dG, label=f'{release_speed} {hiding_fraction}')
             India_daily_peaks[-1].append(max(India_dG))
-
+    plt.clf()
+    plt.close('all')
     ax = sns.heatmap(India_daily_peaks, linewidths=4, xticklabels=hiding_delays, yticklabels=hiding_fractions,
                      cmap='autumn_r')
     ax.set(xlabel='Lockdown Delay', ylabel='Lockdown Percentage', title='Peak Daily Infections')
@@ -2175,7 +2177,7 @@ def heatmap_all2(sim_path):
     ax.set_xlabel('Lockdown Delay')
     ax.set_ylabel('Peak Daily Infections')
     fig.savefig(f'{sim_path}/peak_v_delay.png', bbox_inches='tight')
-
+    plt.close(fig)
     return
 
 
