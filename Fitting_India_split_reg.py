@@ -77,7 +77,6 @@ reopen_date2 = '2021-06-10'
 
 # ending date of the fitting
 fitting_enddate = '2021-12-15'
-
 fitting_enddate = '2021-11-01'
 # the new reopening date in the forecast. this should not be earlier than the fitting ending date
 reopen_date3 = '2021-12-16'
@@ -1021,7 +1020,7 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     h2 = point[0]
     Hiding_init2 = point[1]
     [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-     reopen_day1, metric_antibody] = para_init
+     reopen_day1, metric_antibody, R0] = para_init
 
     # if eta * (1 + Hiding_init1 + Hiding_init2) > 1:
     #     return 10
@@ -1267,7 +1266,7 @@ def fit_reopen(state, thread, confirmed0, death0, vaccine_speeds, reopen_day2_go
 
     # unpack the parameters from the initial fitting
     [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-     reopen_day1, metric_antibody] = para_init
+     reopen_day1, metric_antibody, R0] = para_init
     min_loss = 10000
 
     # reopen_day1_gov is the government announced second reopening date. we try all dates starting from one week after
@@ -1495,7 +1494,7 @@ def fit_state_split(state, ConfirmFile, DeathFile, PopFile, end_date, path):
     # [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
     # reopen_day1, sim_antibody_ratio] which are related to the infection
     para_init = MT_fitting_init(state, confirmed_init, death_init, n_0, vaccine_speeds, reopen_day1_gov)
-    para_init = para_init[:-5]
+    para_init = para_init[:-4]
 
     # reopen fitting with multiprocessing. the return parameters contain
     # [h2, Hiding_init2, reopen_day2, metric1, metric2, r1, r2] which are related to the reopening and error metrics
@@ -1522,7 +1521,7 @@ def fit_state_split(state, ConfirmFile, DeathFile, PopFile, end_date, path):
 
     # extract the dates of reopen day 1 and 2
     para[-5] = days_full[para[-5]]
-    para[-9] = days_full[para[-9]]
+    para[-10] = days_full[para[-10]]
 
     # save all fitting parameters
     save_para_vac([para], state_path)
@@ -1563,7 +1562,7 @@ def save_sim_vac(data, days, state_path):
 def plot_full(state, confirmed, death, days, n_0, para, state_path, vaccine_speeds):
     # print('inside plot1\n')  # SK-12-24
     [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-     reopen_day1, metric_antibody, h2, Hiding_init2, reopen_day2, metric1, metric2, r1, r2] = para
+     reopen_day1, metric_antibody, R0, h2, Hiding_init2, reopen_day2, metric1, metric2, r1, r2] = para
     print(f'inside plot state = {state}\n')  # SK-12-24
     size = len(days)
     S = [n_0 * eta]
@@ -3549,7 +3548,7 @@ def fit_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, path):
 
 def plot_init(state, confirmed, death, days, n_0, para, state_path, vaccine_speeds):
     [beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
-     reopen_day1, metric_antibody, metric1, metric2, r1, r2] = para
+     reopen_day1, metric_antibody, R0, metric1, metric2, r1, r2] = para
     size = len(days)
     S = [n_0 * eta]
     E = [n_0 * eta * E_initial]
