@@ -3538,7 +3538,7 @@ def fit_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, path):
                   betas], days_full, state_path)
 
     # extract the dates of reopen day 1
-    para[-6] = days_full[para[-6]]
+    para[-7] = days_full[para[-7]]
 
     # save all fitting parameters
     save_para_init([para], state_path)
