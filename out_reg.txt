@@ -5382,3 +5382,816 @@ fit init # 19 pb
 fit init # 13 pb
 fit init # 8 pb
 fit init # 11 pb
+fit init # 5 kl
+fit init # 2 kl
+fit init # 0 kl
+fit init # 6 kl
+fit init # 4 kl
+fit init # 1 kl
+fit init # 8 kl
+fit init # 7 kl
+fit init # 3 kl
+fit init # 17 kl
+fit init # 19 kl
+fit init # 9 kl
+fit init # 16 kl
+fit init # 10 kl
+fit init # 13 kl
+fit init # 15 kl
+fit init # 12 kl
+fit init # 18 kl
+fit init # 11 kl
+fit init # 14 kl
+ut initial #1 loss=-0.9728841454301543
+ut initial #2 loss=-0.9754927323520097
+ut initial #3
+ut initial #4
+ut initial #5
+ut initial #6 loss=-0.9772448658982442
+ut initial #7
+ut initial #8
+ut initial #9
+ut initial #10 loss=-0.9790720161783152
+ut initial #11
+ut initial #12
+ut initial #13
+ut initial #14
+ut initial #15
+ut initial #16
+ut initial #17
+ut initial #18
+ut initial #19
+ut initial #20
+257.1 minutes in total for ut
+
+dl initial #1 loss=-0.9939841110546558
+dl initial #2
+dl initial #3
+dl initial #4
+dl initial #5
+dl initial #6
+dl initial #7
+dl initial #8 loss=-0.9944623241228971
+dl initial #9
+dl initial #10
+dl initial #11
+dl initial #12
+dl initial #13
+dl initial #14
+dl initial #15
+dl initial #16
+dl initial #17
+dl initial #18
+dl initial #19
+dl initial #20
+256.8 minutes in total for dl
+
+or initial #1 loss=-0.9787108675556896
+or initial #2
+or initial #3
+or initial #4
+or initial #5 loss=-0.9789785681390502
+or initial #6
+or initial #7
+or initial #8
+or initial #9
+or initial #10
+or initial #11
+or initial #12
+or initial #13
+or initial #14
+or initial #15
+or initial #16
+or initial #17
+or initial #18
+or initial #19
+or initial #20
+257.7 minutes in total for or
+
+wb initial #1 loss=-0.9835037320237807
+wb initial #2
+wb initial #3
+wb initial #4
+wb initial #5 loss=-0.9844980642943078
+wb initial #6
+wb initial #7 loss=-0.9845955238398234
+wb initial #8
+wb initial #9
+wb initial #10
+wb initial #11
+wb initial #12
+wb initial #13
+wb initial #14
+wb initial #15 loss=-0.9846880749218248
+wb initial #16
+wb initial #17
+wb initial #18
+wb initial #19
+wb initial #20 loss=-0.9848229489830094
+258.0 minutes in total for wb
+
+ap initial #1 loss=-0.9787285314553328
+ap initial #2 loss=-0.979122214629812
+ap initial #3
+ap initial #4
+ap initial #5 loss=-0.9793257528241176
+ap initial #6
+ap initial #7 loss=-0.979829822801364
+ap initial #8
+ap initial #9
+ap initial #10
+ap initial #11
+ap initial #12 loss=-0.9805901829579733
+ap initial #13
+ap initial #14 loss=-0.9817933491084373
+ap initial #15
+ap initial #16
+ap initial #17
+ap initial #18
+ap initial #19
+ap initial #20
+258.3 minutes in total for ap
+
+ct initial #1 loss=-0.9879218586734376
+ct initial #2 loss=-0.9912011346941713
+ct initial #3
+ct initial #4
+ct initial #5 loss=-0.9923319579023746
+ct initial #6
+ct initial #7
+ct initial #8
+ct initial #9
+ct initial #10
+ct initial #11
+ct initial #12
+ct initial #13
+ct initial #14
+ct initial #15
+ct initial #16
+ct initial #17
+ct initial #18
+ct initial #19
+ct initial #20
+258.1 minutes in total for ct
+
+la initial #1 loss=-0.8637250773277807
+la initial #2
+la initial #3
+la initial #4
+la initial #5 loss=-0.8657003722322667
+la initial #6 loss=-0.8660408672690236
+la initial #7
+la initial #8
+la initial #9
+la initial #10 loss=-0.8666389569701883
+la initial #11
+la initial #12
+la initial #13
+la initial #14
+la initial #15
+la initial #16
+la initial #17
+la initial #18
+la initial #19
+la initial #20
+258.8 minutes in total for la
+
+dn_dd initial #1 loss=-0.7871651391100135
+dn_dd initial #2
+dn_dd initial #3
+dn_dd initial #4
+dn_dd initial #5
+dn_dd initial #6
+dn_dd initial #7
+dn_dd initial #8
+dn_dd initial #9
+dn_dd initial #10
+dn_dd initial #11 loss=-0.7878808466504531
+dn_dd initial #12
+dn_dd initial #13
+dn_dd initial #14
+dn_dd initial #15
+dn_dd initial #16
+dn_dd initial #17
+dn_dd initial #18
+dn_dd initial #19
+dn_dd initial #20
+258.9 minutes in total for dn_dd
+
+mn initial #1 loss=-0.9349502363132051
+mn initial #2
+mn initial #3
+mn initial #4
+mn initial #5
+mn initial #6
+mn initial #7
+mn initial #8
+mn initial #9
+mn initial #10
+mn initial #11
+mn initial #12
+mn initial #13
+mn initial #14
+mn initial #15
+mn initial #16
+mn initial #17
+mn initial #18
+mn initial #19
+mn initial #20
+259.1 minutes in total for mn
+
+up initial #1 loss=-0.9828922679061873
+up initial #2 loss=-0.9850905453549735
+up initial #3
+up initial #4
+up initial #5 loss=-0.9854634815798456
+up initial #6
+up initial #7 loss=-0.9859638664824866
+up initial #8
+up initial #9
+up initial #10
+up initial #11
+up initial #12
+up initial #13 loss=-0.9859865562177346
+up initial #14 loss=-0.9860450866444339
+up initial #15
+up initial #16
+up initial #17
+up initial #18
+up initial #19
+up initial #20
+259.0 minutes in total for up
+
+as initial #1 loss=-0.9694860506658858
+as initial #2
+as initial #3
+as initial #4 loss=-0.9697545318886444
+as initial #5
+as initial #6
+as initial #7
+as initial #8 loss=-0.9698149217783997
+as initial #9 loss=-0.9699051709421762
+as initial #10
+as initial #11 loss=-0.9702760269125931
+as initial #12
+as initial #13
+as initial #14
+as initial #15
+as initial #16
+as initial #17
+as initial #18
+as initial #19
+as initial #20
+259.5 minutes in total for as
+
+ar initial #1 loss=-0.8476293553298365
+ar initial #2
+ar initial #3
+ar initial #4
+ar initial #5
+ar initial #6
+ar initial #7
+ar initial #8
+ar initial #9
+ar initial #10
+ar initial #11
+ar initial #12
+ar initial #13
+ar initial #14
+ar initial #15
+ar initial #16
+ar initial #17
+ar initial #18
+ar initial #19
+ar initial #20
+259.4 minutes in total for ar
+
+jh initial #1 loss=-0.9757991416259248
+jh initial #2 loss=-0.9760969697747944
+jh initial #3
+jh initial #4
+jh initial #5
+jh initial #6
+jh initial #7
+jh initial #8
+jh initial #9
+jh initial #10
+jh initial #11
+jh initial #12
+jh initial #13
+jh initial #14
+jh initial #15
+jh initial #16
+jh initial #17
+jh initial #18
+jh initial #19
+jh initial #20
+259.6 minutes in total for jh
+
+ka initial #1 loss=-0.9883285155998645
+ka initial #2
+ka initial #3
+ka initial #4
+ka initial #5
+ka initial #6
+ka initial #7
+ka initial #8 loss=-0.988568290266703
+ka initial #9
+ka initial #10
+ka initial #11
+ka initial #12
+ka initial #13
+ka initial #14
+ka initial #15
+ka initial #16
+ka initial #17
+ka initial #18
+ka initial #19
+ka initial #20
+259.7 minutes in total for ka
+
+tn initial #1 loss=-0.9889820559285948
+tn initial #2
+tn initial #3
+tn initial #4
+tn initial #5
+tn initial #6 loss=-0.9895080981835205
+tn initial #7
+tn initial #8
+tn initial #9
+tn initial #10
+tn initial #11
+tn initial #12
+tn initial #13
+tn initial #14
+tn initial #15
+tn initial #16
+tn initial #17 loss=-0.9895606063289454
+tn initial #18
+tn initial #19
+tn initial #20
+259.8 minutes in total for tn
+
+rj initial #1 loss=-0.9821147798650575
+rj initial #2
+rj initial #3
+rj initial #4
+rj initial #5
+rj initial #6
+rj initial #7
+rj initial #8
+rj initial #9
+rj initial #10
+rj initial #11
+rj initial #12
+rj initial #13
+rj initial #14
+rj initial #15
+rj initial #16 loss=-0.9827851993746294
+rj initial #17
+rj initial #18
+rj initial #19
+rj initial #20
+259.8 minutes in total for rj
+
+sk initial #1 loss=-0.8813963989600739
+sk initial #2
+sk initial #3 loss=-0.8816842997327191
+sk initial #4
+sk initial #5
+sk initial #6 loss=-0.8824131879779366
+sk initial #7
+sk initial #8
+sk initial #9
+sk initial #10
+sk initial #11
+sk initial #12
+sk initial #13 loss=-0.8831232153705483
+sk initial #14
+sk initial #15
+sk initial #16
+sk initial #17
+sk initial #18
+sk initial #19
+sk initial #20
+257.1 minutes in total for sk
+
+hr initial #1 loss=-0.9874869298076713
+hr initial #2 loss=-0.9903516685293404
+hr initial #3
+hr initial #4
+hr initial #5 loss=-0.9912344609554254
+hr initial #6 loss=-0.9921094883486794
+hr initial #7
+hr initial #8
+hr initial #9
+hr initial #10
+hr initial #11
+hr initial #12
+hr initial #13
+hr initial #14
+hr initial #15
+hr initial #16
+hr initial #17
+hr initial #18
+hr initial #19
+hr initial #20
+257.3 minutes in total for hr
+
+mp initial #1 loss=-0.9883710874185655
+mp initial #2 loss=-0.9899638910139387
+mp initial #3
+mp initial #4 loss=-0.9907546884175332
+mp initial #5
+mp initial #6
+mp initial #7 loss=-0.9910931057285904
+mp initial #8
+mp initial #9
+mp initial #10
+mp initial #11
+mp initial #12
+mp initial #13
+mp initial #14
+mp initial #15
+mp initial #16
+mp initial #17
+mp initial #18
+mp initial #19
+mp initial #20
+259.9 minutes in total for mp
+
+gj initial #1 loss=-0.9904298504597114
+gj initial #2
+gj initial #3 loss=-0.9920908127651281
+gj initial #4
+gj initial #5
+gj initial #6
+gj initial #7
+gj initial #8
+gj initial #9
+gj initial #10
+gj initial #11
+gj initial #12
+gj initial #13
+gj initial #14
+gj initial #15
+gj initial #16
+gj initial #17
+gj initial #18
+gj initial #19
+gj initial #20
+260.0 minutes in total for gj
+
+nl initial #1 loss=-0.8158718302593448
+nl initial #2
+nl initial #3
+nl initial #4 loss=-0.8164626964602305
+nl initial #5 loss=-0.816537026149603
+nl initial #6
+nl initial #7
+nl initial #8
+nl initial #9
+nl initial #10
+nl initial #11
+nl initial #12
+nl initial #13
+nl initial #14
+nl initial #15
+nl initial #16
+nl initial #17
+nl initial #18
+nl initial #19
+nl initial #20
+260.2 minutes in total for nl
+
+br initial #1 loss=-0.979045104045531
+br initial #2 loss=-0.979355294149558
+br initial #3 loss=-0.979541429678068
+br initial #4
+br initial #5
+br initial #6
+br initial #7
+br initial #8
+br initial #9
+br initial #10
+br initial #11
+br initial #12
+br initial #13 loss=-0.9799781967619836
+br initial #14
+br initial #15
+br initial #16
+br initial #17
+br initial #18
+br initial #19
+br initial #20
+259.9 minutes in total for br
+
+tr initial #1 loss=-0.8184807042319243
+tr initial #2 loss=-0.8194892937209606
+tr initial #3
+tr initial #4 loss=-0.8196715037249416
+tr initial #5
+tr initial #6
+tr initial #7
+tr initial #8
+tr initial #9
+tr initial #10
+tr initial #11
+tr initial #12
+tr initial #13
+tr initial #14
+tr initial #15
+tr initial #16
+tr initial #17
+tr initial #18 loss=-0.8197390977766829
+tr initial #19
+tr initial #20
+257.9 minutes in total for tr
+
+mh initial #1 loss=-0.9689951029884073
+mh initial #2
+mh initial #3
+mh initial #4 loss=-0.9778575786597362
+mh initial #5
+mh initial #6
+mh initial #7
+mh initial #8
+mh initial #9
+mh initial #10
+mh initial #11
+mh initial #12
+mh initial #13
+mh initial #14
+mh initial #15
+mh initial #16
+mh initial #17
+mh initial #18
+mh initial #19
+mh initial #20
+260.5 minutes in total for mh
+
+ch initial #1 loss=-0.9442739877010928
+ch initial #2 loss=-0.9443206764859027
+ch initial #3 loss=-0.944840186060162
+ch initial #4
+ch initial #5 loss=-0.9458793638670476
+ch initial #6 loss=-0.9462799200691294
+ch initial #7
+ch initial #8
+ch initial #9
+ch initial #10
+ch initial #11 loss=-0.947299370994396
+ch initial #12
+ch initial #13
+ch initial #14
+ch initial #15
+ch initial #16
+ch initial #17
+ch initial #18
+ch initial #19
+ch initial #20
+261.0 minutes in total for ch
+
+mz initial #1 loss=-0.7965381172481194
+mz initial #2
+mz initial #3
+mz initial #4
+mz initial #5 loss=-0.7980505129624655
+mz initial #6
+mz initial #7 loss=-0.7986156866364803
+mz initial #8
+mz initial #9
+mz initial #10
+mz initial #11
+mz initial #12
+mz initial #13
+mz initial #14
+mz initial #15
+mz initial #16
+mz initial #17
+mz initial #18
+mz initial #19
+mz initial #20
+262.1 minutes in total for mz
+
+an initial #1 loss=-0.8467490452863327
+an initial #2
+an initial #3 loss=-0.8468806211760751
+an initial #4 loss=-0.8469106870445484
+an initial #5
+an initial #6
+an initial #7
+an initial #8
+an initial #9
+an initial #10
+an initial #11
+an initial #12 loss=-0.8470408747984612
+an initial #13
+an initial #14
+an initial #15
+an initial #16
+an initial #17
+an initial #18
+an initial #19
+an initial #20
+258.3 minutes in total for an
+
+ga initial #1 loss=-0.965934564508442
+ga initial #2 loss=-0.9682148018737821
+ga initial #3
+ga initial #4
+ga initial #5 loss=-0.9682971840264626
+ga initial #6
+ga initial #7
+ga initial #8
+ga initial #9
+ga initial #10 loss=-0.968596974919865
+ga initial #11 loss=-0.9687472849984616
+ga initial #12
+ga initial #13
+ga initial #14 loss=-0.9688424882865945
+ga initial #15
+ga initial #16
+ga initial #17
+ga initial #18
+ga initial #19
+ga initial #20
+258.3 minutes in total for ga
+
+py initial #1 loss=-0.9679295869739364
+py initial #2 loss=-0.970742504318143
+py initial #3
+py initial #4 loss=-0.9711181100836528
+py initial #5 loss=-0.971517243814547
+py initial #6
+py initial #7
+py initial #8
+py initial #9
+py initial #10
+py initial #11
+py initial #12
+py initial #13
+py initial #14
+py initial #15
+py initial #16
+py initial #17
+py initial #18
+py initial #19
+py initial #20
+258.7 minutes in total for py
+
+kl initial #1 loss=-0.9450317655523185
+kl initial #2 loss=-0.9480739579096435
+kl initial #3
+kl initial #4
+kl initial #5
+kl initial #6
+kl initial #7
+kl initial #8
+kl initial #9
+kl initial #10
+kl initial #11
+kl initial #12
+kl initial #13
+kl initial #14
+kl initial #15
+kl initial #16
+kl initial #17
+kl initial #18
+kl initial #19 loss=-0.9481920021713282
+kl initial #20
+265.1 minutes in total for kl
+
+ld initial #1 loss=-0.7535027718615248
+ld initial #2 loss=-0.7654176455541299
+ld initial #3
+ld initial #4
+ld initial #5 loss=-0.766254286809076
+ld initial #6
+ld initial #7
+ld initial #8
+ld initial #9
+ld initial #10
+ld initial #11
+ld initial #12
+ld initial #13
+ld initial #14
+ld initial #15 loss=-0.7669621540392719
+ld initial #16
+ld initial #17
+ld initial #18
+ld initial #19 loss=-0.7673703756758554
+ld initial #20
+259.6 minutes in total for ld
+
+tg initial #1 loss=-0.9796046849616683
+tg initial #2
+tg initial #3
+tg initial #4
+tg initial #5 loss=-0.9798164727520323
+tg initial #6
+tg initial #7
+tg initial #8
+tg initial #9
+tg initial #10
+tg initial #11
+tg initial #12
+tg initial #13
+tg initial #14
+tg initial #15
+tg initial #16
+tg initial #17
+tg initial #18
+tg initial #19
+tg initial #20
+259.7 minutes in total for tg
+
+jk initial #1 loss=-0.9685456498341111
+jk initial #2
+jk initial #3
+jk initial #4 loss=-0.9697476876779576
+jk initial #5
+jk initial #6
+jk initial #7
+jk initial #8 loss=-0.9697831216099939
+jk initial #9 loss=-0.9707515445318625
+jk initial #10
+jk initial #11 loss=-0.9707596857383317
+jk initial #12
+jk initial #13 loss=-0.9710310527821521
+jk initial #14
+jk initial #15
+jk initial #16
+jk initial #17
+jk initial #18
+jk initial #19
+jk initial #20
+259.9 minutes in total for jk
+
+hp initial #1 loss=-0.9637562658121847
+hp initial #2 loss=-0.9657938132300862
+hp initial #3
+hp initial #4
+hp initial #5
+hp initial #6
+hp initial #7
+hp initial #8
+hp initial #9
+hp initial #10
+hp initial #11
+hp initial #12 loss=-0.9659462692282347
+hp initial #13
+hp initial #14
+hp initial #15
+hp initial #16
+hp initial #17
+hp initial #18
+hp initial #19
+hp initial #20 loss=-0.9669702407997117
+260.2 minutes in total for hp
+
+ml initial #1 loss=-0.906576970118141
+ml initial #2 loss=-0.9073816851871669
+ml initial #3
+ml initial #4 loss=-0.9091720295448643
+ml initial #5
+ml initial #6
+ml initial #7
+ml initial #8
+ml initial #9
+ml initial #10
+ml initial #11
+ml initial #12
+ml initial #13
+ml initial #14
+ml initial #15
+ml initial #16
+ml initial #17
+ml initial #18
+ml initial #19
+ml initial #20
+261.0 minutes in total for ml
+
+pb initial #1 loss=-0.9638818882437644
+pb initial #2 loss=-0.9711474003867387
+pb initial #3
+pb initial #4
+pb initial #5
+pb initial #6
+pb initial #7
+pb initial #8
+pb initial #9
+pb initial #10
+pb initial #11
+pb initial #12 loss=-0.9711749320321588
+pb initial #13
+pb initial #14
+pb initial #15
+pb initial #16
+pb initial #17
+pb initial #18
+pb initial #19
+pb initial #20
+262.2 minutes in total for pb
+
+265.059 minutes for all states ending on 2021-04-30
