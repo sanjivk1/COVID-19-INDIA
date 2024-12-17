@@ -1004,7 +1004,7 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     # final value of the loss function
     if INIT_FITTING:
         # return -(0.90 * metricf0 + 0.10 * metricf1) + para_er
-        return -(0.60 * metricf0 + 0.30 * metricf1 + 0.10 * metric_antibody) + para_er
+        return -(0.70 * metricf0 + 0.30 * metricf1 + 0.00 * metric_antibody) + para_er
     else:
         return -(0.60 * metricf0 + 0.30 * metricf1 + 0.10 * metric_antibody) + para_er
     # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
