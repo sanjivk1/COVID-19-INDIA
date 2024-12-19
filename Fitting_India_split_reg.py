@@ -3865,14 +3865,14 @@ def initial_fitting_and_error():
 
 
 def full_fitting_and_error(fitting_path, extension_path):
-    # fit_all_split(fitting_enddate, fitting_path)
-    # RMSE_all(fitting_enddate, fitting_path)
-    #
-    # compareVacRatesExtended(fitting_path, extension_path)
-    #
-    # # the following are routines related to plotting
-    # grid_all(fitting_path)
-    # box_all(fitting_path)
+    fit_all_split(fitting_enddate, fitting_path)
+    RMSE_all(fitting_enddate, fitting_path)
+
+    compareVacRatesExtended(fitting_path, extension_path)
+
+    # the following are routines related to plotting
+    grid_all(fitting_path)
+    box_all(fitting_path)
     heatmap_all(fitting_path)
     heatmap_all2(fitting_path)
     return
@@ -3882,10 +3882,10 @@ def main():
     global paraG
     global paraD
     paraGlist = [0.8999, 0.8,0.7,0.6,0.5]
-    extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
     for paraG in paraGlist:
         paraD = 0.9 - paraG
-        fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{paraG}_{paraD}'
+        fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{round(paraG,3)}_{round(paraD,3)}'
+        extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}_Para_{round(paraG,3)}_{round(paraD,3)'
         full_fitting_and_error(fitting_path, extension_path)
         print('***************Finished paraG=', paraG, '*************************')
     # # INIT ONLY
