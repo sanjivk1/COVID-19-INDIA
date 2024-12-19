@@ -67,6 +67,8 @@ k_range = (0.1, 2)
 k2_range = (0.1, 2)
 E_initial_range = (0, 1)
 I_initial_range = (0, 1)
+paraG = 0.8999
+paraD = 0.0001
 
 # starting date of the data used for fitting
 start_date = '2021-02-01'
@@ -1004,9 +1006,9 @@ def loss_init(point, c1, confirmed, death, n_0, vaccine_speeds, reopen_day1):
     # final value of the loss function
     if INIT_FITTING:
         # return -(0.90 * metricf0 + 0.10 * metricf1) + para_er
-        return -(0.60 * metricf0 + 0.30 * metricf1 + 0.10 * metric_antibody) + para_er
+        return -(paraG * metricf0 + (0.9 - paraG) * metricf1 + 0.10 * metric_antibody) + para_er
     else:
-        return -(0.60 * metricf0 + 0.30 * metricf1 + 0.10 * metric_antibody) + para_er
+        return -(paraG * metricf0 + (0.9 - paraG) * metricf1 + 0.10 * metric_antibody) + para_er
     # return -(0.94 * metricf0 + 0.03 * metricf1 + 0.03 * metric_antibody) + para_er
     # return -(0.92 * metricf0 + 0.05 * metricf1 + 0.03 * metric_antibody) + para_er
     # return -(0.8 * metricf0 + 0.2 * metricf1) + para_er
@@ -1123,7 +1125,9 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     # para_er = 0
     para_er = bound_range2(point)
     # final value of the loss function
-    return -(0.75 * metricf0 + 0.25 * metricf1) + para_er
+    paraGR = paraG + 0.1
+    return -((paraGR * metricf0 + (1.0 - paraGR) * metricf1) + para_er
+           #-(0.75 * metricf0 + 0.25 * metricf1) + para_er
 
 
 def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov, n_0):
@@ -3875,8 +3879,14 @@ def full_fitting_and_error(fitting_path, extension_path):
 
 
 def main():
-    fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}'
+    global paraG
+    global paraD
+    paraGlist = [0.8999, 0.8,0.7,0.6,0.5]
+    fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{paraG}_{paraD}'
     extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
+    for paraG in paraGlist:
+        full_fitting_and_error(fitting_path, extension_path)
+        print('***************Finished paraG=', paraG, '*************************')
     # # INIT ONLY
     initial_fitting_and_error()
 
