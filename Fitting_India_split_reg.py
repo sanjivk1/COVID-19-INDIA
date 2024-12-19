@@ -3885,7 +3885,7 @@ def main():
     for paraG in paraGlist:
         paraD = 0.9 - paraG
         fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{round(paraG,3)}_{round(paraD,3)}'
-        extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}_Para_{round(paraG,3)}_{round(paraD,3)'
+        extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}_Para_{round(paraG,3)}_{round(paraD,3)}'
         full_fitting_and_error(fitting_path, extension_path)
         print('***************Finished paraG=', paraG, '*************************')
     # # INIT ONLY
