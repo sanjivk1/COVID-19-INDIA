@@ -129,7 +129,7 @@ v_eff3 = 0.4
 # International Journal of Infectious Diseases, Volume 116, 2022, Pages 59-67, ISSN 1201-9712,
 # https://doi.org/10.1016/j.ijid.2021.12.353.
 ANTIBODY_RATIO = 0.40
-ANTIBODY_RATIO = 0.20
+# ANTIBODY_RATIO = 0.20
 
 # Multiplier on beta for Omicron variant-obtained from fitting the two different variants in South Africa
 beta_om_fac = 1.7
@@ -1126,7 +1126,7 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     para_er = bound_range2(point)
     # final value of the loss function
     paraGR = paraG + 0.1
-    return -((paraGR * metricf0 + (1.0 - paraGR) * metricf1) + para_er
+    return -(paraGR * metricf0 + (1.0 - paraGR) * metricf1) + para_er
            #-(0.75 * metricf0 + 0.25 * metricf1) + para_er
 
 
