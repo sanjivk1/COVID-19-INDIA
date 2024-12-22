@@ -3845,12 +3845,13 @@ def extend_state_init(state, ConfirmFile, DeathFile, PopFile, end_date, sim_path
     return dG, dD, d_confirmed, d_death, days_full
 
 
-def initial_fitting_and_error():
+def initial_fitting_and_error(paraG):
     # global states
     # states_global = states.copy()
+    paraD = 0.9 - paraG
     init_end_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
-    init_paths = [f'india/init_only/T{num_threads}_init_{init_end_date}' for init_end_date in init_end_dates]
-    error_path = 'india/init_only/init_error'
+    init_paths = [f'india/init_only/T{num_threads}_init_{init_end_date}_Para_{round(paraG,3)}_{round(paraD,3)}' for init_end_date in init_end_dates]
+    error_path = f'india/init_only/init_error_Para_{round(paraG,3)}_{round(paraD,3)}'
 
     global INIT_FITTING
 
@@ -3889,7 +3890,8 @@ def main():
         full_fitting_and_error(fitting_path, extension_path)
         print('***************Finished paraG=', paraG, '*************************')
     # # INIT ONLY
-    # initial_fitting_and_error()
+    paraG = 0.6
+    initial_fitting_and_error(paraG)
 
     ## FULLFITTING--below
     # full_fitting_and_error(fitting_path, extension_path)
