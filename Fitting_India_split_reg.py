@@ -3890,7 +3890,7 @@ def main():
     #     full_fitting_and_error(fitting_path, extension_path)
     #     print('***************Finished paraG=', paraG, '*************************')
     # # INIT ONLY
-    paraG = 0.6
+    paraG = 0.7
     initial_fitting_and_error(paraG)
 
     ## FULLFITTING--below
