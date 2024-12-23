@@ -3891,7 +3891,7 @@ def main():
     # # INIT ONLY
     paraG = 0.7
     paraD = 0.9 - paraG
-    initial_fitting_and_error(paraG)
+    initial_fitting_and_error()
 
     ## FULLFITTING--below
     # full_fitting_and_error(fitting_path, extension_path)
