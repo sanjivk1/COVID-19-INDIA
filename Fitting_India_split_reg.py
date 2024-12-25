@@ -3894,7 +3894,7 @@ def main():
     global paraG
     global paraD
     # paraGlist = [0.8999, 0.8,0.7,0.6,0.5]
-    paraGlist = [0.7]
+    paraGlist = [0.6]
     for paraG in paraGlist:
         paraD = 0.9 - paraG
         fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{round(paraG, 3)}_{round(paraD, 3)}'
