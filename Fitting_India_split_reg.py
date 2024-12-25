@@ -1131,7 +1131,7 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     # final value of the loss function
     # paraGR = paraG + 0.1
     # return -(paraGR * metricf0 + (1.0 - paraGR) * metricf ) + para_er
-           #-(0.75 * metricf0 + 0.25 * metricf1) + para_er
+    # -(0.75 * metricf0 + 0.25 * metricf1) + para_er
     return -(paraG * metricf0 + (0.9 - paraG) * metricf1 + 0.10 * metric_antibody) + para_er
 
 
@@ -1711,9 +1711,15 @@ def fit_all_split(end_date, path):
 
     # multiprocessing for each state's fitting
     with concurrent.futures.ProcessPoolExecutor(max_workers=num_worker) as executor:
-        [executor.submit(fit_state_split, state, 'india/indian_cases_confirmed_cases.csv',
-                         'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
-                         end_date, path) for state in states]
+        results = [executor.submit(fit_state_split, state, 'india/indian_cases_confirmed_cases.csv',
+                                   'india/indian_cases_confirmed_deaths.csv', 'india/state_population.csv',
+                                   end_date, path) for state in states]
+
+        for f in concurrent.futures.as_completed(results):
+            try:
+                result = f.result()
+            except:
+                traceback.print_exception(*sys.exc_info())
 
     t2 = time.perf_counter()
     print(f'{round((t2 - t1) / 60, 3)} minutes for all states ending on {end_date}')
@@ -1734,7 +1740,7 @@ def extend_state_split(state, ConfirmFile, DeathFile, PopFile, ParaFile, sim_end
     df = pd.read_csv(ParaFile)
     (beta, gammaE, alpha, gamma, gamma2, gamma3, a1, a2, a3, eta, c1, E_initial, I_initial, h1, Hiding_init1,
      reopen_day1, antibody_ratio, R0, h2, Hiding_init2, reopen_day2, metric1, metric2, r1, r2) = \
-    df.iloc[0]
+        df.iloc[0]
 
     # read the state population
     df = pd.read_csv(PopFile)
@@ -3854,8 +3860,9 @@ def initial_fitting_and_error():
     # global states
     # states_global = states.copy()
     init_end_dates = ['2021-04-11', '2021-04-18', '2021-04-24', '2021-04-30']
-    init_paths = [f'india/init_only/T{num_threads}_init_{init_end_date}_Para_{round(paraG,3)}_{round(paraD,3)}' for init_end_date in init_end_dates]
-    error_path = f'india/init_only/init_error_Para_{round(paraG,3)}_{round(paraD,3)}'
+    init_paths = [f'india/init_only/T{num_threads}_init_{init_end_date}_Para_{round(paraG, 3)}_{round(paraD, 3)}' for
+                  init_end_date in init_end_dates]
+    error_path = f'india/init_only/init_error_Para_{round(paraG, 3)}_{round(paraD, 3)}'
 
     global INIT_FITTING
 
@@ -3890,8 +3897,9 @@ def main():
     paraGlist = [0.7]
     for paraG in paraGlist:
         paraD = 0.9 - paraG
-        fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{round(paraG,3)}_{round(paraD,3)}'
-        extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}_Para_{round(paraG,3)}_{round(paraD,3)}'
+        fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{round(paraG, 3)}_{round(paraD, 3)}'
+        extension_path = (f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}_Para_'
+                          f'{round(paraG, 3)}_{round(paraD, 3)}')
         full_fitting_and_error(fitting_path, extension_path)
         print('***************Finished paraG=', paraG, '*************************')
     # INIT ONLY
