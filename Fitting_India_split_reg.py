@@ -129,7 +129,8 @@ v_eff3 = 0.4
 # International Journal of Infectious Diseases, Volume 116, 2022, Pages 59-67, ISSN 1201-9712,
 # https://doi.org/10.1016/j.ijid.2021.12.353.
 # ANTIBODY_RATIO = 0.40
-ANTIBODY_RATIO = 0.20
+ANTIBODY_RATIO = 0.40
+EndANTIBODY_RATIO = 0.7
 
 # Multiplier on beta for Omicron variant-obtained from fitting the two different variants in South Africa
 beta_om_fac = 1.7
@@ -1122,12 +1123,16 @@ def loss_reopen(point, confirmed, death, n_0, vaccine_speeds, reopen_day2, reope
     metricf0 = 0.50 * metric0 + 0.50 * metricd0
     metricf1 = 0.50 * metric1 + 0.50 * metricd1
 
+    # EndANTIBODY_RATIO = 0.7
+    sim_antibody_ratio = (R[-1] + S2[-1] + S3[-1] + H2[-1] + H3[-1]) / (S[0] + H[0])
+    metric_antibody = 1 - (sim_antibody_ratio / EndANTIBODY_RATIO - 1) ** 2
     # para_er = 0
     para_er = bound_range2(point)
     # final value of the loss function
-    paraGR = paraG + 0.1
-    return -(paraGR * metricf0 + (1.0 - paraGR) * metricf1) + para_er
+    # paraGR = paraG + 0.1
+    # return -(paraGR * metricf0 + (1.0 - paraGR) * metricf ) + para_er
            #-(0.75 * metricf0 + 0.25 * metricf1) + para_er
+    return -(paraG * metricf0 + (0.9 - paraG) * metricf1 + 0.10 * metric_antibody) + para_er
 
 
 def fit_init(state, thread, confirmed0, death0, vaccine_speeds, reopen_day1_gov, n_0):
@@ -3881,17 +3886,18 @@ def full_fitting_and_error(fitting_path, extension_path):
 def main():
     global paraG
     global paraD
-    paraGlist = [0.8999, 0.8,0.7,0.6,0.5]
-    # for paraG in paraGlist:
-    #     paraD = 0.9 - paraG
-    #     fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{round(paraG,3)}_{round(paraD,3)}'
-    #     extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}_Para_{round(paraG,3)}_{round(paraD,3)}'
-    #     full_fitting_and_error(fitting_path, extension_path)
-    #     print('***************Finished paraG=', paraG, '*************************')
-    # # INIT ONLY
-    paraG = 0.5
-    paraD = 0.9 - paraG
-    initial_fitting_and_error()
+    # paraGlist = [0.8999, 0.8,0.7,0.6,0.5]
+    paraGlist = [0.6]
+    for paraG in paraGlist:
+        paraD = 0.9 - paraG
+        fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{round(paraG,3)}_{round(paraD,3)}'
+        extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}_Para_{round(paraG,3)}_{round(paraD,3)}'
+        full_fitting_and_error(fitting_path, extension_path)
+        print('***************Finished paraG=', paraG, '*************************')
+    # INIT ONLY
+    # paraG = 0.5
+    # paraD = 0.9 - paraG
+    # initial_fitting_and_error()
 
     ## FULLFITTING--below
     # full_fitting_and_error(fitting_path, extension_path)
