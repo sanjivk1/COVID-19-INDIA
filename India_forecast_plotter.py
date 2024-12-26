@@ -334,7 +334,7 @@ def make_gif():
     return
 
 
-def forecast_accuracy():
+def forecast_accuracy(path):
     ConfirmFile = 'india/indian_cases_confirmed_cases.csv'
     DeathFile = 'india/indian_cases_confirmed_deaths.csv'
     confirm_data_df = pd.read_csv(ConfirmFile)
@@ -356,7 +356,7 @@ def forecast_accuracy():
         d_death.append(death_df.iloc[0, i] - death_df.iloc[0, i - 1])
     d_confirmed_df = pd.DataFrame([d_confirmed], columns=confirm_data_df.columns)
     d_death_df = pd.DataFrame([d_death], columns=death_data_df.columns)
-    csv_file = 'india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/india30_0_0.5.csv'
+    csv_file = f'{path}/India_30_0_0.5.csv'
     df = pd.read_csv(csv_file)
     dGs = df[df['series'] == 'dG']
     dDs = df[df['series'] == 'dD']
@@ -375,16 +375,16 @@ def forecast_accuracy():
     dG_Om_high = dG_Oms.iloc[0, 1:]
     dG_low = dG_low.add(dG_Om_low)
     dG_high = dG_high.add(dG_Om_high)
-    d_confirmed = d_confirmed_df.iloc[0].loc['2021-12-15':].iloc[:45]
-    d_death = d_death_df.iloc[0].loc['2021-12-15':].iloc[:45]
+    d_confirmed = d_confirmed_df.iloc[0].loc['2021-11-30':].iloc[:45]
+    d_death = d_death_df.iloc[0].loc['2021-11-30':].iloc[:45]
     dates = [datetime.datetime.strptime(d, '%Y-%m-%d') for d in d_confirmed.index]
-    dG_low = dG_low['2021-12-15':].iloc[:45]
-    dG_high = dG_high['2021-12-15':].iloc[:45]
-    dD_low = dD_low['2021-12-15':].iloc[:45]
-    dD_high = dD_high['2021-12-15':].iloc[:45]
+    dG_low = dG_low['2021-11-30':].iloc[:45]
+    dG_high = dG_high['2021-11-30':].iloc[:45]
+    dD_low = dD_low['2021-11-30':].iloc[:45]
+    dD_high = dD_high['2021-11-30':].iloc[:45]
 
-    # dG_low = dG_low['2021-12-15':]
-    # dG_high = dG_high['2021-12-15':]
+    # dG_low = dG_low['2021-11-30':]
+    # dG_high = dG_high['2021-11-30':]
     india_pop = 1210568112
     cols = ['metric', '15 days', '30days', '45 days']
 
@@ -414,14 +414,14 @@ def forecast_accuracy():
     R2s_D.append(r2_score(d_death.iloc[:45], dD_high.iloc[:45]))
     MAPEs_D.append(mean_absolute_percentage_error(d_death.iloc[:45], dD_high.iloc[:45]))
 
-    cum_confirmed = confirmed_df.iloc[0].loc['2021-12-15':]
-    cum_death = death_df.iloc[0].loc['2021-12-15':]
-    cum_confirmed = cum_confirmed.sub(confirmed_df.iloc[0].loc['2021-12-14'])
-    cum_death = cum_death.sub(death_df.iloc[0].loc['2021-12-14'])
-    cum_G_high = G_high['2021-12-15':]
-    cum_G_high = cum_G_high.sub(G_high['2021-12-14'])
-    cum_D_high = D_high['2021-12-15':]
-    cum_D_high = cum_D_high.sub(D_high['2021-12-14'])
+    cum_confirmed = confirmed_df.iloc[0].loc['2021-11-30':]
+    cum_death = death_df.iloc[0].loc['2021-11-30':]
+    cum_confirmed = cum_confirmed.sub(confirmed_df.iloc[0].loc['2021-11-29'])
+    cum_death = cum_death.sub(death_df.iloc[0].loc['2021-11-29'])
+    cum_G_high = G_high['2021-11-30':]
+    cum_G_high = cum_G_high.sub(G_high['2021-11-29'])
+    cum_D_high = D_high['2021-11-30':]
+    cum_D_high = cum_D_high.sub(D_high['2021-11-29'])
 
     RMSEs_cum_G = ['RMSE per capita(cumulative cases)']
     R2s_cum_G = ['R2(cumulative cases)']
@@ -453,7 +453,7 @@ def forecast_accuracy():
         [RMSEs_G, R2s_G, MAPEs_G, RMSEs_D, R2s_D, MAPEs_D, RMSEs_cum_G, R2s_cum_G, MAPEs_cum_G, RMSEs_cum_D, R2s_cum_D,
          MAPEs_cum_D], columns=cols)
     print(out_df)
-    out_df.to_csv('india/extended_split2V2_2021-12-15_2021-03-15_2021-06-10/accuracy.csv', index=False)
+    out_df.to_csv(f'{path}/accuracy.csv', index=False)
 
     return
 
@@ -608,12 +608,13 @@ def scenario_comparison(path):
 
 
 def main():
-    extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
+    # extension_path = f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}'
+    extension_path = f'india/extension_2021-11-30_2021-03-15_2021-06-10_Para_0.7_0.2_WOABE'
     # plot_forecast()
     # plot_forecast_V2()
     # make_gif()
     # make_mp4()
-    # forecast_accuracy()
+    forecast_accuracy(extension_path)
     # scenario_comparison(extension_path)
     scenario_comparison(extension_path)
     return
