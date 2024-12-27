@@ -12,6 +12,7 @@ import matplotlib.ticker as mtick
 import sys
 from sklearn.metrics import r2_score, mean_squared_error
 from SIRfunctions import SEIARG, SEIARG_fixed, weighted_deviation, weighted_relative_deviation, computeBeta_combined
+from India_forecast_plotter import forecast_accuracy, scenario_comparison
 import datetime
 from numpy.random import uniform as uni
 import os
@@ -32,7 +33,7 @@ num_worker = None
 I_0 = 5
 # initial number of Omicron variant
 Om_Intital = 50
-Om_Intital = 1
+Om_Intital = 5
 
 # ranges of each parameter for the optimizer
 beta_range = (0.1, 30)  # --changes from 50 to 25
@@ -2654,6 +2655,8 @@ def compareVacRatesExtended(sim_path, ext_path):
 
     Fig6_7(sim_date, sim_path, ext_path, Hiding_init3_range)
     Fig8_9(sim_date, sim_path, ext_path, Hiding_init3_range)
+    scenario_comparison(ext_path)
+    forecast_accuracy(ext_path)
 
     # extend_release_allV2(sim_date, sim_path, ext_path, size_ext, 1 / 45, Hiding_init3_range, reopen_date3,
     #                      HIDING_DELAY, HIDING_FRACTION)
@@ -3877,16 +3880,16 @@ def initial_fitting_and_error():
 
 
 def full_fitting_and_error(fitting_path, extension_path):
-    fit_all_split(fitting_enddate, fitting_path)
-    RMSE_all(fitting_enddate, fitting_path)
+    # fit_all_split(fitting_enddate, fitting_path)
+    # RMSE_all(fitting_enddate, fitting_path)
 
     compareVacRatesExtended(fitting_path, extension_path)
 
     # the following are routines related to plotting
-    grid_all(fitting_path)
-    box_all(fitting_path)
-    heatmap_all(fitting_path)
-    heatmap_all2(fitting_path)
+    # grid_all(fitting_path)
+    # box_all(fitting_path)
+    # heatmap_all(fitting_path)
+    # heatmap_all2(fitting_path)
     return
 
 
@@ -3894,12 +3897,14 @@ def main():
     global paraG
     global paraD
     # paraGlist = [0.8999, 0.8,0.7,0.6,0.5]
-    paraGlist = [0.5]
+    paraGlist = [0.7]
     for paraG in paraGlist:
         paraD = 0.9 - paraG
-        fitting_path = f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{round(paraG, 3)}_{round(paraD, 3)}'
-        extension_path = (f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}_Para_'
-                          f'{round(paraG, 3)}_{round(paraD, 3)}')
+        fitting_path = (
+            f'india/T{num_threads}_fitting_full_{fitting_enddate}_Para_{round(paraG, 3)}_{round(paraD, 3)}_WOABE')
+        extension_path = (
+            f'india/extension_{fitting_enddate}_{reopen_date1}_{reopen_date2}_Para_{round(paraG, 3)}_'
+            f'{round(paraD, 3)}_WOABE')
         full_fitting_and_error(fitting_path, extension_path)
         print('***************Finished paraG=', paraG, '*************************')
     # INIT ONLY

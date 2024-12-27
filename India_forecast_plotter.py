@@ -6,7 +6,7 @@ import glob
 from PIL import Image
 import cv2
 from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_percentage_error
-from Fitting_India_split_reg import fitting_enddate, reopen_date1, reopen_date2
+# from Fitting_India_split_reg import fitting_enddate, reopen_date1, reopen_date2
 
 
 def plot_forecast():
