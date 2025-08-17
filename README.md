@@ -17,7 +17,7 @@ The forecast uses the best parameters acquired by the fitting, with assumptions 
 
 ## How to use
 
-Run fit_all_split() in main() of Fitting_India_split.py to fit the model for every state in India.
+Run fit_all_split() in main() of Fitting_India_split_reg.py to fit the model for every state in India.
 It is very computation heavy and takes a very long time to finish.
 
 The current data contain confirmed numbers up to 2022-02-28.
